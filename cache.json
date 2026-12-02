@@ -531,16 +531,6 @@
           "wordCount": 3308,
           "title": "In an Age of AI, a Physicist Seeks What Endures",
           "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/09/Sarah-Demer-cr-Karen-Dias-Social.jpg"
-        },
-        {
-          "id": "https://www.quantamagazine.org/?p=166412",
-          "author": "Carrie Arnold",
-          "description": "By doubling their entire genome, organisms can evolve extremely rapidly — or they can lose it all. New studies reveal how to survive the high-risk, high-reward evolutionary event.            \nThe post Genome Duplication Is a Radical Evolutionary Gamble first appeared on Quanta Magazine",
-          "link": "https://www.quantamagazine.org/genome-duplication-is-a-radical-evolutionary-gamble-20260902/",
-          "publishedOn": "2026-09-02T14:21:02.000Z",
-          "wordCount": 4215,
-          "title": "Genome Duplication Is a Radical Evolutionary Gamble",
-          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/09/2XGenome-cr-Ada-Zejun-Shen-Social.jpg"
         }
       ]
     },
@@ -712,6 +702,26 @@
       "feedUrl": "https://www.404media.co/rss",
       "siteUrl": "https://www.404media.co/",
       "articles": [
+        {
+          "id": "6b0f0c23de149a0001441e0c",
+          "author": "Samantha Cole",
+          "description": "\"Slopaganda,\" tech ads that miss the point, and more.",
+          "link": "https://www.404media.co/who-asked-for-this/",
+          "publishedOn": "2026-12-01T18:20:57.000Z",
+          "wordCount": 1343,
+          "title": "Who asked for this?",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Ad_apple_1984-2-1.jpg"
+        },
+        {
+          "id": "6b0ef60bde149a0001441af4",
+          "author": "Samantha Cole",
+          "description": "Tech companies have started saying the quiet part louder and louder, in the form of commercials everyone hates.",
+          "link": "https://www.404media.co/the-golden-era-of-bad-tech-ads/",
+          "publishedOn": "2026-12-01T16:51:06.000Z",
+          "wordCount": 2690,
+          "title": "We Are Living in a Golden Era of Stupid Tech Advertisements",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/Screenshot-2026-12-01-at-11.37.40---AM.png"
+        },
         {
           "id": "6b0da41e1454f40001c7575e",
           "author": "Lorenzo Franceschi-Bicchierai",
@@ -2821,56 +2831,6 @@
           "wordCount": 1941,
           "title": "Flock Taught Cops How to Surveil No Kings Protesters",
           "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/CleanShot-2026-09-03-at-08.16.03@2x.png"
-        },
-        {
-          "id": "6a986c87d2f82f0001c541c2",
-          "author": "Becky Ferreira",
-          "description": "A floating mass of trees and vegetation in British Columbia’s Williston Lake attracted international attention after it was filmed this summer by boaters—and then seemed to disappear.",
-          "link": "https://www.404media.co/how-the-hell-did-an-island-suddenly-appear-then-vanish/",
-          "publishedOn": "2026-09-02T18:43:42.000Z",
-          "wordCount": 1497,
-          "title": "How the Hell Did an Island Suddenly Appear, Then Vanish?",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/Screenshot-2026-09-01-at-4.13.51---PM-1.png"
-        },
-        {
-          "id": "6a98480ad2f82f0001c5335c",
-          "author": "Emanuel Maiberg",
-          "description": "An a16z article argues that enshittification isn’t real and that people actually love social media.",
-          "link": "https://www.404media.co/a16z-says-you-actually-love-social-media-enshittification-isnt-real/",
-          "publishedOn": "2026-09-02T16:04:27.000Z",
-          "wordCount": 2055,
-          "title": "A16z Says You Actually Love Social Media, Enshittification Isn’t Real",
-          "imageUrl": "https://images.unsplash.com/photo-1733837305577-c23e68e027d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fHBvb3AlMjBlbW9qaXxlbnwwfHx8fDE3ODgzNjQ4Mjh8MA&ixlib=rb-4.1.0&q=80&w=2000"
-        },
-        {
-          "id": "6a983dacd2f82f0001c51f71",
-          "author": "Jason Koebler",
-          "description": "The incident shows how quickly police departments have come to use AI surveillance tools even in critically sensitive cases.",
-          "link": "https://www.404media.co/texas-police-used-ai-to-write-report-about-using-flock-to-search-for-woman-who-had-abortion/",
-          "publishedOn": "2026-09-02T15:57:29.000Z",
-          "wordCount": 2040,
-          "title": "Texas Police Used AI to Write Report About Using Flock to Search for Woman Who Had Abortion",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/FLOCK-04--1-.jpg"
-        },
-        {
-          "id": "6a983ae1d2f82f0001c51883",
-          "author": "Samantha Cole",
-          "description": "The video makes Zohran Mamdani and Kathy Hochul look like they're hanging out in a prescription medication commercial.",
-          "link": "https://www.404media.co/bruce-blakeman-ai-campaign-video-mamdani-hochul/",
-          "publishedOn": "2026-09-02T15:09:02.000Z",
-          "wordCount": 1386,
-          "title": "The Republican Nominee for New York Governor Made a Creepy, AI-Generated Video of Mamdani and Hochul",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/Screenshot-2026-09-02-at-11.02.55---AM.png"
-        },
-        {
-          "id": "6a98293bd2f82f0001c2773f",
-          "author": "Joseph Cox",
-          "description": "“Is there any talk to redesign the Outpost to not look exactly like the Flock camera — I think it will help agencies with the optics while we batten down the hatches,” one apparent cop asked during a now deleted Axon webinar.",
-          "link": "https://www.404media.co/cops-are-asking-axon-to-make-their-cameras-look-different-from-flock-so-people-dont-destroy-them/",
-          "publishedOn": "2026-09-02T14:02:53.000Z",
-          "wordCount": 1471,
-          "title": "Cops Are Asking Axon to Make Their Cameras Look Different From Flock So People Don't Destroy Them",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/axon-2.png"
         }
       ]
     },
@@ -4147,6 +4107,46 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=567086",
+          "author": "Karina Ioffee",
+          "description": "The ACLU and other groups are threatening a lawsuit against the state, saying antisemitism training ordered for the adviser amounts to punishment for refusing to censor students’ protected speech.",
+          "link": "https://www.berkeleyside.org/2026/12/01/free-speech-groups-come-to-defense-of-berkeley-high-yearbook-adviser",
+          "publishedOn": "2026-12-01T22:51:23.000Z",
+          "wordCount": 8431,
+          "title": "Free speech groups come to defense of Berkeley High yearbook adviser",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/08/IMG_8850-scaled.jpeg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=566556",
+          "author": "Local sponsor",
+          "description": "Tarah Ornelas, owner of Scents by the Bay and a master blender, handcrafts perfumes, lotions, candles and more.",
+          "link": "https://www.berkeleyside.org/2026/12/01/fragrance-shop-captures-local-smells-in-a-bottle-even-the-scent-of-berkeley",
+          "publishedOn": "2026-12-01T22:00:00.000Z",
+          "wordCount": 8915,
+          "title": "Fragrance shop captures local smells in a bottle — even the scent of Berkeley",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/11/large-Scents-by-the-Bay-for-OED-07.jpg?fit=1600%2C1067&ssl=1"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567058",
+          "author": "Momo Chang",
+          "description": "A running list of restaurants that have recently opened in Berkeley, Oakland, Richmond, and beyond.",
+          "link": "https://www.berkeleyside.org/2026/12/01/oceanview-diner-hao-dim-sum-mitk-sur-la-table-opening",
+          "publishedOn": "2026-12-01T20:00:00.000Z",
+          "wordCount": 8215,
+          "title": "Oceanview launches dinner service, plus new Taiwanese and dim sum options hit the East Bay",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2022/02/oceanview_diner_new.jpeg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567008",
+          "author": "Alex N. Gecan",
+          "description": "The proposal comes on the heels of state and federal crackdowns on kratom and other potentially dangerous banned substances some smoke shops continue to sell covertly.",
+          "link": "https://www.berkeleyside.org/2026/12/01/berkeley-tobacco-retail-license-cap-referral",
+          "publishedOn": "2026-12-01T15:00:00.000Z",
+          "wordCount": 8615,
+          "title": "Berkeley to consider a cap on number of tobacco shops",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/11/image-53.png?fit=1000%2C750&ssl=1"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567003",
           "author": "Nico Savidge",
@@ -7246,56 +7246,6 @@
           "wordCount": 7407,
           "title": "Berkeley sees uptick in rabid bat cases",
           "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/image.png"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562356",
-          "author": "Karen Nguyen Vo and Andrew Gilbert",
-          "description": "Other events include Berkeley Rep's latest play \"The Cook,\" an author talk on mushrooms and an exhibition on the \"hidden layers\" of AI.",
-          "link": "https://www.berkeleyside.org/2026/09/03/around-berkeley-fantastic-negrito-concert-bizerkeley-food-fest-luchador-wrestlers",
-          "publishedOn": "2026-09-03T12:54:00.000Z",
-          "wordCount": 7957,
-          "title": "Around Berkeley: Fantastic Negrito concert, Bizerkeley Food Fest, luchador wrestlers",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/Fantastic-Negrito-2025-Redwood-Grove.png?fit=2000%2C1500&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562236",
-          "author": "Harvey Dong",
-          "description": "She supported the TWLF 1969 strike for Ethnic Studies as a high school student. Later she was a labor activist during the 1974 Jung Sai strike and was elected to the executive board of the International Ladies Garment Workers Union.",
-          "link": "https://www.berkeleyside.org/2026/09/03/remembering-beatrice-tam-dong-longtime-activist-and-co-owner-of-eastwind-books-of-berkeley",
-          "publishedOn": "2026-09-03T12:00:00.000Z",
-          "wordCount": 7578,
-          "title": "Remembering Beatrice Tam Dong, longtime activist and co-owner of Eastwind Books of Berkeley",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/Bea_J_Jackson_Funeral_1970-scaled.jpg?fit=2560%2C1789&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562132",
-          "author": "Vanessa Arredondo and Hope Muñoz",
-          "description": "The nonprofits Partnerships for Trauma Recovery and East Bay Sanctuary Covenant started the pilot project this year to fill a crucial service gap for refugees and newcomers who’ve survived violence.",
-          "link": "https://www.berkeleyside.org/2026/09/02/new-berkeley-legal-clinic-is-helping-bay-area-immigrants-navigate-asylum",
-          "publishedOn": "2026-09-02T23:42:35.000Z",
-          "wordCount": 7759,
-          "title": "A new Berkeley legal clinic is helping Bay Area immigrants navigate the complexities of asylum",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/08/IMG_5173.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=523754",
-          "author": "Iris Kwok and Skylla Mumana",
-          "description": "From the restaurants that provide the most grub for your buck to the best cafes for a late-night study session, here are the 33 Berkeley spots every newcomer should try.",
-          "link": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley",
-          "publishedOn": "2026-09-02T22:04:42.000Z",
-          "wordCount": 13073,
-          "title": "Freshmen Food Guide: The Berkeley restaurants every Cal student should know",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2024/09/large-Nosh-Food-Guide-31-2.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=561580",
-          "author": "Local sponsor",
-          "description": "Curiosities AI, a learning app, and Classroom Matters, a study skills center, both aim to support students.",
-          "link": "https://www.berkeleyside.org/2026/09/02/berkeley-entrepreneurs-help-kids-learn-to-learn",
-          "publishedOn": "2026-09-02T17:00:00.000Z",
-          "wordCount": 7745,
-          "title": "Berkeley entrepreneurs help kids learn to learn",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/08/online-Classroom-Matters-for-OED-18.png?fit=2000%2C1342&ssl=1"
         }
       ]
     },
@@ -7482,6 +7432,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A",
       "siteUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=a2SZXL1at0I",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=a2SZXL1at0I",
+          "publishedOn": "2026-12-01T10:00:02.000Z",
+          "wordCount": null,
+          "title": "Kim Gordon: Tiny Desk Concert",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=lN96f4SwJyk",
           "author": null,
@@ -7951,16 +7911,6 @@
           "wordCount": 3832,
           "title": "Madison Square Garden is Harry's house until Oct. 31.",
           "imageUrl": "https://i.ytimg.com/vi/NG_pDxq0czw/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLBjEKkS5Gvgyob_tAFM9WCKiviong"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=KFb_rXmh4hA",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=KFb_rXmh4hA",
-          "publishedOn": "2026-09-03T09:00:31.000Z",
-          "wordCount": null,
-          "title": "Mac Ayres: Tiny Desk Concert",
-          "imageUrl": null
         }
       ]
     },
@@ -10521,6 +10471,36 @@
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
         {
+          "id": "https://www.mcsweeneys.net/articles/i-a-member-of-the-trump-administration-am-here-to-remind-you-yet-again-that-nothing-is-our-fault",
+          "author": "Jill Twiss",
+          "description": "“Fundamentally, we were trying to deal with a problem that the Obama administration had kicked to us. There was no plan to solve it. We ultimately had to solve it.” — Vice President JD Vance\n - - -\nHi. I am a valued member of the Trump administration, and I’m here on cable news today to tell you why absolutely nothing is our fault.\n That thing you are absolutely sure we did wrong because you LITERALLY SAW US DO IT? Not us. No, we inherited this problem from an earlier administration that both caused and failed to deal with it. That president is… yep, you guessed it:\n Millard Fillmore.\n I bet you thought I was going to say Joe Biden or Barack Obama. Or even Kamala Harris and her clearly dangerous coconut tree. But no. The Trump administration is merely picking up the pieces of a country des…",
+          "link": "https://www.mcsweeneys.net/articles/i-a-member-of-the-trump-administration-am-here-to-remind-you-yet-again-that-nothing-is-our-fault",
+          "publishedOn": "2026-12-01T18:00:00.000Z",
+          "wordCount": 3140,
+          "title": "I, a Member of the Trump Administration, Am Here to Remind You, Yet Again, That Nothing Is Our Fault",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/04gybf6qg9xqkcz29btyjwdyohco"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/austin-segrest",
+          "author": "Jesse Nathan",
+          "description": "Austin Segrest has written an amazing book of poems, called Groom, in the voice of someone who was groomed as a young person, now, years later, looking back. Poem after poem makes a moving and powerful music. That’s the main thing: the lines are strong and beautiful and supple, poem after poem, and it doesn’t matter, in one sense, what they’re about. But the subject is just as compelling—and there’s no book I know of that treats this tricky phenomenon, let alone treats it with such steady refusal to reduce it, to sand away its complicated edges. I think it’s an indictment of our times that this book is not widely known. The experience that unfolds, that we glimpse in the poems, is wildly disorienting, and it’s profoundly disorienting, as a reader, to be taken into it. “I have known myself …",
+          "link": "https://www.mcsweeneys.net/articles/austin-segrest",
+          "publishedOn": "2026-12-01T14:00:00.000Z",
+          "wordCount": 3980,
+          "title": "Short Conversations with Poets: Austin Segrest",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/6hxw2n70rkat5hjkbhbozyi20nxp"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/im-a-girlie",
+          "author": "Kerry Elson",
+          "description": "Greetings! I’m a girlie. That means I’m a woman, only FUN. I like pink matcha drinks, tapping the keyboard at my girlie job, and using a pen with a sparkly pom-pom on the end. I swing it around while I’m doing my thinking.\n I’m not a girl. We don’t call women “girls” anymore, okay? That’s so infantilizing.\n But calling myself a “girlie” is different. There’s a whole extra syllable: girl-ie. I’m one of those girlies, and here are my glitter beans. Maybe you can plant them.\n I do everything as a girlie. I’m an eating girlie, a laundry girlie, and a sleep girlie. I’m also such a door girlie ‘cause I’m always opening doors. Door girlies, unite!\n I’m constantly on the lookout for other girlies. For example, I was at the OB-GYN for my annual well-girlie visit. As the nurse took my temperature, I…",
+          "link": "https://www.mcsweeneys.net/articles/im-a-girlie",
+          "publishedOn": "2026-12-01T13:00:00.000Z",
+          "wordCount": 2952,
+          "title": "I’m a Girlie",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/fz1qvm5mdmlcwfioronn2rwob6bq"
+        },
+        {
           "id": "https://www.mcsweeneys.net/articles/this-is-a-limewire-house",
           "author": "Nathan Cowley",
           "description": "“At least 15 Senate Democrats have said they are firm on voting for Schumer…Schumer has expressed confidence that he will be elected to continue serving as party leader.” — Newsweek\n - - - \nWhere is all this hostility coming from all of a sudden? This is how we’ve always done things. I know you kids have been pestering me to get Spotify or Apple Music, but I’m sorry, it’s just not going to happen.\n This is a LimeWire house, and we’re always going to be a LimeWire house.\n I really don’t see the problem. Our current system works great. You go into the computer room, boot up Windows XP, and then wait thirteen hours for “How You Remind Me” to download. It’s a tried-and-tested method that works reliably 40 percent of the time.\n Why mess with perfection?\n I hate to break it to you, but moderniza…",
@@ -12019,36 +11999,6 @@
           "wordCount": 2639,
           "title": "Voice of Witness Returns to McSweeney’s",
           "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/u73ha3r5ldsofusmvdjods3b2pnf"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/barren-world",
-          "author": "Ali Fitzgerald",
-          "description": "Underground Artists is an ongoing comic by Ali Fitzgerald (Hungover Bear & Friends) that follows woodland creatures as they create art and search out whimsy in a bleak forest.\n - - -",
-          "link": "https://www.mcsweeneys.net/articles/barren-world",
-          "publishedOn": "2026-09-03T13:00:00.000Z",
-          "wordCount": 2089,
-          "title": "Barren World",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/v0we8cizh3a4jzg5gdpjhfmapznz"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/this-boat-is-for-silent-brooding",
-          "author": "Joe Kleinschmidt",
-          "description": "I can tell you didn’t come to this boat expo for puerile recreation. I mean, you walked right past the Alumacraft booth. No, something tells me you understand that having a boat isn’t about holding a fishing rod and chugging a cold one. It’s really a place to harbor your most irrational avoidant thoughts.\n Pique your interest, have I? Then take a look at the Gloomskiff, the finest boat on the market for silent brooding.\n You see, I’ve sold this glorified driftwood pile to dozens of middle-aged men just like yourself. Men who’d normally have to resort to lawn care or listen to three-hour podcasts alone in their garden shed to avoid, say, discussing frequent urinary pain with their loved ones. What if you need to make a whole silent weekend out of stifling something important? For that, you …",
-          "link": "https://www.mcsweeneys.net/articles/this-boat-is-for-silent-brooding",
-          "publishedOn": "2026-09-03T12:00:00.000Z",
-          "wordCount": 2668,
-          "title": "This Boat Is for Silent Brooding",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/q17gqvh45ynaeax3qbmr6bv9ttti"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/generic-state-university-pivots-to-dark-academia",
-          "author": "Kristen Koopman",
-          "description": "Generic State University has been proudly upholding its mission to provide opportunities and build character in all students since its founding. Now, we turn our attention to the next frontier of education: joining the ranks of Dark Academia, which we are mostly sure we could define, if pressed.\n We know that Generic State would be the first land-grant institution in Dark Academia. We bear little resemblance to the current member institutions: private, elite colleges and universities with a long history of elitism, classism, and general exclusivity. Nevertheless, we believe we have a lot to bring to the table.\n And not just cows, although with our agricultural programs, we’ll be bringing those too.\n ARCANE TRADITIONS\n Generic State boasts several football traditions capable of whipping our…",
-          "link": "https://www.mcsweeneys.net/articles/generic-state-university-pivots-to-dark-academia",
-          "publishedOn": "2026-09-02T17:00:00.000Z",
-          "wordCount": 3065,
-          "title": "Generic State University Pivots to Dark Academia",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/ajx1htncxzpb7xj9d3ih902rz6ha"
         }
       ]
     },
@@ -12057,6 +12007,54 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112574 at https://www.eff.org",
+          "author": "Katharine Trendacosta",
+          "description": "It's already trivially easy to use copyright to censor critical speech. Copyright claims, either under the DMCA or through company policies like YouTube’s ContentID, provide a shortcut way to remove any content—true, parody, or simply opinion—that an institution, corporation, or public figure finds objectionable. Doing so is an assault on the promise of a free and open web with free and open exchanges of information, ideas, and creativity. We've been fighting this since it first started, and now we're fighting a new attack on free expression through copyright.  \nIn 2020, the Copyright Alternative in Small-Claims Enforcement Act (CASE Act) was sneaked into a giant omnibus bill at the end of the year. The CASE Act created a Copyright Claims Board (CCB), a pseudo-court that can hand out finan…",
+          "link": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges",
+          "publishedOn": "2026-12-01T20:39:48.000Z",
+          "wordCount": 2205,
+          "title": "A New Tactic for Copyright Trolls Emerges",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/copyright-trolls.jpg",
+            "alt": "Copyright Troll",
+            "type": "image/jpeg",
+            "length": "122159"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/copyright-trolls.jpg"
+        },
+        {
+          "id": "112568 at https://www.eff.org",
+          "author": "Josh Richman",
+          "description": "After 9/11, the FBI turned National Security Letters – a tool previously used sparingly to track spies – into a massive, secret program without judicial oversight. Companies receiving NSLs were ordered to produce customers’ records and never tell anyone, ever. A decade later, a small phone company called CREDO Mobile and a website protection company called Cloudflare decided to fight back. Each asked EFF to represent them; both were countersued by the government and remained EFF’s secret clients – even secret from each other – for more than six years. \nToday, a quarter-century after the Patriot Act, many of the surveillance technologies authorized in that moment are being used against people in the U.S., including those exercising their rights to protest and organize, and those simply tryi…",
+          "link": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
+          "publishedOn": "2026-12-01T16:00:36.000Z",
+          "wordCount": 1661,
+          "title": "Privacy's Defenders Podcast: Privacy's Relay Race",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/pd-podcast-banner.png",
+            "alt": "Privacy&#039;s Defender: Stories From the Fights for Digital Rights",
+            "type": "image/png",
+            "length": "1062415"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/pd-podcast-banner.png"
+        },
+        {
+          "id": "112563 at https://www.eff.org",
+          "author": "Aaron Jue",
+          "description": "People used to talk about being “off the grid” and connecting “in cyberspace.” But most parts of our lives connect with technology now, whether that’s education, healthcare, talking to friends, or getting to a new restaurant. To put it plainly: our world and the web are one, and that makes your digital privacy and free speech essential.\nBy standing for your rights with EFF, you ensure that technology is a tool for the people—not a leash held by the powerful. Give today and your donation will be matched dollar-for-dollar.\n Power Up!\nYour donation goes twice as far this week\nThanks to a fund made by a group of dedicated EFF supporters, your donation online gets an automatic match up to $304,587 through December 8. This means every dollar you give equals two dollars to fight surveillance, opp…",
+          "link": "https://www.eff.org/deeplinks/2026/11/get-amped-your-donation-gets-free-match",
+          "publishedOn": "2026-12-01T08:07:05.000Z",
+          "wordCount": 988,
+          "title": "🔌 Get Amped⚡ Your Donation Gets a Free Match!",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/power-up-banner.png",
+            "alt": "Power Up banner with a mecha on a colorful grid.",
+            "type": "image/png",
+            "length": "212927"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/power-up-banner.png"
+        },
         {
           "id": "112570 at https://www.eff.org",
           "author": "Matthew Guariglia",
@@ -13788,22 +13786,6 @@
             "length": "7773"
           },
           "imageUrl": "https://www.eff.org/files/banner_library/fair-use-og-1.png"
-        },
-        {
-          "id": "112336 at https://www.eff.org",
-          "author": "Rindala Alajaji",
-          "description": "Within the last few days, two important state actions have dealt a big blow to automated license plate reader (ALPR) networks. This is just the latest proof of the growing tide of public opposition to mass surveillance. After years of successful grassroots battles to pull these cameras from local streets, bipartisan momentum is sweeping the country.\nOn August 28, Texas Governor Greg Abbott banned state agencies from spending public funds on Flock cameras. The order dropped just as The Texas Tribune prepared to publish an investigation revealing that a state agency had quietly funneled at least $30 million into building a sprawling surveillance network. \nThen on August 31, the Florida Department of Transportation (FDOT) issued a memo, announced by Governor Ron DeSantis, ordering the removal…",
-          "link": "https://www.eff.org/deeplinks/2026/09/texas-and-florida-step-back-alprs",
-          "publishedOn": "2026-09-02T17:31:31.000Z",
-          "wordCount": 1655,
-          "title": "Texas and Florida Step Back from ALPRs",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/flock-dystopia-scene-1.png",
-            "alt": "Flock cameras and surveillance cameras among barbed wire in a dystopian scene",
-            "type": "image/png",
-            "length": "153685"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/flock-dystopia-scene-1.png"
         }
       ]
     },
@@ -13812,6 +13794,16 @@
       "feedUrl": "https://worksinprogress.co/rss.xml",
       "siteUrl": "https://worksinprogress.co/",
       "articles": [
+        {
+          "id": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+          "author": null,
+          "description": "The internet is destroying film, music, books and television. Worse is to come.",
+          "link": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+          "publishedOn": "2026-12-01T12:40:39.000Z",
+          "wordCount": 5597,
+          "title": "Why is pop culture dying?",
+          "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/12/Sequel_Safetyism_Sharecard_V2.jpg"
+        },
         {
           "id": "https://worksinprogress.co/issue/the-invention-of-supermarket/",
           "author": null,
