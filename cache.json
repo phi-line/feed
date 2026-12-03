@@ -63,6 +63,16 @@
       "siteUrl": "https://www.quantamagazine.org",
       "articles": [
         {
+          "id": "https://www.quantamagazine.org/?p=169720",
+          "author": "Erica Klarreich",
+          "description": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.            \nThe post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+          "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+          "publishedOn": "2026-12-02T14:55:39.000Z",
+          "wordCount": 3413,
+          "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Social.webp"
+        },
+        {
           "id": "https://www.quantamagazine.org/?p=169635",
           "author": "Natalie Wolchover",
           "description": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.            \nThe post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine",
@@ -511,26 +521,6 @@
           "wordCount": 3113,
           "title": "AI Has Solved One of Math’s $1 Million Millennium Prize Problems",
           "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/09/AI-Navier-Stokes-Lede-cr-iStock-Social.jpg"
-        },
-        {
-          "id": "https://www.quantamagazine.org/?p=166452",
-          "author": "Janna Levin and Steven Strogatz",
-          "description": "In this special live recording from the International Congress of Mathematicians in Philadelphia, July 2026, the central question discussed was what do mathematicians really value about doing mathematics in the first place?            \nThe post Live from ICM 2026: What Is Math For in the Age of AI? first appeared on Quanta Magazine",
-          "link": "https://www.quantamagazine.org/live-from-icm-2026-what-is-math-for-in-the-age-of-ai-20260903/",
-          "publishedOn": "2026-09-03T13:41:48.000Z",
-          "wordCount": 12901,
-          "title": "Live from ICM 2026: What Is Math For in the Age of AI?",
-          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/09/JOW-S5-E7-Live-cr-ChanelleNibbelink-Social-LOGO.jpg"
-        },
-        {
-          "id": "https://www.quantamagazine.org/?p=166521",
-          "author": "Rebecca Boyle",
-          "description": "Sarah Demers, chair of the physics department at Yale University, sees the potential for large language models to both help and harm her field.            \nThe post In an Age of AI, a Physicist Seeks What Endures first appeared on Quanta Magazine",
-          "link": "https://www.quantamagazine.org/in-an-age-of-ai-a-physicist-seeks-what-endures-20260903/",
-          "publishedOn": "2026-09-03T13:35:59.000Z",
-          "wordCount": 3308,
-          "title": "In an Age of AI, a Physicist Seeks What Endures",
-          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/09/Sarah-Demer-cr-Karen-Dias-Social.jpg"
         }
       ]
     },
@@ -702,6 +692,46 @@
       "feedUrl": "https://www.404media.co/rss",
       "siteUrl": "https://www.404media.co/",
       "articles": [
+        {
+          "id": "6b10621d99ba8f0001f04dd1",
+          "author": "Joseph Cox",
+          "description": "“Today we are sharing the news that we have made the difficult decision to reduce our headcount by 28%,” an internal email obtained by 404 Media reads.",
+          "link": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
+          "publishedOn": "2026-12-02T18:32:28.000Z",
+          "wordCount": 1526,
+          "title": "Flock to Layoff More Than a Quarter of Staff After the Company’s ‘Most Challenging’ Year Yet",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/FLOCKSCAN_01..jpg"
+        },
+        {
+          "id": "6b103aad99ba8f0001ed4479",
+          "author": "Joseph Cox",
+          "description": "The Apple Watch is listening; a look at peoples’ most valuable datasets; and AI cryptography womp womp.",
+          "link": "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
+          "publishedOn": "2026-12-02T15:47:13.000Z",
+          "wordCount": 950,
+          "title": "My Apple Watch Recorded Other Peoples’ Conversations",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/04.jpg"
+        },
+        {
+          "id": "6b0f0147de149a0001441cac",
+          "author": "Janus Rose",
+          "description": "Artists are selling their artisanal, human-curated datasets to discerning digital connoisseurs — from individually printed text messages to potato USB sticks.",
+          "link": "https://www.404media.co/dataset-farmers-market-bushwick/",
+          "publishedOn": "2026-12-02T14:40:21.000Z",
+          "wordCount": 2003,
+          "title": "The 'Dataset Farmers' Market' is Bushwick’s Answer to AI Slop",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/Alissa_U-Pick-Data_potato-USBs_1376-1.jpg"
+        },
+        {
+          "id": "6b101c4a99ba8f0001ed3e5c",
+          "author": "Joseph Cox",
+          "description": "With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an Apple Watch. In my tests, the Watch captured other peoples’ conversations I wasn’t even a part of.",
+          "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+          "publishedOn": "2026-12-02T13:51:19.000Z",
+          "wordCount": 924,
+          "title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/01-1.jpg"
+        },
         {
           "id": "6b0f0c23de149a0001441e0c",
           "author": "Samantha Cole",
@@ -2821,16 +2851,6 @@
           "wordCount": 2411,
           "title": "Breakthrough Quantum Test Resolves a Major Cosmic Mystery",
           "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/09/image2.jpg"
-        },
-        {
-          "id": "6a9887b3d2f82f0001c54627",
-          "author": "Jason Koebler",
-          "description": "A Flock webinar teaches police how to surveil protests, fireworks shows, parades, bike races, and more.",
-          "link": "https://www.404media.co/flock-taught-cops-how-to-surveil-no-kings-protesters/",
-          "publishedOn": "2026-09-03T15:49:18.000Z",
-          "wordCount": 1941,
-          "title": "Flock Taught Cops How to Surveil No Kings Protesters",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/CleanShot-2026-09-03-at-08.16.03@2x.png"
         }
       ]
     },
@@ -2839,6 +2859,24 @@
       "feedUrl": "https://reason.com/tag/ice/feed",
       "siteUrl": "https://reason.com/tag/ice/",
       "articles": [
+        {
+          "id": "https://reason.com/?post_type=podcast&p=8413688",
+          "author": "Nick Gillespie",
+          "description": "Sen. Rand Paul discusses the political costs of Trump’s foreign policy, the dangers of Republican populism, and the chances of a libertarian resurgence in 2028.",
+          "link": "https://reason.com/podcast/2026/12/02/rand-paul-republicans-are-only-conservative-when-out-of-power/",
+          "publishedOn": "2026-12-02T21:00:08.000Z",
+          "wordCount": null,
+          "title": "Rand Paul: Republicans Are Only Conservative When Out of Power",
+          "itunes": {
+            "duration": "38:31"
+          },
+          "enclosure": {
+            "url": "https://dts.podtrac.com/redirect.mp3/reasontv-video.s3.dualstack.us-east-1.amazonaws.com/reasontv_audio_8413688.mp3",
+            "length": "56046937",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
         {
           "id": "https://reason.com/?p=8411233",
           "author": "Jacob Sullum",
@@ -3078,28 +3116,6 @@
           "publishedOn": "2026-09-04T21:00:06.000Z",
           "wordCount": null,
           "title": "A Federal Indictment Charges an ICE Officer With Lying About a Shooting That DHS Eagerly Defended",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "https://reason.com/?p=8400270",
-          "author": "Autumn Billings",
-          "description": "Despite carrying a REAL ID, Leo Garcia Venegas has been repeatedly detained by immigration agents. Now he’s suing to block immigration raids targeting Latinos on private construction sites.",
-          "link": "https://reason.com/2026/09/03/this-u-s-citizen-is-suing-ice-for-arresting-him-three-times-his-lawsuit-is-moving-forward/",
-          "publishedOn": "2026-09-03T21:21:40.000Z",
-          "wordCount": null,
-          "title": "This U.S. Citizen Is Suing ICE for Arresting Him 3 Times. His Lawsuit Is Moving Forward.",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "https://reason.com/?p=8400161",
-          "author": "Joe Lancaster",
-          "description": "Trump has criticized DEI initiatives for lowering hiring standards. A whistleblower now says ICE did that on purpose.",
-          "link": "https://reason.com/2026/09/03/ice-reportedly-lowered-its-standards-to-meet-trumps-hiring-goal/",
-          "publishedOn": "2026-09-03T18:20:53.000Z",
-          "wordCount": null,
-          "title": "ICE Reportedly Lowered Its Standards To Meet Trump's Hiring Goal",
           "itunes": {},
           "imageUrl": null
         }
@@ -3346,6 +3362,16 @@
       "feedUrl": "https://xkcd.com/rss.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3332/",
+          "author": null,
+          "description": "",
+          "link": "https://xkcd.com/3332/",
+          "publishedOn": "2026-12-02T05:00:00.000Z",
+          "wordCount": 180,
+          "title": "Dark Water",
+          "imageUrl": "https://imgs.xkcd.com/comics/dark_water_2x.png"
+        },
         {
           "id": "https://xkcd.com/3331/",
           "author": null,
@@ -3715,16 +3741,6 @@
           "wordCount": 178,
           "title": "Semaphore",
           "imageUrl": "https://imgs.xkcd.com/comics/semaphore_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3294/",
-          "author": null,
-          "description": "",
-          "link": "https://xkcd.com/3294/",
-          "publishedOn": "2026-09-04T04:00:00.000Z",
-          "wordCount": 180,
-          "title": "Asteroid Mission",
-          "imageUrl": "https://imgs.xkcd.com/comics/asteroid_mission_2x.png"
         }
       ]
     },
@@ -3760,6 +3776,16 @@
       "feedUrl": "https://www.noemamag.com/feed",
       "siteUrl": "https://www.noemamag.com",
       "articles": [
+        {
+          "id": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
+          "author": "Claire Wilmot",
+          "description": "The post A Wikipedia Of Alternative Facts? appeared first on NOEMA.",
+          "link": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
+          "publishedOn": "2026-12-02T17:15:01.000Z",
+          "wordCount": 14518,
+          "title": "A Wikipedia Of Alternative Facts?",
+          "imageUrl": "https://noemamag.imgix.net/2026/12/SR-for-Noema_Wikipedia_Horizontal-DOUBLESIZE-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=f9b8b732b48b4ed477219058a3e976db"
+        },
         {
           "id": "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china",
           "author": "Jacob Dreyer",
@@ -4089,16 +4115,6 @@
           "wordCount": 8604,
           "title": "A New Kind Of Creative Poverty",
           "imageUrl": "https://noemamag.imgix.net/2026/09/test1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=16bdc40f0490fb1c03a8c60701b07c35"
-        },
-        {
-          "id": "https://www.noemamag.com/your-perception-of-time-is-in-fact-warped",
-          "author": "Mike Mariani",
-          "description": "The post Your Perception Of Time Is, In Fact, Warped appeared first on NOEMA.",
-          "link": "https://www.noemamag.com/your-perception-of-time-is-in-fact-warped",
-          "publishedOn": "2026-09-03T16:29:42.000Z",
-          "wordCount": 11211,
-          "title": "Your Perception Of Time Is, In Fact, Warped",
-          "imageUrl": "https://noemamag.imgix.net/2026/08/EleniDebo-Noema-TimeFlies-Illustration.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=434a6720fd627f8aa31a1bc7a1a7a01d"
         }
       ]
     },
@@ -4107,6 +4123,56 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=567121",
+          "author": "Nico Savidge",
+          "description": "Certain properties on College, Solano and North Shattuck will have five- or seven-story height caps, in a compromise to allay fears of development that destroys the popular shopping districts.",
+          "link": "https://www.berkeleyside.org/2026/12/02/berkeley-corridors-zoning-elmwood-college-solano-shattuck",
+          "publishedOn": "2026-12-03T00:59:50.000Z",
+          "wordCount": 9748,
+          "title": "Council approves limited zoning changes raising height limits in Elmwood and North Berkeley",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/06/Elmwood-103.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567170",
+          "author": "Alex N. Gecan",
+          "description": "A rented U-Haul truck broke down climbing the hill, spilling either motor oil or transmission fluid, leading some other vehicles to slide to the curb or stall in the road, fire officials said.",
+          "link": "https://www.berkeleyside.org/2026/12/02/berkeley-hills-marin-avenue-road-closure-euclid-hilldale",
+          "publishedOn": "2026-12-03T00:23:25.000Z",
+          "wordCount": 7989,
+          "title": "Engine fluid spill briefly closes Marin Avenue as cars slip out of control",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2022/02/large-IMG_7338.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567135",
+          "author": "Natalie Orenstein",
+          "description": "From dosas to uthappams, foods from India’s southern states are now widely available in Berkeley and Oakland.",
+          "link": "https://www.berkeleyside.org/2026/12/02/south-indian-cuisine-bangalore-blues-idly-id-east-bay",
+          "publishedOn": "2026-12-02T20:49:36.000Z",
+          "wordCount": 10644,
+          "title": "Beyond naan: Regional South Indian cuisine is exploding in the East Bay",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/large-Bangalore-Blues-18.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567129",
+          "author": "Alex N. Gecan",
+          "description": "Police say Gaith pointed a gun at his wife while their toddler was in the other room. Gaith is co-owner of Jaffa Coffee Roasters.",
+          "link": "https://www.berkeleyside.org/2026/12/02/berkeley-council-candidate-handgun-arrest",
+          "publishedOn": "2026-12-02T20:39:54.000Z",
+          "wordCount": 8373,
+          "title": "Berkeley City Council candidate Majdi Gaith faces gun, child endangerment charges",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/11/20260821_FlockFest_EG_027.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=566921",
+          "author": "Felicia Mello",
+          "description": "The Supreme Court rebuffed the Trump administration over funding cuts to University of California researchers last month, but $21 million in science grants at UC Berkeley remains in flux.",
+          "link": "https://www.berkeleyside.org/2026/12/02/uc-berkeley-national-science-foundation-grant-suspensions-trump",
+          "publishedOn": "2026-12-02T15:15:00.000Z",
+          "wordCount": 9836,
+          "title": "UC Berkeley science grants still in limbo even as UC researchers notch wins against Trump administration",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/11/image-48.png"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567086",
           "author": "Karina Ioffee",
@@ -7186,66 +7252,6 @@
           "wordCount": 6876,
           "title": "Baba’s House, 13 Orphans announce final days, and 2 Oakland restaurants shut down after 20 years",
           "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/13-Orphans-tea-plate-Mumana.jpg?fit=1485%2C1010&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562393",
-          "author": "Momo Chang",
-          "description": "Laderach Switzerland, Broken Dreams, Angela's Eatery, and El Balompie are among the recent restaurant debuts around the East Bay.",
-          "link": "https://www.berkeleyside.org/2026/09/04/east-bay-open-laderach-angelas-broken-dreams-balompie",
-          "publishedOn": "2026-09-04T16:00:00.000Z",
-          "wordCount": 8688,
-          "title": "Swiss chocolate giant, new Vietnamese, Afghan and Salvadoran options mark August openings",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/laderach-switzerland.jpg?fit=1365%2C1249&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=561979",
-          "author": "Vanessa Arredondo",
-          "description": "Berkeley Unified serves more than 1,100 students with special needs, but navigating services can be complicated. We created this guide to help families understand the system and get support.",
-          "link": "https://www.berkeleyside.org/2026/09/04/busd-special-education-services-guide-faq",
-          "publishedOn": "2026-09-04T14:00:00.000Z",
-          "wordCount": 10192,
-          "title": "Does your Berkeley student have a disability? Here’s what to know about BUSD’s special education services.",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/08/BUSD-First-day-of-school-2022.jpg?fit=1600%2C1068&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562395",
-          "author": "Vanessa Arredondo",
-          "description": "Hemos creado una guía para ayudar a las familias a entender el sistema de educación especial de BUSD y obtener apoyo.",
-          "link": "https://www.berkeleyside.org/2026/09/04/guia-busd-educacion-especial-servicios-para-estudiantes-con-discapacidad",
-          "publishedOn": "2026-09-04T13:59:00.000Z",
-          "wordCount": 11176,
-          "title": "¿Tiene su hijo(a) que estudia en Berkeley alguna discapacidad?",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2022/10/large-BUSD-First-day-of-school-2022.-6-1.jpg?fit=1600%2C1068&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562405",
-          "author": "Berkeleyside Staff",
-          "description": "Also: Law Students for Justice in Palestine says it was banned from tabling at Berkeley Law’s activities fair because of the group’s bylaw barring Zionist speakers.",
-          "link": "https://www.berkeleyside.org/2026/09/03/the-wire-norways-new-king-is-uc-berkeley-alum-goat-on-the-loose-in-the-city",
-          "publishedOn": "2026-09-04T00:29:00.000Z",
-          "wordCount": 7398,
-          "title": "The Wire: Norway’s new king is UC Berkeley alum; loose goat found",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/AP26244395553220.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562389",
-          "author": "Momo Chang",
-          "description": "The talent behind Bake Sum, Grand Opening and other celebrated bakeries reveal the training grounds for their taste buds.",
-          "link": "https://www.berkeleyside.org/2026/09/03/east-bay-bakeries-influenced-new-asian-american-bakers",
-          "publishedOn": "2026-09-03T19:23:50.000Z",
-          "wordCount": 8455,
-          "title": "The East Bay bakeries that spawned a new generation of Asian American pastry chefs",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/MelissaChou-AsianBakeries-4-Thay-Chang-Nguyen.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562386",
-          "author": "Nico Savidge",
-          "description": "Public health officials have issued a warning to doctors after identifying five rabid bats so far this year.",
-          "link": "https://www.berkeleyside.org/2026/09/03/rabid-bats-berkeley",
-          "publishedOn": "2026-09-03T18:50:16.000Z",
-          "wordCount": 7407,
-          "title": "Berkeley sees uptick in rabid bat cases",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/image.png"
         }
       ]
     },
@@ -10435,16 +10441,6 @@
           "wordCount": 12229,
           "title": "Vegan Blueberry Cobbler",
           "imageUrl": "https://jessicainthekitchen.com/wp-content/uploads/2026/08/Vegan-Blueberry-Cobbler-18.jpg"
-        },
-        {
-          "id": "https://jessicainthekitchen.com/?p=79881",
-          "author": "Jessica Hylton",
-          "description": "Rich marinara sauce, melty vegan mozzarella, and protein-packed lentils all stuffed into juicy, tender zucchini boats? Yes please! This Italian-inspired side (or entrée) is easy enough to make on a Monday night and impressive enough to bring to your next snazzy event.",
-          "link": "https://jessicainthekitchen.com/stuffed-zucchini-boats/",
-          "publishedOn": "2026-09-03T14:00:00.000Z",
-          "wordCount": 13215,
-          "title": "Stuffed Zucchini Boats",
-          "imageUrl": "https://jessicainthekitchen.com/wp-content/uploads/2026/08/Stuffed-Zucchini-Boats-14.jpg"
         }
       ]
     },
@@ -10470,6 +10466,26 @@
       "feedUrl": "https://www.mcsweeneys.net/rss.xml",
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
+        {
+          "id": "https://www.mcsweeneys.net/articles/introducing-talking-flock-cameras",
+          "author": "Michael Smith",
+          "description": "Panoptic Intrusitech Enterprises is proud to announce our latest innovation in surveillance and security technology. Through the tireless efforts of our technicians and engineers, and generous backing by a half-dozen shady venture capital firms named after Tolkien characters, we present to you: Talking Flock Cameras.\n For reasons we find difficult to comprehend, the public doesn’t seem to enjoy Flock cameras. They ridicule them, demand their removal, and occasionally resort to barbaric sabotage. So often in society, those who cannot speak out find themselves at the receiving end of oppressive and abusive treatment by the prejudiced masses. No longer. Our product gives a voice to the voiceless. Until now, Flock cameras have been inanimate objects that are easy to abuse and misunderstand. No…",
+          "link": "https://www.mcsweeneys.net/articles/introducing-talking-flock-cameras",
+          "publishedOn": "2026-12-02T17:29:00.000Z",
+          "wordCount": 3029,
+          "title": "Introducing:  Talking Flock Cameras",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/bt85t5az78qoxoh6mvt1x8bh3epb"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/the-wheels-on-the-bus-updated-for-the-us-public-transit-crisis",
+          "author": "Talia Argondezzi",
+          "description": "The wheels on the bus go round and round, \n round and round, round and round.\n The wheels on the bus go round and round, all through the town.\n Well, not all through, not to the grocery store or office park or anything, but through most of the central parts of town.\n The horn on the bus goes “Beep beep beep; \n beep beep beep; beep beep beep.”\n The horn on the bus goes “Beep beep beep” at a cyclist trying to navigate a town without bike or bus lanes.\n The wipers on the bus don’t work at all, \n work at all, work at all.\n The wipers on the bus don’t work at all, due to decades of deferred maintenance.\n The wheels on the bus go round and round, \n round and round, round and round.\n The wheels on the bus go round and round, all through—I mean, to be honest, it’s only along one north-south and on…",
+          "link": "https://www.mcsweeneys.net/articles/the-wheels-on-the-bus-updated-for-the-us-public-transit-crisis",
+          "publishedOn": "2026-12-02T13:00:00.000Z",
+          "wordCount": 2962,
+          "title": "“The Wheels on the Bus,” Updated for the U.S. Public Transit Crisis",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/h9xitfko4dwzf28gbdku75ntzbhz"
+        },
         {
           "id": "https://www.mcsweeneys.net/articles/i-a-member-of-the-trump-administration-am-here-to-remind-you-yet-again-that-nothing-is-our-fault",
           "author": "Jill Twiss",
@@ -11959,46 +11975,6 @@
           "wordCount": 2593,
           "title": "Selected Calendar Times for Someone Self-Employed Who Works from Home",
           "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/xoyon8akz05j9bq0bktoki7vahe4"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/why-we-must-return-to-the-office-to-use-ai-in-person",
-          "author": "Jonathan Zeller",
-          "description": "When I awoke on RTO Day (officially “Remain to Office,” since management maintained that I’d misremembered and we’d always been in office six days a week), I was not as excited as I should have been. I felt queasy at the thought of signing the Memorandum of Loving RTO as a condition of my continued employment.\n I was an Associate Slop Doula for Mondo Mayo, founded as a mayonnaise company, which now sells consumer packaged goods, software as a service, and surveillance technology, and is one of three large corporations remaining on Earth. At the time, I didn’t think a full, six-day-per-week, fourteen-hour-per-day, in-office schedule was necessary to discharge my duties clicking the GENERATE button, followed by the APPROVE button, thousands of times a day on SlurryHose. But experience has sh…",
-          "link": "https://www.mcsweeneys.net/articles/why-we-must-return-to-the-office-to-use-ai-in-person",
-          "publishedOn": "2026-09-04T17:00:00.000Z",
-          "wordCount": 3286,
-          "title": "Why We Must Return to the Office to Use AI in Person",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/okzkybhv2tecwxbvm0c2u9tkyibz"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/about-our-super-el-nino-climate-crisis-accurate-hot-pilates-studio",
-          "author": "Claire Guinan",
-          "description": "Here at DIE HOT Pilates (SoHo), we do things a little differently.\n We’re your new favorite fitness fusion studio blending elements of Pilates, barre, yoga, drought, inclement weather, the 1930s Dust Bowl, Zara Larsson, HIIT, cardio, cardiac arrest, and fun.\n Our UNIQLO-adjacent studio is temperature-controlled to a steamy 92 degrees with 47.5 percent humidity using a combination of infrared heat and greenhouse gases. This terroir provides detox, offers a deeper stretch, and preps the body’s cardiovascular and respiratory systems for the upcoming Super El Niño, during which the planet will experience subsurface heat anomalies in the equatorial Pacific Ocean, triggering a devastating ecological chain reaction.\n But we don’t balk at the heat. We say, “Bring it on, sis.” Just because those se…",
-          "link": "https://www.mcsweeneys.net/articles/about-our-super-el-nino-climate-crisis-accurate-hot-pilates-studio",
-          "publishedOn": "2026-09-04T12:00:00.000Z",
-          "wordCount": 2580,
-          "title": "About Our Super El Niño Climate Crisis–Accurate Hot Pilates Studio",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/dx03uxvy7b4pfomvy0yknsyzykta"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/im-your-friend-who-just-doesnt-do-politics",
-          "author": "Noah Seligman",
-          "description": "Look, we’ve known each other for how many years now? You remember how we met, of course. We’re current or former work colleagues whose kids go to school or play sports together or some other extracurricular activity, so we connected on LinkedIn, Facebook, Twitter, and in our book club.\n The point is, we’re friends. So we can talk about a lot of things, but not politics. Anyway, what do you think of Anthony Fauci not answering questions about how he worked directly with China to spread COVID and hurt Donald Trump in the election? Isn’t politics messy? That’s why I stay away from it.\n I just have other interests, I guess, apart from politics. Did I tell you I’m working with the PTA in the school library to remove any books with objectionable content as I define it? It’s actually pretty easy …",
-          "link": "https://www.mcsweeneys.net/articles/im-your-friend-who-just-doesnt-do-politics",
-          "publishedOn": "2026-09-03T17:01:00.000Z",
-          "wordCount": 2607,
-          "title": "I’m Your Friend Who Just Doesn’t “Do Politics”",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/92zg4iwpn9qjnbkb4cuu5y4jav0r"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/voice-of-witness-returns-to-mcsweeneys",
-          "author": "Amanda Uhle",
-          "description": "Hi everyone,\n What a pleasure to share some wonderful news about the crucial work of our longtime sister organization, Voice of Witness, publisher of dozens of incredible books illuminating human rights crises.\n As you may know, the leadership of VOW made the difficult decision to wind down operations as a standalone nonprofit at the end of May 2026. While this marks the end of an extraordinary chapter, it’s also a thrilling new beginning. McSweeney’s will carry forward VOW’s crucial publishing work by stewarding their backlist of books and commissioning new oral history projects. We will also be adding new tools, including a new video component, so that we can react as quickly as possible to human rights crises.\n To that end, we’ve deployed journalist Jean Marseille to Port-au-Prince to r…",
-          "link": "https://www.mcsweeneys.net/articles/voice-of-witness-returns-to-mcsweeneys",
-          "publishedOn": "2026-09-03T13:22:00.000Z",
-          "wordCount": 2639,
-          "title": "Voice of Witness Returns to McSweeney’s",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/u73ha3r5ldsofusmvdjods3b2pnf"
         }
       ]
     },
@@ -13770,22 +13746,6 @@
             "length": "186891"
           },
           "imageUrl": "https://www.eff.org/files/banner_library/adm-bureaucratic-final-1200x600.jpg"
-        },
-        {
-          "id": "112338 at https://www.eff.org",
-          "author": "Betty Gedlu",
-          "description": "A federal court in Massachusetts has ruled that copyright holders can issue online takedown notices based on a subjective belief of copyright infringement, even when that belief is unreasonable and self-serving. The case was brought by our client, Channel 781 News, after takedown notices temporarily shut down the citizen journalism group's YouTube channel. We think the court set the bar far too low for copyright takedowns, and we plan to appeal.\nChannel 781 is a group of independent, volunteer journalists who report on local affairs in Waltham, Massachusetts. That includes posting short, newsworthy excerpts from recordings of city government meetings produced by Waltham Community Access Corporation (WCAC), the city's public access television station.\nIn September 2023, WCAC sent three copy…",
-          "link": "https://www.eff.org/deeplinks/2026/09/court-rules-against-citizen-journalists-dmca-takedown-case-eff-will-appeal",
-          "publishedOn": "2026-09-03T19:11:56.000Z",
-          "wordCount": 2131,
-          "title": "Court Rules Against Citizen Journalists in DMCA Takedown Case—EFF Will Appeal",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/fair-use-og-1.png",
-            "alt": "4 volume controls for fair use on purple background",
-            "type": "image/png",
-            "length": "7773"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/fair-use-og-1.png"
         }
       ]
     },
@@ -14023,16 +13983,6 @@
           "wordCount": 2376,
           "title": "Virtual worlds",
           "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/09/Virtual_Worlds_Sharecard.jpg"
-        },
-        {
-          "id": "https://worksinprogress.co/issue/all-the-microbes-you-cant-have/",
-          "author": null,
-          "description": "We’ve invented microbes that can eat plastic, detect landmines, and extract rare metals. They’ve been swallowed by a black hole.",
-          "link": "https://worksinprogress.co/issue/all-the-microbes-you-cant-have/",
-          "publishedOn": "2026-09-03T21:16:56.000Z",
-          "wordCount": 3315,
-          "title": "All the microbes you can’t have",
-          "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/09/All_The_Microbes_You_Cant_Have_Sharecard.jpg"
         }
       ]
     }
