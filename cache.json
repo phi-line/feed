@@ -693,6 +693,46 @@
       "siteUrl": "https://www.404media.co/",
       "articles": [
         {
+          "id": "6b11c490e09d6f000146e30c",
+          "author": "Joseph Cox",
+          "description": "Government malware was on the Apple App Store; we've living in a golden age of dumb tech ads; and a unique way to listen to Sandstorm.",
+          "link": "https://www.404media.co/podcast-government-malware-was-on-apples-app-store-for-months/",
+          "publishedOn": "2026-12-03T19:39:03.000Z",
+          "wordCount": 1056,
+          "title": "Podcast: Government Malware Was on Apple’s App Store for Months",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/malwarethumbnail.png"
+        },
+        {
+          "id": "6b11b5627033e500014c6b70",
+          "author": "Becky Ferreira",
+          "description": "A comprehensive review of Mars past and present habitability suggests that “thousands of sites…could be examined for evidence for ancient life” and “localized niches” of the red planet may still be habitable today.",
+          "link": "https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/",
+          "publishedOn": "2026-12-03T19:00:00.000Z",
+          "wordCount": 1992,
+          "title": "Alien Life on Mars Could Be Hiding Underground, Scientists Say",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/data-src-image-de09aa07-23f9-4e04-914d-2d84a8f40703-1-1.jpeg"
+        },
+        {
+          "id": "6b11a3dd7033e5000149752b",
+          "author": "Samantha Cole",
+          "description": "A really bad graphic design job, the Jensen livestream, and more.",
+          "link": "https://www.404media.co/challenging-might-be-an-understatement/",
+          "publishedOn": "2026-12-03T17:30:19.000Z",
+          "wordCount": 1466,
+          "title": "'Challenging' might be an understatement",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/FLOCK-02.jpg"
+        },
+        {
+          "id": "6b117dde7033e500014969d9",
+          "author": "Samantha Cole",
+          "description": "The designer's time working for ISIS was plagued by an overbearing boss nicknamed \"The Nightmare.\"",
+          "link": "https://www.404media.co/graphic-designer-for-isis-sentenced-to-15-years-in-prison/",
+          "publishedOn": "2026-12-03T14:45:13.000Z",
+          "wordCount": 1217,
+          "title": "Graphic Designer for ISIS Sentenced to 15 Years in Prison",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-03-at-9.35.11---AM-1.png"
+        },
+        {
           "id": "6b10621d99ba8f0001f04dd1",
           "author": "Joseph Cox",
           "description": "“Today we are sharing the news that we have made the difficult decision to reduce our headcount by 28%,” an internal email obtained by 404 Media reads.",
@@ -2841,16 +2881,6 @@
           "wordCount": 1708,
           "title": "We Are Going to Be Okay: A Three Year Anniversary Events Recap",
           "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/20260903_193357-1-1.jpg"
-        },
-        {
-          "id": "6a9c33690c4e9a0001b3c33a",
-          "author": "Becky Ferreira",
-          "description": "Using an advanced new instrument, scientists observed Einstein’s equivalence principle on a free-falling quantum object, demonstrating that this prediction of general relativity also holds up in quantum physics.",
-          "link": "https://www.404media.co/breakthrough-quantum-test-resolves-a-major-cosmic-mystery/",
-          "publishedOn": "2026-09-05T15:24:33.000Z",
-          "wordCount": 2411,
-          "title": "Breakthrough Quantum Test Resolves a Major Cosmic Mystery",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/09/image2.jpg"
         }
       ]
     },
@@ -3107,17 +3137,6 @@
           "title": "The Feds Are Spying on Your Bank Account",
           "itunes": {},
           "imageUrl": null
-        },
-        {
-          "id": "https://reason.com/?p=8400316",
-          "author": "Jacob Sullum",
-          "description": "The habitually dishonest department uncritically accepted a story that was immediately contradicted by video footage and physical evidence.",
-          "link": "https://reason.com/2026/09/04/a-federal-indictment-charges-an-ice-officer-with-lying-about-a-shooting-that-dhs-eagerly-defended/",
-          "publishedOn": "2026-09-04T21:00:06.000Z",
-          "wordCount": null,
-          "title": "A Federal Indictment Charges an ICE Officer With Lying About a Shooting That DHS Eagerly Defended",
-          "itunes": {},
-          "imageUrl": null
         }
       ]
     },
@@ -3362,6 +3381,16 @@
       "feedUrl": "https://xkcd.com/rss.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "2ecb0fe07f253fc744c18577a32a64b584d52cfc",
+          "author": null,
+          "description": "xkcd shop",
+          "link": "https://store.xkcd.com/",
+          "publishedOn": "2026-12-03T05:00:00.000Z",
+          "wordCount": 4354,
+          "title": "the xkcd store is back",
+          "imageUrl": null
+        },
         {
           "id": "https://xkcd.com/3332/",
           "author": null,
@@ -3777,6 +3806,16 @@
       "siteUrl": "https://www.noemamag.com",
       "articles": [
         {
+          "id": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+          "author": "James O'Sullivan",
+          "description": "The post Intellectual Debt After Generative AI appeared first on NOEMA.",
+          "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+          "publishedOn": "2026-12-03T14:19:30.000Z",
+          "wordCount": 10731,
+          "title": "Intellectual Debt After Generative AI",
+          "imageUrl": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0"
+        },
+        {
           "id": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
           "author": "Claire Wilmot",
           "description": "The post A Wikipedia Of Alternative Facts? appeared first on NOEMA.",
@@ -4123,6 +4162,76 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=567263",
+          "author": "Skylla Mumana",
+          "description": "Two months after securing their first union contract, Blue Bottle workers allege Berkeley closure is an attempt to push out unionized staff.",
+          "link": "https://www.berkeleyside.org/2026/12/03/blue-bottle-downtown-berkeley-closing-union-dispute",
+          "publishedOn": "2026-12-04T00:33:49.000Z",
+          "wordCount": 8936,
+          "title": "Downtown Berkeley Blue Bottle to close; staff claim unfair labor practices",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/BlueBottle-DwtwnBerkeley-Exterior-Lapan.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567225",
+          "author": "Ella Jackson &#124; KQED",
+          "description": "Tuesday’s filing asked Google to roll back its classroom AI, calling the technology “defective.”",
+          "link": "https://www.berkeleyside.org/2026/12/03/berkeley-parent-joins-class-action-lawsuit-against-google-classroom-ai",
+          "publishedOn": "2026-12-03T21:23:20.000Z",
+          "wordCount": 8347,
+          "title": "Berkeley parent joins class action lawsuit against Google Classroom AI",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/AP26085850519667.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567218",
+          "author": "Skylla Mumana",
+          "description": "When holiday plans go awry, Chinese restaurants save the day. Plus a standout salad, an homage to casserole and  the latest East Bay food news.",
+          "link": "https://www.berkeleyside.org/2026/12/03/thanksgiving-chinese-restaurants-east-bay",
+          "publishedOn": "2026-12-03T20:15:00.000Z",
+          "wordCount": 8268,
+          "title": "The unsung heroes of the holidays: Chinese restaurants, and a salad worth celebrating",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/jason-hu-lqeN1qxdIbE-unsplash-scaled-1.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567144",
+          "author": "Joanne Furio",
+          "description": "The book co-edited by Lainey Feingold offers guidance on such digital accessibility topics as AI, healthcare and emergency preparedness. Other new books: A Berkeley therapist on raising “anti-doomers,” and a scholar reflects on violence, love and Buddhism.",
+          "link": "https://www.berkeleyside.org/2026/12/03/berkeley-lawyer-pushed-banks-toward-talking-atms-her-new-book-promotes-disability-inclusion-in-all-things-tech",
+          "publishedOn": "2026-12-03T19:28:47.000Z",
+          "wordCount": 10075,
+          "title": "Berkeley lawyer pushed banks toward talking ATMs. Her new book promotes ‘disability inclusion in all things tech’",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Digital-Accessibility-Ethics.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567051",
+          "author": "Berkeleyside Staff",
+          "description": "Join our independent nonprofit newsroom and help Berkeley residents understand the inner workings of their K-12 school system and issues affecting youth, while also covering other important stories in the city.",
+          "link": "https://www.berkeleyside.org/2026/12/03/job-alert-berkeleyside-is-hiring-an-education-reporter",
+          "publishedOn": "2026-12-03T17:23:57.000Z",
+          "wordCount": 9405,
+          "title": "Job alert: Berkeleyside is hiring an education reporter",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/image.png"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567183",
+          "author": "Karen Nguyen Vo",
+          "description": "Other events include a holiday puzzle party, a toy swap at the West Branch Library and a winter weather preparedness fair.",
+          "link": "https://www.berkeleyside.org/2026/12/03/around-berkeley-a-very-scrumpy-holiday-carol-winter-on-solano-east-bay-print-sale",
+          "publishedOn": "2026-12-03T16:42:45.000Z",
+          "wordCount": 9013,
+          "title": "Around Berkeley: A Very Scrumpy Holiday Carol, Winter on Solano, East Bay Print Sale",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/scrump_the_marsh.png"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=566834",
+          "author": "Family and friends of Anthony Sandberg",
+          "description": "Over 45 years, tens of thousands of people attended his sailing school.",
+          "link": "https://www.berkeleyside.org/2026/12/03/remembering-anthony-sandberg-who-founded-ocsc-sailing-at-the-berkeley-marina",
+          "publishedOn": "2026-12-03T13:00:00.000Z",
+          "wordCount": 8377,
+          "title": "Remembering Anthony Sandberg, who founded OCSC Sailing at the Berkeley Marina",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/11/anthony_sandberg.png?fit=1994%2C1226&ssl=1"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567121",
           "author": "Nico Savidge",
@@ -7232,26 +7341,6 @@
           "wordCount": 8955,
           "title": "Shop Talk: Ledger’s Liquors changes hands; new family-owned vet clinic opens on Shattuck",
           "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/large-Sips-Berkeley-1.jpg?fit=1600%2C1200&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562467",
-          "author": "Nico Savidge",
-          "description": "Longtime critics of the project allege the plan for new protected bike lanes violates California environmental law and the Americans with Disabilities Act.",
-          "link": "https://www.berkeleyside.org/2026/09/04/hopkins-bike-lane-lawsuit-project-ceqa",
-          "publishedOn": "2026-09-04T21:49:38.000Z",
-          "wordCount": 7721,
-          "title": "Hopkins bike lane opponents sue to block project",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/Natera_230121_024_BikeRallyHopkins_06.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562447",
-          "author": "Momo Chang",
-          "description": "A running list of restaurants that have recently closed in Berkeley, Oakland, Richmond, and beyond.",
-          "link": "https://www.berkeleyside.org/2026/09/04/babas-house-13-orphans-samurai-sushi-pagarung-thai-close",
-          "publishedOn": "2026-09-04T19:00:00.000Z",
-          "wordCount": 6876,
-          "title": "Baba’s House, 13 Orphans announce final days, and 2 Oakland restaurants shut down after 20 years",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/13-Orphans-tea-plate-Mumana.jpg?fit=1485%2C1010&ssl=1"
         }
       ]
     },
@@ -7338,16 +7427,6 @@
           "wordCount": 4725,
           "title": "Meera Sodha’s vegetarian recipe for mushroom claypot rice",
           "imageUrl": "https://i.guim.co.uk/img/media/f1f6a2f4fc4f900a8494985bf062696d78998a1d/15_2563_4317_3451/master/4317.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=67ca02022ca6e1d48de39550e14e86d2"
-        },
-        {
-          "id": "https://www.theguardian.com/food/2026/sep/05/vegetarian-kacang-pool-recipe-malaysian-bean-stew-meera-sodha",
-          "author": "Meera Sodha",
-          "description": "A delicious and triumphant blend of Levantine and Malay cuisines\nThis is a dish with roots in ancient Egypt. There, it started life as ful medames, the famous fava bean dish lightly seasoned with cumin, garlic and lemon. Then it was, reportedly, brought to Johor in Malaysia by Arab traders. It has since been adopted and adapted with a fierce sort of love, plus more spice and a tin of baked beans. I adore it. It’s a very delicious dinner and a triumphant blend of two cuisines.\n Continue reading...",
-          "link": "https://www.theguardian.com/food/2026/sep/05/vegetarian-kacang-pool-recipe-malaysian-bean-stew-meera-sodha",
-          "publishedOn": "2026-09-05T05:00:26.000Z",
-          "wordCount": 4621,
-          "title": "Meera Sodha’s vegetarian recipe for kacang pool, or Malaysian bean stew",
-          "imageUrl": "https://i.guim.co.uk/img/media/43b4dfeb18e830879e72f8a1df02bf91a0475e67/0_1434_5115_4093/master/5115.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8a4b4d1b40b11e625db8ed69c6ac1bd2"
         }
       ]
     },
@@ -7438,6 +7517,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A",
       "siteUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=5E-yIjq2U-8",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=5E-yIjq2U-8",
+          "publishedOn": "2026-12-03T10:00:33.000Z",
+          "wordCount": null,
+          "title": "Interpol: Tiny Desk Concert",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=a2SZXL1at0I",
           "author": null,
@@ -7907,16 +7996,6 @@
           "wordCount": null,
           "title": "Ratboys: Tiny Desk Concert",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/NG_pDxq0czw",
-          "author": null,
-          "description": "Madison Square Garden is Harry's house until Oct. 31. Harry Styles is performing a 30-night residency to promote his new album, Kiss All The Time. Disco, Occ...",
-          "link": "https://www.youtube.com/shorts/NG_pDxq0czw",
-          "publishedOn": "2026-09-04T19:00:36.000Z",
-          "wordCount": 3832,
-          "title": "Madison Square Garden is Harry's house until Oct. 31.",
-          "imageUrl": "https://i.ytimg.com/vi/NG_pDxq0czw/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLBjEKkS5Gvgyob_tAFM9WCKiviong"
         }
       ]
     },
@@ -10153,6 +10232,16 @@
       "siteUrl": "https://jessicainthekitchen.com/",
       "articles": [
         {
+          "id": "https://jessicainthekitchen.com/?p=84444",
+          "author": "Jessica Hylton",
+          "description": "Give the Christmas cookies a run for their money with this moist, tender vegan gingerbread cake. Full of rich, sweet molasses and a generous helping of warming spices, it might tempt Santa to stick around for a second slice. So make sure to tuck some away for yourself.",
+          "link": "https://jessicainthekitchen.com/vegan-gingerbread-cake/",
+          "publishedOn": "2026-12-03T15:00:00.000Z",
+          "wordCount": 8627,
+          "title": "Vegan Gingerbread Cake",
+          "imageUrl": "https://jessicainthekitchen.com/wp-content/uploads/2026/11/Vegan-Gingerbread-cake_22.jpg"
+        },
+        {
           "id": "http://theblog.jessikerbakes.com/rum-balls/",
           "author": "Jessica Hylton",
           "description": "A little chocolate, a little coconut, and a splash of rum? Now that's a Christmas treat. These chewy 20-minute rum balls are made with just a few ingredients and coated in whatever sweet treat you're in the mood for. Whether you roll them in cocoa powder, coconut flakes, or rainbow sprinkles, you're going to want them on your holiday cookie tray this year (and every year after).",
@@ -10466,6 +10555,46 @@
       "feedUrl": "https://www.mcsweeneys.net/rss.xml",
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
+        {
+          "id": "https://www.mcsweeneys.net/articles/has-anyone-considered-that-children-might-be-the-real-problem-with-guns-in-schools",
+          "author": "Jack Loftus",
+          "description": "“Conservative Supreme Court justices on Wednesday indicated they could strike down broad bans on AR-15-style semiautomatic rifles while potentially allowing states to impose other restrictions on the firearm beloved among gun enthusiasts but also used in various mass shootings.” – NBC News\n - - -\nAfter decades of trying to reconcile the presence of children and firearms in America’s schools, I wonder whether we’ve been approaching the problem from the wrong direction. Given the considerable legal, political, and cultural obstacles to removing firearms from the equation, perhaps the more expedient solution would be to expel all K–12 students and reserve classrooms exclusively for firearms.\n Handguns, long guns, shotguns, howitzers. These sorts of things. Although this would represent a sign…",
+          "link": "https://www.mcsweeneys.net/articles/has-anyone-considered-that-children-might-be-the-real-problem-with-guns-in-schools",
+          "publishedOn": "2026-12-04T00:30:00.000Z",
+          "wordCount": 3093,
+          "title": "Has Anyone Considered That Children Might Be the Real Problem with Guns in Schools?",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/yk4opbocsxouy1iglyktzrefpx7k"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/ask-your-doctor-if-deli-meat-could-be-right-for-you",
+          "author": "Andrea Ryan",
+          "description": "I used to suffer through my days. Headaches, dry eyes, depression, eczema. Then, I talked to my doctor about Deli Meat.\n Deli Meat is a chewable over-the-counter supplement designed to improve your quality of life. Most patients experience relief within minutes of taking Deli Meat.\n When the unique combination of sodium, fat, and nitrates slides down your gullet, your body instantly erupts with endorphins, healing you of all ailments. The thin slicing of Deli Meat lets your body access nutrients more efficiently through maximized surface area, without the aggravation of mastication that other food products require.\n To purchase Deli Meat, head to the back of any major grocery store and take a ticket at the Deli Counter, now called the Pharmeatcy. When your number is called, provide details…",
+          "link": "https://www.mcsweeneys.net/articles/ask-your-doctor-if-deli-meat-could-be-right-for-you",
+          "publishedOn": "2026-12-03T18:30:00.000Z",
+          "wordCount": 2917,
+          "title": "Ask Your Doctor If Deli Meat Could Be Right for You",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/4ioddhbwijmhdp3f3vyx9wske2nm"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/psychopines",
+          "author": "Ali Fitzgerald",
+          "description": "Underground Artists is an ongoing comic by Ali Fitzgerald (Hungover Bear & Friends) that follows woodland creatures as they create art and search out whimsy in a bleak forest.\n - - -",
+          "link": "https://www.mcsweeneys.net/articles/psychopines",
+          "publishedOn": "2026-12-03T17:00:00.000Z",
+          "wordCount": 2352,
+          "title": "Psychopines",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/3afcfwjyct2xh0cf4j2rd6h18evz"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/an-open-letter-to-baseball-team-owners-who-have-my-full-support-to-cancel-next-season",
+          "author": "Ian Hosking",
+          "description": "Dear Baseball Team Owners,\n Congratulations on locking the players out of your ballparks. Hearing the news about your stalled negotiations with the MLB Players Association, some fans might still hold out hope for a normal baseball season after both sides reach a mutually beneficial agreement, but not me. Because I know that you’ve got something better than hope: You’ve got faith. Specifically, bad faith.\n The current combined value of your teams is over $90 billion. You are more profitable than Apple AirPods. You are worth more than the GDP of Slovenia. You have enough money to cure an entire disease, and enough self-control to not. With enough hard work (from other people), I’m confident that you can hit $100 billion in no time.\n That’s why I cheer whenever I see your MLB Commissioner Rob…",
+          "link": "https://www.mcsweeneys.net/articles/an-open-letter-to-baseball-team-owners-who-have-my-full-support-to-cancel-next-season",
+          "publishedOn": "2026-12-03T13:00:00.000Z",
+          "wordCount": 3497,
+          "title": "An Open Letter to Baseball Team Owners, Who Have My Full Support to Cancel Next Season",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/1tt0utxfascp0rly3jun3z5rlrfc"
+        },
         {
           "id": "https://www.mcsweeneys.net/articles/introducing-talking-flock-cameras",
           "author": "Michael Smith",
@@ -11983,6 +12112,38 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112579 at https://www.eff.org",
+          "author": "Jacob Hoffman-Andrews",
+          "description": "This week, news broke about encryption algorithms that will affect people’s privacy. It’s a big deal, but not the end of the world. There are already better algorithms available, and while it requires a big, urgent push from industry, the message for users is simple: keep your software up to date so you’ll get the upgraded algorithms as quickly as possible. Practice digital hygiene basics, like unique passwords and two-factor authentication. That way, even if one website or service becomes less secure, you will still be safe elsewhere.\nThere were in fact two separate cryptography announcements this week, one of which has much larger immediate implications.\nThe first piece of news shows that, against a big enough quantum computer, the post-quantum standard algorithms behave differently than…",
+          "link": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+          "publishedOn": "2026-12-03T20:38:31.000Z",
+          "wordCount": 2376,
+          "title": "What This Week's Cryptography News Means for You",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/encryption-OG.png",
+            "alt": "",
+            "type": "image/png",
+            "length": "210417"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/encryption-OG.png"
+        },
+        {
+          "id": "112578 at https://www.eff.org",
+          "author": "Joe Mullin",
+          "description": "A patent grants its owner a limited monopoly over a certain technology. If a patent covers technology that is integrated into a technical standard, like streaming video, it can give it's owners leverage over an entire industry—with major consequences for consumers. \nWhen patent owners say they have inventions that are critical to a standard, the promises they make along the way matter. Often, industry standards-setting organizations will only agree to incorporate patents into a standardized technology if the patent owners agree to fair and reasonable licensing rates, sometimes called FRAND or RAND rates. If patent owners later violate those promises, there should be ways to hold them accountable. And when those violations undermine competition, they raise serious antitrust concerns.  \nIn t…",
+          "link": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny",
+          "publishedOn": "2026-12-03T20:30:16.000Z",
+          "wordCount": 2241,
+          "title": "The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/patent-troll-warning_0.png",
+            "alt": "A warning sign with a picture of a troll says &quot;do not feed the troll&quot;",
+            "type": "image/png",
+            "length": "339880"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/patent-troll-warning_0.png"
+        },
         {
           "id": "112574 at https://www.eff.org",
           "author": "Katharine Trendacosta",
@@ -13754,6 +13915,16 @@
       "feedUrl": "https://worksinprogress.co/rss.xml",
       "siteUrl": "https://worksinprogress.co/",
       "articles": [
+        {
+          "id": "https://worksinprogress.co/issue/how-the-world-wiped-out-smallpox/",
+          "author": null,
+          "description": "Eradicating smallpox cost the price of a dozen miles of highway. But it almost didn’t happen at all.",
+          "link": "https://worksinprogress.co/issue/how-the-world-wiped-out-smallpox/",
+          "publishedOn": "2026-12-03T12:57:15.000Z",
+          "wordCount": 5006,
+          "title": "How the world wiped out smallpox for under two billion dollars",
+          "imageUrl": null
+        },
         {
           "id": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
           "author": null,
