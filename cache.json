@@ -2920,6 +2920,17 @@
       "siteUrl": "https://reason.com/tag/ice/",
       "articles": [
         {
+          "id": "https://reason.com/?p=8414158",
+          "author": "Eric Boehm",
+          "description": "A new inspector general report should give Congress more reasons to overhaul or abolish ICE.",
+          "link": "https://reason.com/2026/12/04/ice-cut-training-for-thousands-of-recruits-did-markwayne-mullin-lie-to-congress-about-fixing-that/",
+          "publishedOn": "2026-12-04T20:20:17.000Z",
+          "wordCount": null,
+          "title": "ICE Cut Training for Thousands of Recruits. Did Markwayne Mullin Lie To Congress About Fixing That?",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://reason.com/?post_type=podcast&p=8413688",
           "author": "Nick Gillespie",
           "description": "Sen. Rand Paul discusses the political costs of Trump’s foreign policy, the dangers of Republican populism, and the chances of a libertarian resurgence in 2028.",
@@ -3411,6 +3422,16 @@
       "feedUrl": "https://xkcd.com/rss.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3333/",
+          "author": null,
+          "description": "",
+          "link": "https://xkcd.com/3333/",
+          "publishedOn": "2026-12-04T05:00:00.000Z",
+          "wordCount": 180,
+          "title": "Canal Construction",
+          "imageUrl": "https://imgs.xkcd.com/comics/canal_construction_2x.png"
+        },
         {
           "id": "2ecb0fe07f253fc744c18577a32a64b584d52cfc",
           "author": null,
@@ -4202,6 +4223,46 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=567331",
+          "author": "Heather Hollingsworth",
+          "description": "Cal said its housing practices are not discriminatory and that theme houses are “open to all incoming students.”",
+          "link": "https://www.berkeleyside.org/2026/12/04/trump-administration-is-investigating-uc-berkeley-and-other-colleges-over-affinity-housing-based-on-race",
+          "publishedOn": "2026-12-05T00:22:23.000Z",
+          "wordCount": 8802,
+          "title": "Trump administration is investigating UC Berkeley and other colleges over ‘affinity’ housing based on race",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/AP26008671747445.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567328",
+          "author": "Berkeleyside Staff",
+          "description": "Also: Gov. Newsom snuck millions to buy Cal new stadium lights into his final budget, and five people were displaced by a fire in their home.",
+          "link": "https://www.berkeleyside.org/2026/12/04/the-wire-ron-rivera-replaces-tosh-lupoi-as-cal-head-football-coach",
+          "publishedOn": "2026-12-04T23:58:24.000Z",
+          "wordCount": 7966,
+          "title": "The Wire: Ron Rivera replaces Tosh Lupoi as Cal head football coach",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/AP26335182459301.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567210",
+          "author": "Momo Chang",
+          "description": "Nono's Doughnuts, Braid Bakery, Burger Fix, Eggy's and Cafe Adeline were among the November restaurant openings.",
+          "link": "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open",
+          "publishedOn": "2026-12-04T22:00:00.000Z",
+          "wordCount": 10501,
+          "title": "Filipino doughnut cafe makes U.S. debut in Berkeley, plus new bakery, breakfast and burger options",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Nonos-doughnuts.jpg?fit=1420%2C920&ssl=1"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567308",
+          "author": "Nico Savidge",
+          "description": "The blighted top of Center Street became a symbol of downtown’s construction slowdown. Now crews are starting work on the 26-story Hub Berkeley development across from Cal.",
+          "link": "https://www.berkeleyside.org/2026/12/04/downtown-berkeley-housing-center-oxford-hub-construction",
+          "publishedOn": "2026-12-04T21:47:15.000Z",
+          "wordCount": 8384,
+          "title": "Work begins on huge stalled downtown Berkeley housing project",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-1.06.30-PM.png"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567302",
           "author": "Momo Chang",
@@ -12232,6 +12293,38 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112582 at https://www.eff.org",
+          "author": "Joe Mullin",
+          "description": "Congress is likely to vote next week on “must-pass” legislation that could include the STOP CSAM Act, a bill that threatens the privacy and security of anyone who uses encrypted messaging. In July, Senator Josh Hawley (R-MO) announced he had this legislation added to the Senate version of the National Defense Authorization Act (NDAA). \nLawmakers should not pass this misguided bill as currently written at all, much less include it in a defense bill like the final NDAA, a process that would sharply limit debate and changes. \nUnder federal law, it is already a serious crime to knowingly possess or distribute child sexual abuse material, or CSAM. These crimes carry stiff prison sentences. It is also illegal for online platforms to know about CSAM and not do anything about it. Online services t…",
+          "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+          "publishedOn": "2026-12-05T00:04:57.000Z",
+          "wordCount": 1636,
+          "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/icon-2019-privacy.png",
+            "alt": "",
+            "type": "image/png",
+            "length": "16605"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/icon-2019-privacy.png"
+        },
+        {
+          "id": "112583 at https://www.eff.org",
+          "author": "Erica Portnoy",
+          "description": "Earlier this week, news broke about encryption algorithms that will require an urgent push from industry to remedy. Right now, there’s a lot of work to do to protect people’s privacy, but we’re hard at work getting software like Certbot ready to protect nearly 50 million domains.\nIf you’re a current Certbot user and just need to know what to do, jump down to directions at the bottom of this post.\nWhat Is Certbot?\nEFF has a long history of helping to spread the use of encryption. Certbot is part of EFF’s successful moonshot to encrypt the entire web and ensure we can connect and communicate privately and securely on the world’s websites. The modern web is an encrypted web because EFF builds and maintains its backbone.\nSecure communications over the web rely on HTTPS, which lets browsers ver…",
+          "link": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+          "publishedOn": "2026-12-04T23:38:28.000Z",
+          "wordCount": 2315,
+          "title": "How EFF and Certbot Are Working to Protect Websites",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
+            "alt": "",
+            "type": "image/png",
+            "length": "11673"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png"
+        },
         {
           "id": "112580 at https://www.eff.org",
           "author": "Paige Collings",
