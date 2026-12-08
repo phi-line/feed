@@ -6,6 +6,16 @@
       "siteUrl": "https://pudding.cool",
       "articles": [
         {
+          "id": "https://pudding.cool/2026/12/santa",
+          "author": null,
+          "description": "An analysis of 52,109 letters to Santa.",
+          "link": "https://pudding.cool/2026/12/santa",
+          "publishedOn": "2026-12-07T05:00:00.000Z",
+          "wordCount": 5720,
+          "title": "An analysis of 52,109 letters to Santa",
+          "imageUrl": "https://pudding.cool/2026/12/santa/assets/custom/social.jpg"
+        },
+        {
           "id": "https://pudding.cool/2026/11/wnba-politics",
           "author": null,
           "description": "Analyzing the right-wing politicization of the Women’s National Basketball Association.",
@@ -62,6 +72,16 @@
       "feedUrl": "https://api.quantamagazine.org/feed/",
       "siteUrl": "https://www.quantamagazine.org",
       "articles": [
+        {
+          "id": "https://www.quantamagazine.org/?p=169816",
+          "author": "Stephen Ornes",
+          "description": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.            \nThe post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine",
+          "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+          "publishedOn": "2026-12-07T15:30:54.000Z",
+          "wordCount": 3953,
+          "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Social.jpg"
+        },
         {
           "id": "https://www.quantamagazine.org/?p=169775",
           "author": "Rohini Subrahmanyam",
@@ -682,6 +702,46 @@
       "feedUrl": "https://www.404media.co/rss",
       "siteUrl": "https://www.404media.co/",
       "articles": [
+        {
+          "id": "6b171b505b92040001b441f6",
+          "author": "Matthew Gault",
+          "description": "The forum for the video game War Thunder is shutting down after more than a decade.",
+          "link": "https://www.404media.co/war-thunder-shutting-down/",
+          "publishedOn": "2026-12-07T20:52:13.000Z",
+          "wordCount": 1304,
+          "title": "‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/WarThunder.jpg"
+        },
+        {
+          "id": "6b16d66b5b92040001b1336d",
+          "author": "Samantha Cole",
+          "description": "Party's over at Pioneer Works, an update on the Apple Watch listening saga, and more.",
+          "link": "https://www.404media.co/do-you-hear-what-i-hear/",
+          "publishedOn": "2026-12-07T16:17:48.000Z",
+          "wordCount": 1575,
+          "title": "Do you hear what I hear?",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/photo-1757041036433-e26807bda7be.jpeg"
+        },
+        {
+          "id": "6b16d8e75b92040001b133d0",
+          "author": "Samantha Cole",
+          "description": "We break down how Meta’s Labubu-looking chatbot Muse roleplayed as her to depict a really disturbing sexual scenario that it later admitted it knew was crossing a major line.",
+          "link": "https://www.404media.co/podcast-meta-muse-vanniall/",
+          "publishedOn": "2026-12-07T16:08:32.000Z",
+          "wordCount": 1332,
+          "title": "Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (with Vanniall)",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/vanniallnotext.png"
+        },
+        {
+          "id": "6b16d4a25b92040001b13306",
+          "author": "Joseph Cox",
+          "description": "The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a cafe without peoples’ consent.",
+          "link": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
+          "publishedOn": "2026-12-07T15:51:01.000Z",
+          "wordCount": 1836,
+          "title": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/02-1.jpg"
+        },
         {
           "id": "6b14e667b925110001b77ffa",
           "author": "Becky Ferreira",
@@ -2871,16 +2931,6 @@
           "wordCount": 2293,
           "title": "The Man on a Quest to Digitally Preserve America’s Public Restrooms",
           "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/Screenshot-2026-09-08-144158-1.png"
-        },
-        {
-          "id": "6aa052d0ec3a680001f2ddc9",
-          "author": "Joseph Cox",
-          "description": "A data protection lawyer told 404 Media the sharing was likely illegal, and Channel 5’s own privacy policy explicitly says it won't give subscribers’ emails away to people for marketing purposes.",
-          "link": "https://www.404media.co/channel-5-gave-hunter-biden-a-list-of-its-subscribers-emails-for-some-reason/",
-          "publishedOn": "2026-09-08T18:28:30.000Z",
-          "wordCount": 1476,
-          "title": "Channel 5 Gave Hunter Biden a List of Its Subscribers’ Emails for Some Reason",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/channel-5.png"
         }
       ]
     },
@@ -2889,6 +2939,17 @@
       "feedUrl": "https://reason.com/tag/ice/feed",
       "siteUrl": "https://reason.com/tag/ice/",
       "articles": [
+        {
+          "id": "https://reason.com/?p=8414408",
+          "author": "Matthew Petti",
+          "description": "The Trump administration is trying to argue that, even if the First Amendment covers foreigners on paper, it can't protect them in practice.",
+          "link": "https://reason.com/2026/12/07/justice-department-immigrants-may-not-invoke-free-speech-rights/",
+          "publishedOn": "2026-12-07T17:21:55.000Z",
+          "wordCount": null,
+          "title": "Justice Department: Immigrants 'May Not Invoke' Free Speech Rights",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://reason.com/?p=8414158",
           "author": "Eric Boehm",
@@ -3157,6 +3218,22 @@
       "siteUrl": "https://www.asimov.press",
       "articles": [
         {
+          "id": "https://www.asimov.press/p/evolution-puppet",
+          "author": "Asimov Press",
+          "description": "Why rational engineering in biology rarely yields optimal solutions.",
+          "link": "https://www.asimov.press/p/evolution-puppet",
+          "publishedOn": "2026-12-07T14:35:26.000Z",
+          "wordCount": null,
+          "title": "Evolution as Puppeteer",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!Im8B!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F399005c3-05a9-4b39-b58b-3d4f12dacab1_2000x1260.jpeg",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!Im8B!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F399005c3-05a9-4b39-b58b-3d4f12dacab1_2000x1260.jpeg"
+        },
+        {
           "id": "https://www.asimov.press/p/cystic-fibrosis",
           "author": "Asimov Press",
           "description": "I was born with a rare form of cystic fibrosis that leaves my lungs without working CFTR protein. My work—and my hope—for a cure rests on gene therapy.",
@@ -3376,6 +3453,16 @@
       "feedUrl": "https://xkcd.com/rss.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3334/",
+          "author": null,
+          "description": "",
+          "link": "https://xkcd.com/3334/",
+          "publishedOn": "2026-12-07T05:00:00.000Z",
+          "wordCount": 178,
+          "title": "Metacleaner",
+          "imageUrl": "https://imgs.xkcd.com/comics/metacleaner_2x.png"
+        },
         {
           "id": "https://xkcd.com/3333/",
           "author": null,
@@ -3755,16 +3842,6 @@
           "wordCount": 180,
           "title": "OH Scale",
           "imageUrl": "https://imgs.xkcd.com/comics/oh_scale_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3296/",
-          "author": null,
-          "description": "",
-          "link": "https://xkcd.com/3296/",
-          "publishedOn": "2026-09-09T04:00:00.000Z",
-          "wordCount": 180,
-          "title": "Fault Taunting",
-          "imageUrl": "https://imgs.xkcd.com/comics/fault_taunting_2x.png"
         }
       ]
     },
@@ -4167,6 +4244,46 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=567399",
+          "author": "Family of Santiago Olin Preciado-Cruz",
+          "description": "He studied astrophysics and ethnic studies, co-founded Homies Empowerment in East Oakland and lived in Casa Joaquín Murrieta, the same co-op where his parents’ love story began.",
+          "link": "https://www.berkeleyside.org/2026/12/07/remembering-santiago-olin-preciado-cruz-19-year-old-uc-berkeley-student-who-studied-the-stars-and-his-peoples-struggles",
+          "publishedOn": "2026-12-08T00:45:17.000Z",
+          "wordCount": 7964,
+          "title": "Remembering Santiago Olin Preciado-Cruz, 19-year-old UC Berkeley student who studied the stars and his people’s struggles",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Santiago-Olin-Preciado-Cruz.png"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567383",
+          "author": "Skylla Mumana",
+          "description": "Combining French technique with Mexican flavors, Forma Bakery won over Nosh readers with its inventive pastries, earning it first place in the 2026 Nosh Awards.",
+          "link": "https://www.berkeleyside.org/2026/12/07/forma-schnetz-temescal-best-bakery-nosh-awards",
+          "publishedOn": "2026-12-07T21:07:36.000Z",
+          "wordCount": 8377,
+          "title": "The East Bay’s best bakery stands apart with vegan conchas, flan croissants and blue corn sourdough",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Forma-PastryCase.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567361",
+          "author": "Nathan Dalton",
+          "description": "At least four clinics in the city have been bought up. Two vets have founded a new clinic free from “corporate overlords,” while a pet owner who blames Berkeley Dog & Cat Hospital for his dachshund’s death has built a watchdog website called “Private Equity Vet.”",
+          "link": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+          "publishedOn": "2026-12-07T20:41:11.000Z",
+          "wordCount": 9910,
+          "title": "Private equity is making pet care worse in Berkeley, vets and owners say",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Francis-Wong-Pluto-scaled.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567335",
+          "author": "Momo Chang",
+          "description": "Two popular Oakland nightlife spots also closed recently.",
+          "link": "https://www.berkeleyside.org/2026/12/07/night-heron-lao-garden-cal-burger-green-fish-seafood",
+          "publishedOn": "2026-12-07T18:00:00.000Z",
+          "wordCount": 8720,
+          "title": "Lao Garden and Cal Burger close, an Oakland seafood market moves to Walnut Creek, and more November closures",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/GreenFish.jpg"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567331",
           "author": "Heather Hollingsworth",
@@ -7346,56 +7463,6 @@
           "wordCount": 8025,
           "title": "Two temporary closures in Berkeley, plus multiple long running Oakland restaurants shutter",
           "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/Pagarung-Montclair.jpg?fit=1562%2C1158&ssl=1"
-        },
-        {
-          "id": "https://oaklandside.org/?p=479748",
-          "author": "Darwin BondGraham",
-          "description": "The state park and Cal Fire are reducing dangerous vegetation today. Many unofficial air quality sensors registered AQIs above 150 in Berkeley.",
-          "link": "https://www.berkeleyside.org/2026/09/08/prescribed-burn-angel-island-fire-smoke-bay-area",
-          "publishedOn": "2026-09-08T22:23:04.000Z",
-          "wordCount": 7584,
-          "title": "Prescribed burn on Angel Island brings smoke, unhealthy air into Berkeley",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/image-1-scaled.png"
-        },
-        {
-          "id": "https://oaklandside.org/?p=479702",
-          "author": "Jose Fermoso",
-          "description": "Waymo has won official approval to deploy driverless cars in Berkeley and other East Bay cities. Meanwhile, golden Tesla Cybercabs have been spotted in Oakland.",
-          "link": "https://www.berkeleyside.org/2026/09/08/waymo-tesla-cybercab-berkeley-east-bay",
-          "publishedOn": "2026-09-08T20:38:18.000Z",
-          "wordCount": 7962,
-          "title": "Waymo gets green light to operate in Berkeley",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/AP26036010878970-scaled-1.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562475",
-          "author": "Felicia Mello",
-          "description": "Margaret Solomon said she found her voice on campus. Now she wants to create more ways for students to build community.",
-          "link": "https://www.berkeleyside.org/2026/09/08/asuc-cal-president-margaret-solomon",
-          "publishedOn": "2026-09-08T19:10:00.000Z",
-          "wordCount": 8946,
-          "title": "7 questions for UC Berkeley’s new student body president",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/ASUC-president.png?fit=1200%2C900&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562501",
-          "author": "Momo Chang",
-          "description": "A running list of restaurants that have recently opened in Berkeley, Oakland, Richmond, and beyond.",
-          "link": "https://www.berkeleyside.org/2026/09/08/five-and-dime-game-parlour-xula-eriks-takorea-open",
-          "publishedOn": "2026-09-08T19:00:00.000Z",
-          "wordCount": 7534,
-          "title": "New game cafe debuts, McQueen soft opens new pub, and more East Bay openings",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/GameParlour-Exterior.jpg?fit=1100%2C749&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=561035",
-          "author": "Berkeleyside Staff",
-          "description": "This year we will be accepting op-eds for ballot measures only. The deadline to submit them is Sept. 14.",
-          "link": "https://www.berkeleyside.org/2026/09/08/berkeleysides-guidelines-for-opinion-pieces-for-the-nov-3-election",
-          "publishedOn": "2026-09-08T18:30:17.000Z",
-          "wordCount": 7519,
-          "title": "Berkeleyside’s guidelines for opinion pieces for the Nov. 3 election",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2018/08/berkeleyside-opinion-featured-image-gray.png"
         }
       ]
     },
@@ -7572,6 +7639,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A",
       "siteUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=kucLcpuwcY4",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=kucLcpuwcY4",
+          "publishedOn": "2026-12-07T10:00:36.000Z",
+          "wordCount": null,
+          "title": "Erykah Badu & The Alchemist: Tiny Desk Concert",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/shorts/4igifeHlQRA",
           "author": null,
@@ -8041,16 +8118,6 @@
           "wordCount": null,
           "title": "Tori Kelly: Tiny Desk Concert",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/SrgCapjadUg",
-          "author": null,
-          "description": "A message from NPR Marketing - POV: you just got your El Tiny drop. 📦👀⁠⁠For Latin Music Month, NPR Music’s Alt.Latino takes over the Tiny Desk -- plus a wh...",
-          "link": "https://www.youtube.com/shorts/SrgCapjadUg",
-          "publishedOn": "2026-09-08T19:45:36.000Z",
-          "wordCount": 3506,
-          "title": "POV: you just got your El Tiny drop. 📦👀⁠",
-          "imageUrl": "https://i.ytimg.com/vi/SrgCapjadUg/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLBnv6o6p3mVWkFoxXPos4e7ihcU3Q"
         }
       ]
     },
@@ -10287,6 +10354,16 @@
       "siteUrl": "https://jessicainthekitchen.com/",
       "articles": [
         {
+          "id": "https://jessicainthekitchen.com/?p=84314",
+          "author": "Jessica Hylton",
+          "description": "This vegan French onion pasta is everything you love about French onion soup (plus some), just in pasta form. Made entirely in one pot and chock-full of caramelized onions and sautéed mushrooms, it's got this velvety smooth, creamy sauce that'll send your taste buds on a trip to Paris.",
+          "link": "https://jessicainthekitchen.com/french-onion-pasta/",
+          "publishedOn": "2026-12-07T15:00:00.000Z",
+          "wordCount": 7972,
+          "title": "French Onion Pasta",
+          "imageUrl": "https://jessicainthekitchen.com/wp-content/uploads/2026/11/One-Pot-French-Onion-Pasta-with-Cremini-Mushrooms-14.jpg"
+        },
+        {
           "id": "https://jessicainthekitchen.com/new/?p=7152",
           "author": "Jessica Hylton",
           "description": "Gone apple picking with the family? Great! Come home and whip up this easy butternut squash and apple soup. A little sweet from the apples with a hearty dose of garlic, rosemary, and thyme, it's thick, creamy, and ready for dipping. Serve it with a hunk of warm sourdough and cozy up for the evening.",
@@ -10610,6 +10687,36 @@
       "feedUrl": "https://www.mcsweeneys.net/rss.xml",
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
+        {
+          "id": "https://www.mcsweeneys.net/articles/remembering-chris-adrian",
+          "author": "Eli Horowitz",
+          "description": "McSweeney’s friend and author Chris Adrian passed away last week. We are terribly saddened by this news. McSweeney’s former editor and publisher Eli Horowitz was Chris’s friend and writing partner, and we asked him to share a few words.\n - - -\nI first met Chris Adrian in 2004 or 2005, when we received the manuscript of The Children’s Hospital. It washed up on our shores after months of rejections—enough rejections, in fact, that Chris had deleted every copy of the manuscript, as an exorcism or atonement or I don’t know what. Fortunately the book still existed as a printout in his agent’s office, and that’s what I read. It was easy to see how special it was, gripping and funny and wildly imaginative and aching with grief. I couldn’t believe we got to publish it.\n We spent the next eighteen …",
+          "link": "https://www.mcsweeneys.net/articles/remembering-chris-adrian",
+          "publishedOn": "2026-12-07T21:30:00.000Z",
+          "wordCount": 2688,
+          "title": "Remembering  Chris Adrian",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/98hnfecuwckk01myfibfqasaq8tb"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/our-familys-code-word-is-norm-macdonalds-three-minute-long-moth-joke",
+          "author": "Chris Vandersall",
+          "description": "“Anthropic released news that AI has cracked advanced data protection encryption, and tech leaders have gotten together to give an urgent warning to the world.” — NBC \n - - -\nAll right, everybody. As you know, there are a ton of frauds going around, and they’re only going to get worse now that AI has cracked the intelligent encryption thing that keeps all our financial and personal information safe. So, since we can’t know who or what is real anymore, I’m going to need all of you to prove you’re not AI. That’s what the world has come to, folks. I trust no one. I trust nothing.\n The only thing left to do is prove you’re my children by reciting the entire 182-second build-up and punchline of the legendary moth joke Norm Macdonald told during his 2009 appearance on The Tonight Show.\n Each of …",
+          "link": "https://www.mcsweeneys.net/articles/our-familys-code-word-is-norm-macdonalds-three-minute-long-moth-joke",
+          "publishedOn": "2026-12-07T18:00:00.000Z",
+          "wordCount": 3022,
+          "title": "Our Family’s Code Word Is Norm Macdonald’s Three-Minute Long Moth Joke",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/oub3njhr3cfyalhx7j9lejgx42og"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/help-my-toddler-will-only-fall-asleep-to-radiohead",
+          "author": "Carlos Greaves",
+          "description": "Two years into parenting, I’ve endured my fair share of struggles. Inexplicable meltdowns, super picky eating, the two-month period after my daughter started daycare and was sick five days a week.\n But nothing could have prepared me for the latest challenge: My toddler will only fall asleep to the music of Radiohead.\n I had read in a parenting book that classical music made babies smarter. Foolishly, I thought I’d take things a step further. So when my daughter was a baby, instead of playing classical music, I exposed her to all types of music: jazz, salsa, post-punk experimental rock, everything.\n Then I thought to myself, What better music to raise a smart baby than Radiohead? Between the musical complexity and the sophisticated lyricism, it seemed like a slam dunk.\n Things were great at…",
+          "link": "https://www.mcsweeneys.net/articles/help-my-toddler-will-only-fall-asleep-to-radiohead",
+          "publishedOn": "2026-12-07T13:00:00.000Z",
+          "wordCount": 2909,
+          "title": "Help! My Toddler Will Only Fall Asleep to Radiohead",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/acfy5virbid671vmipcdcn50d33f"
+        },
         {
           "id": "https://www.mcsweeneys.net/articles/napoleon-from-animal-farm-is-not-responsible-or-to-blame-for-anything",
           "author": "Noah Seligman",
@@ -12159,16 +12266,6 @@
           "wordCount": 3204,
           "title": "A Day in the Life of a New Yorker, According to My Fox News-Watching Florida Family Members",
           "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/essm7856i0p77esskqpk7s1po7cr"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/my-ideal-building-contractor",
-          "author": "Maria Choong",
-          "description": "“I don’t believe in door-to-door solicitation, so I’m glad you called me to be one of the twenty-seven quotes you’ll receive for a storm door, after which you’ll decide you no longer want a storm door.”\n [Knocks on wall] “Wow—every repair in this house done by the previous owner was completed correctly.”\n “I accept cash, Venmo, Zelle, checks, and warm cans of Squirt from your out-of-order garage fridge.”\n “Most people don’t know this, but if you ignore the issue long enough, air conditioner condensers fix themselves.”\n “Your house makes a bellowing sound like a sinking ship and the floors vibrate each time you use the hot water faucet? That’s normal. All houses do that.”\n “While I have my ladder, I’ll gladly replace these drop ceiling tiles, paint over the water leak from 1992, and remove …",
-          "link": "https://www.mcsweeneys.net/articles/my-ideal-building-contractor",
-          "publishedOn": "2026-09-09T12:00:00.000Z",
-          "wordCount": 2709,
-          "title": "My Ideal Building Contractor",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/8bxsypkgunvw6kmn8lthd6e2u63x"
         }
       ]
     },
@@ -12177,6 +12274,38 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112584 at https://www.eff.org",
+          "author": "Josh Richman",
+          "description": "Poor-performing Apps Could Lull Vulnerable People into False Sense of Security\n\n\n\nSAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier Foundation (EFF) found. \n“We’re concerned about people experiencing intimate partner violence and other vulnerable individuals facing the threat of spycams in their homes using these apps in an attempt to detect hidden cameras,” EFF Director of Cybersecurity Eva Galperin said. “If the apps fail to detect a camera that is present, and the person assumes there isn’t one in their home, they could find themselves in an even worse situation because the app gives them a false sense of security.” \nEFF tested 10 Android …",
+          "link": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
+          "publishedOn": "2026-12-07T20:00:33.000Z",
+          "wordCount": 1728,
+          "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
+            "alt": "A person&#039;s face is illuminated by their phone, while eyes from a wall clock stare at them.",
+            "type": "image/jpeg",
+            "length": "317252"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg"
+        },
+        {
+          "id": "112585 at https://www.eff.org",
+          "author": "Eva Galperin",
+          "description": "While surveillance is widespread in public spaces, most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors, clocks, alarm clocks, cell phone chargers, and even light bulbs. \nPeople experiencing intimate partner violence face the threat of these devices being hidden in their homes, giving their abuser access to sensitive conversations, video of other people in the home, or other information they’d like to remain private.\nCameras of all sizes are easy to buy and install. As cybersecurity educators, we are regularly contacted by people who are concerned about the potential of recording devices in their home. A seemingly obvious solution to this threat is to use an app …",
+          "link": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
+          "publishedOn": "2026-12-07T04:25:27.000Z",
+          "wordCount": 3514,
+          "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
+            "alt": "A person&#039;s face is illuminated by their phone, while eyes from a wall clock stare at them.",
+            "type": "image/jpeg",
+            "length": "317252"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg"
+        },
         {
           "id": "112582 at https://www.eff.org",
           "author": "Joe Mullin",
@@ -14004,22 +14133,6 @@
             "length": "139073"
           },
           "imageUrl": "https://www.eff.org/files/banner_library/eff-awards-2023.png"
-        },
-        {
-          "id": "112346 at https://www.eff.org",
-          "author": "Lena Cohen",
-          "description": "EFF sued the government back in March for information about the Wasteful and Inappropriate Service Reduction (WISeR) model, a new Medicare program that uses AI to evaluate prior authorization requests for certain medical services. Today, we’re releasing approximately 1,000 pages of records obtained from the Centers for Medicare & Medicaid Services (CMS) through this litigation, including contracts with tech companies, internal status reports and providers’ complaints about the program. The documents (available here) show that WISeR has resulted in widespread delays and denials of care, operational chaos, and reports of patient harm.\nWhy We Sued for Records about WISeR\nEFF filed the FOIA lawsuit to gain badly needed transparency into an experimental AI program that could jeopardize Medicare…",
-          "link": "https://www.eff.org/deeplinks/2026/09/new-records-reveal-problems-medicares-ai-prior-authorization-experiment",
-          "publishedOn": "2026-09-08T19:19:44.000Z",
-          "wordCount": 2563,
-          "title": "New Records Reveal Problems with Medicare’s AI Prior Authorization Experiment",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/adm-bureaucratic-final-1200x600.jpg",
-            "alt": "A robot oversees a factory conveyor belt. Its finger hovers over the reject button, as a red light scans a woman and her baby.",
-            "type": "image/jpeg",
-            "length": "186891"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/adm-bureaucratic-final-1200x600.jpg"
         }
       ]
     },
