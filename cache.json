@@ -73,6 +73,16 @@
       "siteUrl": "https://www.quantamagazine.org",
       "articles": [
         {
+          "id": "https://www.quantamagazine.org/?p=169884",
+          "author": "Charlie Wood",
+          "description": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.             \nThe post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+          "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+          "publishedOn": "2026-12-09T17:05:25.000Z",
+          "wordCount": 5583,
+          "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg"
+        },
+        {
           "id": "https://www.quantamagazine.org/?p=169816",
           "author": "Stephen Ornes",
           "description": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.            \nThe post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine",
@@ -692,6 +702,46 @@
       "feedUrl": "https://www.404media.co/rss",
       "siteUrl": "https://www.404media.co/",
       "articles": [
+        {
+          "id": "6b19949f0a5b92000132e344",
+          "author": "Joseph Cox",
+          "description": "Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype.",
+          "link": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+          "publishedOn": "2026-12-09T17:53:14.000Z",
+          "wordCount": 1560,
+          "title": "Cloudflare Says Its ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/Web_Summit_2026_in_Lisbon_09_Nov_2026_26314049146689.jpg"
+        },
+        {
+          "id": "6b197ace0a5b9200012fe5c1",
+          "author": "Samantha Cole",
+          "description": "Getting a lot of questions about my 'AI is like the Manhattan Project' shirt that are already answered by the shirt.",
+          "link": "https://www.404media.co/air-force-ai-presentation/",
+          "publishedOn": "2026-12-09T16:26:43.000Z",
+          "wordCount": 1452,
+          "title": "Is anyone ok this week?",
+          "imageUrl": "https://images.unsplash.com/photo-1783420534481-0921f378de2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDN8fGFpciUyMGZvcmNlfGVufDB8fHx8MTc5NjgzMjAwNnww&ixlib=rb-4.1.0&q=80&w=2000"
+        },
+        {
+          "id": "6b19733f0a5b9200012fe4cb",
+          "author": "Jason Koebler",
+          "description": "The Air Force has finally released a 2023 presentation in which an official said a rogue AI drone killed its human operator in a \"simulated test.\"",
+          "link": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
+          "publishedOn": "2026-12-09T15:37:44.000Z",
+          "wordCount": 1951,
+          "title": "This Is the Air Force AI Presentation That Caused a National Freakout",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/CleanShot-2026-12-09-at-7.27.13-AM@2x.png"
+        },
+        {
+          "id": "6b18850906120b000128bebe",
+          "author": "Athandiwe Saba",
+          "description": "As Elon Musk attacked South Africa's laws, a politically connected lobbying firm was pushing to change the country's Black economic empowerment laws for Starlink.",
+          "link": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
+          "publishedOn": "2026-12-09T12:00:00.000Z",
+          "wordCount": 2573,
+          "title": "How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/CleanShot-2026-12-08-at-3.01.36-PM@2x.png"
+        },
         {
           "id": "6b185e4b06120b000128b7eb",
           "author": "Matthew Gault",
@@ -2900,6 +2950,17 @@
       "siteUrl": "https://reason.com/tag/ice/",
       "articles": [
         {
+          "id": "https://reason.com/?p=8414589",
+          "author": "Joe Lancaster",
+          "description": "According to reporting from The Christian Science Monitor, U.S. immigration enforcement spends a portion of its time and resources tracking people who say mean things online.",
+          "link": "https://reason.com/2026/12/09/big-brother-is-watching-what-you-tweet-about-ice/",
+          "publishedOn": "2026-12-09T17:15:14.000Z",
+          "wordCount": null,
+          "title": "Big Brother Is Watching What You Tweet About ICE",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://reason.com/?p=8414578",
           "author": "Matthew Petti",
           "description": "The government keeps changing its own rules in order to trap immigrants who had come and stayed legally.",
@@ -3792,16 +3853,6 @@
           "wordCount": 180,
           "title": "Aerospace Flowchart",
           "imageUrl": "https://imgs.xkcd.com/comics/aerospace_flowchart_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3297/",
-          "author": null,
-          "description": "",
-          "link": "https://xkcd.com/3297/",
-          "publishedOn": "2026-09-11T04:00:00.000Z",
-          "wordCount": 180,
-          "title": "OH Scale",
-          "imageUrl": "https://imgs.xkcd.com/comics/oh_scale_2x.png"
         }
       ]
     },
@@ -4194,6 +4245,26 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://oaklandside.org/?p=485419",
+          "author": "Roselyn Romero",
+          "description": "Sheriff Yesenia Sanchez says federal law limits what her deputies can do in response to ICE arrests. Advocates say the county can — and should — do more.",
+          "link": "https://www.berkeleyside.org/2026/12/09/ice-free-zones-santa-rita-jail-alameda-county-immigration",
+          "publishedOn": "2026-12-09T16:36:51.000Z",
+          "wordCount": 10332,
+          "title": "Alameda County has ‘ICE-free zones.’ But can it enforce them?",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/DSC_5338.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567162",
+          "author": "Local sponsor",
+          "description": "Real estate agent Megan Micco has seen a correlation between houses with energy upgrades and higher sale prices.",
+          "link": "https://www.berkeleyside.org/2026/12/09/do-berkeleys-beso-energy-upgrades-pay-off-when-selling-your-home",
+          "publishedOn": "2026-12-09T16:30:00.000Z",
+          "wordCount": 8690,
+          "title": "Do Berkeley’s BESO energy upgrades pay off when selling your home?",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/2343-Roosevelt-Ave.-Berkeley-Twilight-3.jpg?fit=2000%2C1333&ssl=1"
+        },
         {
           "id": "https://oaklandside.org/?p=485268",
           "author": "Jose Fermoso",
@@ -7383,46 +7454,6 @@
           "wordCount": 7637,
           "title": "Remembering Tony Hawthorne, civil litigator and  novelist who helped found Thousand Oaks Neighborhood Association",
           "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/Anthony-Hawthorne-1.jpeg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562564",
-          "author": "Joan, Daniel and David Wilson",
-          "description": "An accomplished research chemist with a specialty in nuclear magnetic resonance spectroscopy, he was also a lawyer (he passed the California and Hawaii bar exams as a hobby in his 50s), a comedian and a fitness buff.",
-          "link": "https://www.berkeleyside.org/2026/09/10/remembering-donald-meybin-wilson-chemist-and-sailor-who-drove-around-berkeley-in-a-red-alfa-romeo-convertible",
-          "publishedOn": "2026-09-10T22:42:42.000Z",
-          "wordCount": 7741,
-          "title": "Remembering Donald Meybin Wilson, chemist and sailor who drove around Berkeley in a red Alfa Romeo convertible",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/DADPIC.png"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562669",
-          "author": "Tovin Lapan",
-          "description": "At Oakland’s Sweet Maria’s, a national hub for the growing hobby, coffee lovers come to experiment, obsess over gear and chase the perfect roast.",
-          "link": "https://www.berkeleyside.org/2026/09/10/sweet-marias-home-coffee-roasting",
-          "publishedOn": "2026-09-10T20:21:34.000Z",
-          "wordCount": 10293,
-          "title": "From green beans to great coffee: Inside the East Bay’s home roasting scene",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/large-NATERA_HomeCoffeeRoasters-NOSH_260729_007.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562664",
-          "author": "Karina Ioffee",
-          "description": "The ban covers school-issued laptops in elementary and middle schools. A new parent advocacy group says BUSD still needs to go further to restrict screen time, bar phones and block AI use.",
-          "link": "https://www.berkeleyside.org/2026/09/10/berkeley-schools-to-ban-youtube-as-parents-decry-impact-of-screens-on-kids",
-          "publishedOn": "2026-09-10T19:20:20.000Z",
-          "wordCount": 9029,
-          "title": "Berkeley schools to ban YouTube as parents decry impact of screens on kids",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/image-2.png"
-        },
-        {
-          "id": "https://oaklandside.org/?p=479824",
-          "author": "Darwin BondGraham",
-          "description": "Controlled fires for Wednesday and Thursday were called off after Tuesday's smoky skies. Rising ozone levels resulted in Spare the Air days.",
-          "link": "https://www.berkeleyside.org/2026/09/10/cal-fire-cancels-prescribed-angel-island-burns-air-quality",
-          "publishedOn": "2026-09-10T16:33:14.000Z",
-          "wordCount": 7369,
-          "title": "Cal Fire cancels prescribed Angel Island burns due to air quality",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/Screenshot-2026-09-08-at-4.36.24-PM-1.png"
         }
       ]
     },
@@ -7599,6 +7630,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A",
       "siteUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=5-UCY71UzSM",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=5-UCY71UzSM",
+          "publishedOn": "2026-12-09T16:15:53.000Z",
+          "wordCount": null,
+          "title": "Olivia Dean: Tiny Desk Concert",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/shorts/zuNNm2pxAH0",
           "author": null,
@@ -8067,16 +8108,6 @@
           "publishedOn": "2026-09-11T12:25:37.000Z",
           "wordCount": null,
           "title": "2026 AmericanaFest Day Stage | Wednesday, Sept 16",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=kOkOkxeUoSY",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=kOkOkxeUoSY",
-          "publishedOn": "2026-09-10T16:42:34.000Z",
-          "wordCount": null,
-          "title": "The 22nd Annual Americana Honors & Awards",
           "imageUrl": null
         }
       ]
@@ -10638,6 +10669,36 @@
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
         {
+          "id": "https://www.mcsweeneys.net/articles/excerpts-from-beast-of-eden-john-steinbecks-lost-novel-about-powerlifting",
+          "author": "Seth Rubin",
+          "description": "The Salinas Valley is in Northern California. It is a long, narrow swale between two ranges of mountains, and the Salinas River winds and twists up the center until it falls at last into Monterey Bay. Everyone who lives there looks like the back haunches of an ox crammed into a worn pair of overalls, even the children.\n - - -\n“Of course Father loves you more! Look at his birthday!” Charles shouted, flexing his rock-hard biceps. “I took six bits, and I bought him a knife made in Germany—where’s that knife?”\n Adam was silent.\n “What did you do on his birthday? You think I didn’t see? You made him a Spotify playlist of Black Eyed Peas deep cuts to lift to,” Charles sneered.\n “I…” Adam trailed off.\n “What?!” Charles turned on him, murder in his eyes.\n “I thought he’d max out his plates to ‘Lab…",
+          "link": "https://www.mcsweeneys.net/articles/excerpts-from-beast-of-eden-john-steinbecks-lost-novel-about-powerlifting",
+          "publishedOn": "2026-12-09T17:30:00.000Z",
+          "wordCount": 3478,
+          "title": "Excerpts from Beast of Eden, John Steinbeck’s Lost Novel About Powerlifting",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/r2s87p96h3br5jze8jq3lwbqra4s"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/the-land-of-the-very-old",
+          "author": "Joan Steinau Lester",
+          "description": "This Land of the Very Old is new terrain, a country I’ve only recently wandered into. At eighty-six, I’m above the foothills, able to see farther than I ever could in all the years I tramped through brush and vast, lovely meadows on flatter ground. Yes, there were gullies I stumbled into from time to time. But always I scrambled out and found my way, if cut and bruised, back to a path.\n I didn’t expect this landscape to be so vast, encompassing memories from every previous age: bustling neighborhoods I’ve lived in, deep woods I explored, oceans where I plunged into rolling waves. Such joyful memories! My dear parents, so comforting and kind. Then the thrill of bursting away at seventeen, shaking my hips past midnight to Coltrane blowing his horn. Other fabulous nights with lovers, explorin…",
+          "link": "https://www.mcsweeneys.net/articles/the-land-of-the-very-old",
+          "publishedOn": "2026-12-09T14:00:00.000Z",
+          "wordCount": 3107,
+          "title": "The Land of the VERY Old",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/x8g3j87vhll56g6xn24zvz3o29th"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/november-2026-atrocities-1440-1503",
+          "author": "Emily Greenberg and Andrew Belfry",
+          "description": "Early in President Trump’s first term, McSweeney’s editors began to catalog the head-spinning number of misdeeds coming from his administration. We called this list a collection of Trump’s cruelties, collusions, corruptions, and crimes, and it felt urgent to track them, to ensure these horrors—happening almost daily—would not be forgotten. Now that Trump has returned to office, amid civil rights, humanitarian, economic, and constitutional crises, we felt it critical to make an inventory of this new round of horrors. This list will be updated monthly between now and the end of Donald Trump’s second term.\n - - -\nThese lists, along with everything McSweeney’s publishes on this site, are offered ad-free and at no charge to our readers. If you are moved to make a donation in any amount or subsc…",
+          "link": "https://www.mcsweeneys.net/articles/november-2026-atrocities-1440-1503",
+          "publishedOn": "2026-12-09T13:00:00.000Z",
+          "wordCount": 9345,
+          "title": "Lest We Forget the Horrors: An Unending Catalog of Trump’s Cruelties, Collusions, Corruptions, and Crimes: November 2026:  Atrocities 1440-1503",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/9brydjr16z5ch8uozp2w2fncloux"
+        },
+        {
           "id": "https://www.mcsweeneys.net/articles/final-grades-and-increasingly-unhinged-comments-for-american-literature-senior-seminar",
           "author": "Honni van Rijswijk",
           "description": "Recorded in the order that I lost my faith in higher education.\n - - -\n1. The Great Gatsby: B+ — Pending an Honest Conversation\n You call the green light “a multifaceted beacon at the intersection of yearning, capitalism, and the human condition.”\n Are you using AI?\n I’m not accusing you. I’m merely observing that no twenty-two-year-old has ever written “situated at the intersection of” without being trapped inside a grant application. Please see me after class and explain what you think the green light means. Contractions are permitted.\n 2. Emily Dickinson’s Dashes: B — Seriously, Are You Using AI?\n Your paper claims Dickinson’s dashes “function like hyperlinks for the soul.” Almost interesting. It then says she published “Because I Could Not Stop for Death” on LinkedIn in 1863.\n Did a ch…",
@@ -12196,26 +12257,6 @@
           "wordCount": 3083,
           "title": "Welcoming Remarks Made at a Literary Reading, 9/25/01",
           "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/tm5jobyhxe07ivm36bvo6sx7iudf"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/i-cant-believe-zohran-mamdani-is-attending-the-twenty-fifth-anniversary-memorial-of-9-11-when-he-did-nothing-to-prevent-the-attacks",
-          "author": "Carlos Greaves",
-          "description": "“Rudy Giuliani… publicly criticized current Mayor Zohran Mamdani for planning to attend a 9/11 commemoration ceremony at Ground Zero on Friday… Giuliani’s criticism was heavily tinged with anti-Muslim sentiment and false claims about Mamdani’s beliefs. ‘They have every desire to take us over. This is not, they want to be just another religion, they want to dominate us,’ Giuliani said of Muslims. ‘Mamdani is a clear supporter of that.’” — The Hill\n - - -\nFriday marks the twenty-fifth anniversary of the 9/11 terror attacks. A quarter century after that tragic day, it’s become painfully clear that the terrorists won. Our city is run by a socialist mayor who is turning the Big Apple into a jihadist fever dream, complete with everything Islamic fundamentalists famously support, like affordable …",
-          "link": "https://www.mcsweeneys.net/articles/i-cant-believe-zohran-mamdani-is-attending-the-twenty-fifth-anniversary-memorial-of-9-11-when-he-did-nothing-to-prevent-the-attacks",
-          "publishedOn": "2026-09-10T17:00:00.000Z",
-          "wordCount": 3277,
-          "title": "I Can’t Believe Zohran Mamdani is Attending the Twenty-Fifth Anniversary Memorial of 9/11, When He Did Nothing to Prevent the Attacks",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/lagglf0lmx32k6qx138prij9d6pd"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/griefmobiles",
-          "author": "Ali Fitzgerald",
-          "description": "Underground Artists is an ongoing comic by Ali Fitzgerald (Hungover Bear & Friends) that follows woodland creatures as they create art and search out whimsy in a bleak forest.\n - - -",
-          "link": "https://www.mcsweeneys.net/articles/griefmobiles",
-          "publishedOn": "2026-09-10T16:00:00.000Z",
-          "wordCount": 2287,
-          "title": "Griefmobiles",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/cq5kc1txug0h0s3uho0soc2v78w4"
         }
       ]
     },
@@ -12224,6 +12265,54 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112601 at https://www.eff.org",
+          "author": "Joe Mullin",
+          "description": "Small business owners and independent software developers are already beset by the thousands of bad software patents that get asserted every year. Now, they’re losing the rights they have to effectively challenge wrongly granted patents. \nThat’s why EFF has signed on to coalition letters urging U.S. House and Senate lawmakers to restore access to the most effective type of patent challenge, inter partes review or IPR. Congress needs to confront this issue right now, as it is considering renewing the authority of the U.S. Patent and Trademark Office (USPTO) to set fees. IPR gives people a faster, less expensive way to challenge a bad patent than fighting it in district court, which can cost millions of dollars. \nCongress should tie any renewal of the USPTO’s fee-setting authority to a requi…",
+          "link": "https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews",
+          "publishedOn": "2026-12-09T18:01:09.000Z",
+          "wordCount": 1749,
+          "title": "Congress Can Take Action Now To Restore Strong Patent Reviews",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/patent-troll-jail.png",
+            "alt": "Drawing of a troll encaged in a low cage with easy escape",
+            "type": "image/png",
+            "length": "494120"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/patent-troll-jail.png"
+        },
+        {
+          "id": "112596 at https://www.eff.org",
+          "author": "Hudson Hongo",
+          "description": "Come January 2027, everyday social media browsing in two of the country's largest states will look noticeably different. Under the guise of safety, age-gating mandates in California and New York will trade away everyday user privacy and free expression while pushing platforms to gather even more personal data on users.\nIn our latest EFFector newsletter, we're talking about how the new year will bring new age-gating rules.\nJOIN OUR NEWSLETTER\nFor over 35 years, EFFector has been your guide to understanding the intersection of technology, civil liberties, and the law. This issue covers what recent cryptography news means for you, weaponized police drones, and the problems with New York and California's new age-gating rules.\n\nPrefer to listen in? EFFector is now available on all major podcast platforms. This time we're talking to EFF's Rory Mir about tech monopolies, service outages, and what we can do to build a more resilient internet. You can find the episode and subscribe on your podcast platform of choice:\n\n  \n%3Ciframe%20height%3D%22200px%22%20width%3D%22100%25%22%20frameborder%3D%22no%22%20scrolling%3D%22no%22%20seamless%3D%22%22%20src%3D%22https%3A%2F%2Fplayer.simplecast.com%2Ffe0420c6-1f2c-4d07-8132-d680e0a8c184%3Fdark%3Dfalse%22%20allow%3D%22autoplay%22%3E%3C%2Fiframe%3E\nPrivacy info.\n    This embed will serve content from simplecast.com\n\n  \n   \nWant to protect your right to digital privacy? Sign up for EFF's EFFector newsletter for updates, ways to take action, and new merch drops. You can also fuel the fight for privacy and free speech online when you support EFF today!",
+          "link": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822",
+          "publishedOn": "2026-12-09T17:02:25.000Z",
+          "wordCount": 753,
+          "title": "🔞 New Year, New Age Gates | EFFector 38.22",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/effector-green-web.png",
+            "alt": "",
+            "type": "image/png",
+            "length": "78242"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/effector-green-web.png"
+        },
+        {
+          "id": "112594 at https://www.eff.org",
+          "author": "Paige Collings",
+          "description": "EFF and 11 other civil society groups have written to the UK Home Secretary Shabana Mahmood warning that the government’s planned National Police Service (NPS)—billed as the centerpiece of a major policing overhaul and previously dubbed the “British FBI”—could be left outside the Freedom of Information Act 2000 (FOIA). We urged the Home Secretary to make an immediate public commitment to ensure this does not happen.\nThe new NPS will have important functions that will significantly impact policing across the UK. This includes setting standards, overseeing the expansion of AI in policing, and responsibility for investigating serious crime. To hold this powerful new policing body to account, the public, the press, and civil society groups must have the power to access its records under FOIA.\nAmong the agencies being rolled into the new NPS is the National Crime Agency (NCA), which is the agency responsible for organized and serious crime in the UK. As it stands, the NCA is currently exempt from freedom of information requests through its designation as a ‘security body’ under section 23(3) of the FOIA, which is a secretive status that otherwise applies to bodies like the UK Special Forces and the Secret Intelligence Service. We’re concerned that this section 23(3) designation and associated FOIA exemption would be transferred to the NPS—expanding policing without the appropriate accountability mechanisms.\nMaintaining trust between the public and the police requires transparency. Losing FOIA as a tool to hold the NPS accountable would be a major loss for democracy in the UK.\nThe letter concludes: “it is important that scrutiny and accountability are not limited to the self-governed publication schemes of the National Police Service and PoliceAI, but rather that they are subject to the legal duties of the FOIA and the associated independent regulatory and judicial mechanisms that underpin said duties.”\nRead the letter in full here.",
+          "link": "https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches",
+          "publishedOn": "2026-12-09T16:36:19.000Z",
+          "wordCount": 1518,
+          "title": "EFF and 11 Civil Society Groups Urge Government to Protect Transparency as UK Launches “British FBI”",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/police-surveillance-hat.jpg",
+            "alt": "A silhouette of a police officer, with spying eye on his hat",
+            "type": "image/jpeg",
+            "length": "124291"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/police-surveillance-hat.jpg"
+        },
         {
           "id": "112592 at https://www.eff.org",
           "author": "Dave Maass",
@@ -14051,22 +14140,6 @@
             "length": "82172"
           },
           "imageUrl": "https://www.eff.org/files/banner_library/ring_banner.png"
-        },
-        {
-          "id": "112330 at https://www.eff.org",
-          "author": "Josh Richman",
-          "description": "Bans Like California’s Don’t Fix What’s Wrong With Social Media Companies \n\n\n\nSAN FRANCISCO - Technology and the laws that regulate it should support and empower young people. California’s AB 1709 - signed into law today by Gov. Gavin Newsom - falls far short of this goal, say the Electronic Frontier Foundation (EFF) and its allies.   \nUsing technology is how we learn and build community in today’s world. Laws such as AB 1709, a functional ban on social media use for people under the age of 16, instead cut young people off from essential information and experiences. That particularly harms those already facing increased challenges, who often find safety in supportive online communities that they can’t always access in the physical world.  \n\"California should be passing laws to ensure that …",
-          "link": "https://www.eff.org/press/releases/we-all-deserve-better-internet-not-smaller-one",
-          "publishedOn": "2026-09-10T19:12:08.000Z",
-          "wordCount": 1802,
-          "title": "We All Deserve a Better Internet, Not A Smaller One",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/ageverificationbanner-3.png",
-            "alt": "A hand holding a cellphone showing a verification screen and ACCESS DENIED in the background.",
-            "type": "image/png",
-            "length": "536728"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/ageverificationbanner-3.png"
         }
       ]
     },
@@ -14075,6 +14148,16 @@
       "feedUrl": "https://worksinprogress.co/rss.xml",
       "siteUrl": "https://worksinprogress.co/",
       "articles": [
+        {
+          "id": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
+          "author": null,
+          "description": "How the man who would end France’s stagnation ensured it.",
+          "link": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
+          "publishedOn": "2026-12-09T10:39:18.000Z",
+          "wordCount": 4247,
+          "title": "The tragedy of Emmanuel Macron",
+          "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/12/Emmanuel_Macron_Sharecard.jpg"
+        },
         {
           "id": "https://worksinprogress.co/issue/how-the-world-wiped-out-smallpox/",
           "author": null,
