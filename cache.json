@@ -713,6 +713,16 @@
       "siteUrl": "https://www.404media.co/",
       "articles": [
         {
+          "id": "6b1c3fdc696632000188bc4e",
+          "author": "Becky Ferreira",
+          "description": "Scientists observed a pair of baboons that consistently chose harder challenges on a touchscreen, hinting that they enjoy the challenge of learning itself.",
+          "link": "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/",
+          "publishedOn": "2026-12-12T12:00:00.000Z",
+          "wordCount": 2238,
+          "title": "Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-5a56323a-9cb4-4c5b-948b-830deac5e512-1.jpeg"
+        },
+        {
           "id": "6b1c2a936966320001858d7f",
           "author": "Samantha Cole",
           "description": "Little videos, big data centers, and more.",
@@ -3010,6 +3020,17 @@
       "siteUrl": "https://reason.com/tag/ice/",
       "articles": [
         {
+          "id": "https://reason.com/?p=8411375",
+          "author": "C.J. Ciaramella",
+          "description": "A 27-year-old Alabama construction worker is suing to stop warrantless workplace raids and racial profiling in immigration enforcement.",
+          "link": "https://reason.com/2026/12/12/since-i-was-born-here-i-thought-i-had-all-of-the-rights/",
+          "publishedOn": "2026-12-12T11:00:32.000Z",
+          "wordCount": null,
+          "title": "U.S. Citizen Detained 3 Times by ICE: 'Since I Was Born Here, I Thought I Had All of the Rights'",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://reason.com/?p=8414589",
           "author": "Joe Lancaster",
           "description": "According to reporting from The Christian Science Monitor, U.S. immigration enforcement spends a portion of its time and resources tracking people who say mean things online.",
@@ -3923,16 +3944,6 @@
           "wordCount": 178,
           "title": "Summer",
           "imageUrl": "https://imgs.xkcd.com/comics/summer_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3298/",
-          "author": null,
-          "description": "",
-          "link": "https://xkcd.com/3298/",
-          "publishedOn": "2026-09-14T04:00:00.000Z",
-          "wordCount": 180,
-          "title": "Aerospace Flowchart",
-          "imageUrl": "https://imgs.xkcd.com/comics/aerospace_flowchart_2x.png"
         }
       ]
     },
@@ -7780,6 +7791,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A",
       "siteUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A",
       "articles": [
+        {
+          "id": "https://www.youtube.com/shorts/9BGbXYDGfBg",
+          "author": null,
+          "description": "NPR Music’s Robin Hilton, Sheldon Pearce and Dora Levite count down the top 10 songs of the year, including Yebba's “Yellow Eyes.”⁠⁠View the complete list of...",
+          "link": "https://www.youtube.com/shorts/9BGbXYDGfBg",
+          "publishedOn": "2026-12-12T16:30:23.000Z",
+          "wordCount": 4346,
+          "title": "NPR Music’s Robin Hilton, Sheldon Pearce and Dora Levite count down the top 10 songs of the year.",
+          "imageUrl": "https://i.ytimg.com/vi/9BGbXYDGfBg/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBUebq1ANZiJFafempF8yuvxxmc4A"
+        },
         {
           "id": "https://www.youtube.com/shorts/Qp4aeae7S2k",
           "author": null,
