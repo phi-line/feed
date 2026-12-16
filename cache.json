@@ -521,16 +521,6 @@
           "wordCount": 9964,
           "title": "Where Does the Quantum World End and Ours Begin?",
           "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/09/JOW-S5-E8-cr-Chanelle-Nibbelink-Social-LOGO.jpg"
-        },
-        {
-          "id": "https://www.quantamagazine.org/?p=166816",
-          "author": "Marlowe Starling",
-          "description": "Comb jellies are helping answer fundamental questions in biology, from how the earliest nervous systems evolved to how bioluminescence works.             \nThe post Ctenophores Aren’t Just Beautiful. They’re Biological Wonders. first appeared on Quanta Magazine",
-          "link": "https://www.quantamagazine.org/ctenophores-arent-just-beautiful-theyre-biological-wonders-20260916/",
-          "publishedOn": "2026-09-16T15:56:27.000Z",
-          "wordCount": 2941,
-          "title": "Ctenophores Aren’t Just Beautiful. They’re Biological Wonders.",
-          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2042/09/ImageGallery_CombJellies-crAlexanderSemenov_AquatilisExpedition-Social.webp"
         }
       ]
     },
@@ -712,6 +702,16 @@
       "feedUrl": "https://www.404media.co/rss",
       "siteUrl": "https://www.404media.co/",
       "articles": [
+        {
+          "id": "6b214d90c2d04f0001f2b938",
+          "author": "Joseph Cox",
+          "description": "Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.",
+          "link": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+          "publishedOn": "2026-12-15T14:47:00.000Z",
+          "wordCount": 1712,
+          "title": "Impact: Apple Delays AI Always Listening Features",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/06.jpg"
+        },
         {
           "id": "6b206695c2d04f0001f299db",
           "author": "Jason Koebler",
@@ -2951,26 +2951,6 @@
           "wordCount": 1443,
           "title": "Contest to Open for Ed Sheeran Flooded With Free Palestine Videos and Fart Memes",
           "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/Berlin_Songwriter_Press_Conference_18054816734687-1.jpg"
-        },
-        {
-          "id": "6aaadeb98d9b1700015a86f0",
-          "author": "Emanuel Maiberg",
-          "description": "A glaring loophole in digital music distribution makes it very easy to piggyback on the talent of real artists with AI generated music.",
-          "link": "https://www.404media.co/spotify-ai-music-scam/",
-          "publishedOn": "2026-09-17T13:33:52.000Z",
-          "wordCount": 956,
-          "title": "I Hijacked a Real Artist's Spotify with AI Music. It Was Disturbingly Easy",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/02.jpg"
-        },
-        {
-          "id": "6aaaa4988d9b1700015a6bcb",
-          "author": "Joseph Cox",
-          "description": "The contractors reading real ChatGPT users' prompts; the big out-and-back-in around Automattic; and a16z thinks enshittification isn't real.",
-          "link": "https://www.404media.co/podcast-humans-are-reading-your-chatgpt-conversations/",
-          "publishedOn": "2026-09-16T14:19:51.000Z",
-          "wordCount": 1069,
-          "title": "Podcast: Humans Are Reading Your ChatGPT Conversations",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/maxresdefault-6.jpg"
         }
       ]
     },
@@ -2979,6 +2959,17 @@
       "feedUrl": "https://reason.com/tag/ice/feed",
       "siteUrl": "https://reason.com/tag/ice/",
       "articles": [
+        {
+          "id": "https://reason.com/?p=8415671",
+          "author": "Josh Pauzé",
+          "description": "Officers testified that a heart emoji in a Microsoft Teams chat was all they needed to make arrests. The warrants were signed afterward.",
+          "link": "https://reason.com/2026/12/15/ice-officers-in-san-francisco-have-been-using-heart-emojis-in-place-of-arrest-warrants/",
+          "publishedOn": "2026-12-15T22:15:14.000Z",
+          "wordCount": null,
+          "title": "ICE Officers in San Francisco Have Been Using Heart Emojis in Place of Arrest Warrants",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://reason.com/?p=8411411",
           "author": "Tosin Akintola",
@@ -3271,17 +3262,6 @@
           "title": "ICE's Missing Miscarriage Data Leave Questions About Pregnancy Care in Detention",
           "itunes": {},
           "imageUrl": null
-        },
-        {
-          "id": "https://reason.com/?p=8401964",
-          "author": "Jacob Sullum",
-          "description": "After David Streever castigated ICE's acting director in an email, investigators delivered a \"warning notice\" saying he \"may be in violation of federal law.\"",
-          "link": "https://reason.com/2026/09/16/a-federal-judge-enjoins-dhs-from-threatening-to-prosecute-a-critic-for-constitutionally-protected-speech/",
-          "publishedOn": "2026-09-16T21:20:43.000Z",
-          "wordCount": null,
-          "title": "A Federal Judge Enjoins DHS From Threatening To Prosecute a Critic for Constitutionally Protected Speech",
-          "itunes": {},
-          "imageUrl": null
         }
       ]
     },
@@ -3526,6 +3506,16 @@
       "feedUrl": "https://xkcd.com/rss.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3337/",
+          "author": null,
+          "description": "",
+          "link": "https://xkcd.com/3337/",
+          "publishedOn": "2026-12-14T05:00:00.000Z",
+          "wordCount": 189,
+          "title": "Helicopter Tree Trimming",
+          "imageUrl": "https://imgs.xkcd.com/comics/helicopter_tree_trimming_2x.png"
+        },
         {
           "id": "https://xkcd.com/3336/",
           "author": null,
@@ -4287,6 +4277,46 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=567785",
+          "author": "Skylla Mumana",
+          "description": "From guava pale ales to Asian Cajun fusion pop-ups, Temescal Brewing takes home the award for best beer garden and taproom in the 2026 Nosh Awards.",
+          "link": "https://www.berkeleyside.org/2026/12/15/best-beer-garden-east-bay-temescal-brewing",
+          "publishedOn": "2026-12-16T00:26:18.000Z",
+          "wordCount": 8576,
+          "title": "Fresh Beer, No Jerks: Meet the East Bay’s best beer garden",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2024/06/TemescalBrewing-BeerGarden-1.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567721",
+          "author": "Momo Chang",
+          "description": "A running list of restaurants that have recently opened in Berkeley, Oakland, Richmond, and beyond.",
+          "link": "https://www.berkeleyside.org/2026/12/15/sweet-spot-egg-palace-las-cabanas-elbo-room-umeda-open",
+          "publishedOn": "2026-12-15T19:40:15.000Z",
+          "wordCount": 8596,
+          "title": "The Sweet Spot rolls into Berkeley, a Nosh Awards winner makes a big announcement, and more openings",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/SweetSpot-Crepes-Berkeley.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=532528",
+          "author": "Iris Kwok",
+          "description": "The death cap and western destroying angel are two of the world’s most toxic mushrooms, and both can be found in parks near you right now.",
+          "link": "https://www.berkeleyside.org/2026/12/15/deadly-mushrooms-east-bay-rainy-season",
+          "publishedOn": "2026-12-15T17:17:58.000Z",
+          "wordCount": 8745,
+          "title": "Know your deadly mushrooms this rainy season",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2025/02/IMG_4581-scaled-e1739312347926.jpg"
+        },
+        {
+          "id": "https://oaklandside.org/?p=485491",
+          "author": "Azucena Rasilla",
+          "description": "The comic and “Go the F*ck to Sleep” author bonded over parenting girls. Now they’ve collaborated on “Rock Paper Scissors Cheese.”",
+          "link": "https://www.berkeleyside.org/2026/12/15/w-kamau-bell-adam-mansbach-childrens-book-oakland-berkeley",
+          "publishedOn": "2026-12-15T15:00:00.000Z",
+          "wordCount": 10241,
+          "title": "W. Kamau Bell and Adam Mansbach hatched a plan to write a kids book together at Homemade Cafe",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/6H3A4268-scaled-e1796945466806.jpg?fit=2372%2C1446&ssl=1"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567701",
           "author": "Alex N. Gecan",
@@ -7476,56 +7506,6 @@
           "wordCount": 8552,
           "title": "AC Transit director subjected to ‘unwanted physical contact,’ investigation finds",
           "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/Young-and-Shaw-from-AC-Transit-1-scaled.png?fit=2560%2C1712&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563080",
-          "author": "Andrew Gilbert and Karen Nguyen Vo",
-          "description": "Other events include the Elmwood Wine Walk and a baby gear swap.",
-          "link": "https://www.berkeleyside.org/2026/09/17/around-berkeley-old-time-music-convention-coastal-cleanup-day-artisanal-comedy-show",
-          "publishedOn": "2026-09-17T12:35:00.000Z",
-          "wordCount": 8953,
-          "title": "Around Berkeley: Old Time Music Convention, Coastal Cleanup Day, ‘artisanal’ comedy show",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/small_batch_artisanal_comedy-1.png?fit=2000%2C1500&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563040",
-          "author": "Momo Chang",
-          "description": "A running list of restaurants that have recently opened in Berkeley, Oakland, Richmond, and beyond.",
-          "link": "https://www.berkeleyside.org/2026/09/16/delage-55-coffee-juxi-cere-tea-skula-open",
-          "publishedOn": "2026-09-16T20:58:29.000Z",
-          "wordCount": 7192,
-          "title": "Itani takes the helm at Delage, Berkeley gets another matcha option, and a coffee pop-up lands on Piedmont",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/delage_nicola-parisi_fall-2026_0129.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563025",
-          "author": "Kate Darby Rauch",
-          "description": "Attacks by sea lions are extremely uncommon in the Bay. The incident comes amid a rise in domoic acid poisoning on the California coast, which can lead to odd and aggressive behavior.",
-          "link": "https://www.berkeleyside.org/2026/09/16/sea-lion-albany-beach",
-          "publishedOn": "2026-09-16T19:04:30.000Z",
-          "wordCount": 10280,
-          "title": "Swimmers have rare, terrifying encounter with Blondie the sea lion near Albany Bulb",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/Blondie-1.png"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562711",
-          "author": "Zac Farber",
-          "description": "From J. Robert Oppenheimer to Chiura Obata. Alice Waters to Alice Walker. Rita Moreno to the Unabomber. Athletes, activists, architects, artists. Here’s our roundup of over 150 major figures from the city’s past and present.",
-          "link": "https://www.berkeleyside.org/2026/09/16/famous-berkeley-people",
-          "publishedOn": "2026-09-16T17:35:49.000Z",
-          "wordCount": 13257,
-          "title": "Our big list of famous Berkeley people",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/Berkeley-famous-featured-image.png"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563002",
-          "author": "Alex N. Gecan",
-          "description": "About a quarter of the roughly 80-person camp was displaced Tuesday and city workers returned Wednesday with bulldozers and dump trucks.",
-          "link": "https://www.berkeleyside.org/2026/09/16/berkeley-homeless-camp-closure-harrison-eighth",
-          "publishedOn": "2026-09-16T17:10:11.000Z",
-          "wordCount": 8097,
-          "title": "Berkeley resumes sweep at Eighth and Harrison homeless encampment",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/20260915_-HarrisonStreetEighthStreet_EG_013.jpg"
         }
       ]
     },
@@ -7546,6 +7526,16 @@
       "feedUrl": "https://feeds.feedburner.com/smittenkitchen",
       "siteUrl": "https://smittenkitchen.com",
       "articles": [
+        {
+          "id": "https://smittenkitchen.com/?p=98525",
+          "author": "deb",
+          "description": "Enter: the pot roast. Old-fashioned, perhaps. Rustic, definitely. More commonly associated with a 1950s weeknight dinner than with you and a few of your favorite people crowded around a table with candles (dims the mess), mismatched tumblers of wine (lowers expectations), and a crusty loaf of bread (economical! delicious!). But also: doesn’t that sound wonderful? Isn’t this exactly the scene you want to greet you, and the aroma you want enveloping you, when you walk through the door?\n\nRead more »",
+          "link": "https://smittenkitchen.com/2026/12/dinner-party-pot-roast/",
+          "publishedOn": "2026-12-15T17:05:48.000Z",
+          "wordCount": 5594,
+          "title": "dinner party pot roast",
+          "imageUrl": "https://i0.wp.com/smittenkitchen.com/wp-content/uploads/2026/12/dinner-party-pot-roast-5-scaled.jpg?fit=1200%2C800&quality=89&ssl=1"
+        },
         {
           "id": "https://smittenkitchen.com/?p=98313",
           "author": "deb",
@@ -7575,16 +7565,6 @@
           "wordCount": 5096,
           "title": "simple chicken tacos",
           "imageUrl": "https://i0.wp.com/smittenkitchen.com/wp-content/uploads/2026/09/simple-chicken-tacos-09-scaled.jpg?fit=1200%2C800&quality=89&ssl=1"
-        },
-        {
-          "id": "https://smittenkitchen.com/?p=97538",
-          "author": "deb",
-          "description": "sit down. You’re among friends.\n\n\nWell, a single friend. It’s feeling lonely here. But I insist upon embracing summer cooking for as long as summer produce lasts — tomatoes in particular. I miss them all winter too much to throw them out of the kitchen when the first apple arrives.\n[I also want to make it absolutely clear that no matter how it seems, I am not projecting my complicated feelings about one child starting middle school and the other, their senior year of high school, on dwindling summer produce. Not even a little.]\nRead more »",
-          "link": "https://smittenkitchen.com/2026/09/tomato-risotto-with-frizzled-red-onions/",
-          "publishedOn": "2026-09-16T15:28:36.000Z",
-          "wordCount": 5299,
-          "title": "tomato risotto with frizzled red onions",
-          "imageUrl": "https://i0.wp.com/smittenkitchen.com/wp-content/uploads/2026/09/tomato-risotto-with-frizzled-onions-14-scaled.jpg?fit=1200%2C800&quality=89&ssl=1"
         }
       ]
     },
@@ -7692,6 +7672,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A",
       "siteUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A",
       "articles": [
+        {
+          "id": "https://www.youtube.com/shorts/5_uSRVYHIyo",
+          "author": null,
+          "description": "Freshly squeezed 🍊 | Tiny Desk x Larry June Merch Capsule⁠⁠From NPR Marketing: Celebrate Larry June’s Tiny Desk and look fresh for the holidays with limited...",
+          "link": "https://www.youtube.com/shorts/5_uSRVYHIyo",
+          "publishedOn": "2026-12-15T23:00:22.000Z",
+          "wordCount": 3558,
+          "title": "Larry June Tiny Desk Merch Capsule",
+          "imageUrl": "https://i.ytimg.com/vi/5_uSRVYHIyo/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBKoGLdWXMq4Z95aZriPztJUPIhfA"
+        },
         {
           "id": "https://www.youtube.com/shorts/TRj-gVvuTrQ",
           "author": null,
@@ -8131,16 +8121,6 @@
           "wordCount": null,
           "title": "Los Mirlos: Tiny Desk Concert",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/VR2R27_ZuBc",
-          "author": null,
-          "description": "Erykah Badu and The Alchemist's 'Before the World Blows' and Saul Williams' 'Leap Life,' are “dead fresh” albums. NPR Music's Rodney Carmichael explains how ...",
-          "link": "https://www.youtube.com/shorts/VR2R27_ZuBc",
-          "publishedOn": "2026-09-16T17:00:48.000Z",
-          "wordCount": 3470,
-          "title": "Erykah Badu & The Alchemist's 'Before the World Blows' + Saul Williams' 'Leap Life,' are dead fresh.",
-          "imageUrl": "https://i.ytimg.com/vi/VR2R27_ZuBc/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLAMLhGfFOlCb4H2LZwIV2lvN_JsFg"
         }
       ]
     },
@@ -10711,6 +10691,36 @@
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
         {
+          "id": "https://www.mcsweeneys.net/articles/elizabeth-holmess-a-christmas-carol",
+          "author": "Nathan Cowley",
+          "description": "Marley’s Ghost confronts Elizabeth Holmes and Billy Evans in their chambers on a gloomy Christmas Eve. \n MARLEY’S GHOST: You will be haunted by Three Spirits. Without their visits you cannot hope to shun the path I trea—\n (Billy takes the pot of gruel from Elizabeth and begins stirring it.)\n MARLEY’S GHOST: Why did you take the gruel? What was she doing wrong?\n BILLY: I just wanted to help her so she could focus on talking to you.\n (He hands the pot back.)\n BILLY: She’s got it.\n - - -\nThe bedroom curtains begin to billow. A strange figure enters—like a child, yet not so like a child as like an old man, viewed through some supernatural medium.\n ELIZABETH: Are you the spirit, sir, whose coming was foretold to me?\n CHRISTMAS PAST: I am!\n Elizabeth and Billy share a look. Elizabeth leaves the …",
+          "link": "https://www.mcsweeneys.net/articles/elizabeth-holmess-a-christmas-carol",
+          "publishedOn": "2026-12-15T17:25:00.000Z",
+          "wordCount": 3129,
+          "title": "Elizabeth Holmes’s  A Christmas Carol",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/27ehyqkbwxs85ooog48gkvmqkksu"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/jana-prikryl-221afb75-620b-41ba-a277-a3a01b10e6de",
+          "author": "Jesse Nathan",
+          "description": "Jana Prikryl’s new book of poems, The Channel, is a love letter not only to Shakespeare but to the English language itself, a language she learned after her parents escaped Communist Czechoslovakia with her and her brother in 1980. It takes as its subject another crumbling realm, imagined in one of the more brutal tragedies in the language: King Lear. But to say it takes the play as its subject is misleading—it’s more like it digests the play whole, taking in its many powers and metabolizing its immense properties in complicated ways. The voices we hear in Prikryl’s book mingle and interweave, binding the personal to the critical, making a simultaneity of our time and the distant past. “Meaning,” she writes in the opening poem, “was elsewhere and I kept it to myself / a way of saying it, p…",
+          "link": "https://www.mcsweeneys.net/articles/jana-prikryl-221afb75-620b-41ba-a277-a3a01b10e6de",
+          "publishedOn": "2026-12-15T14:00:00.000Z",
+          "wordCount": 3858,
+          "title": "Short Conversations with Poets: Jana Prikryl",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/z92ovzysh4p8h3q8mprodiqi58jp"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/i-made-a-big-mistake-starting-a-ska-band-with-defeated-incumbent-republican-senators",
+          "author": "John Moe",
+          "description": "Day 1\n ME: Thanks for inviting me. But wouldn’t it make more sense for you guys to become lobbyists? Or just retire? Susan, you’re seventy-four.\n SUSAN COLLINS: We have lost everything. All we have is ska. SKA.\n DAN SULLIVAN: Seriously, do you know how long I’ve been waiting to skank on my guitar?! You think I could skank in Juneau? In Fairbanks? Good luck buying a pork pie hat in Soldotna.\n CINDY HYDE-SMITH: And we’re doing third-wave ska only. That’s a firm rule—no Jamaican.\n DARLINE GRAHAM: No! No Jamaican!\n ME: Yeah, I figured. Well, let’s get started. I got the email, and I’ll try to remember to call you “Ranking Roger Marshall.”\n ROGER MARSHALL: Because that’s who I am now. Roger Marshall is dead.\n - - -\nDay 4\n ME: Okay, um, let’s take a break before we run that again. Sullivan, soun…",
+          "link": "https://www.mcsweeneys.net/articles/i-made-a-big-mistake-starting-a-ska-band-with-defeated-incumbent-republican-senators",
+          "publishedOn": "2026-12-15T13:00:00.000Z",
+          "wordCount": 3226,
+          "title": "I Made a Big Mistake Starting a Ska Band with Defeated Incumbent Republican Senators",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/29miq5odrx4cqkpknauefc6t6pu2"
+        },
+        {
           "id": "https://www.mcsweeneys.net/articles/our-hospitals-desperately-need-doctors-and-nurses-so-were-hiring-a-new-administrator",
           "author": "Lisa Borders",
           "description": "Dear colleagues,\n In last month’s employee satisfaction surveys, staffing was mentioned as the number one problem. Patient opinion polls also spoke of lengthy wait times and difficulty finding providers. We want you to know that we hear these concerns, and that you are not just “screaming into the void,” as one of you wrote in your comments. Rest assured, the void hears you, and our black hole of bureaucracy has coughed up the perfect solution: We’re appointing a new administrator.\n Some of you have complained that our hospital system is already top-heavy with “paper-pushers.” You may wonder how a new administrator will help with the constant stream of ever-sicker patients coming through our facilities’ doors. The answer is simple: We will make you work harder.\n Sorry—what we meant was tha…",
@@ -12299,26 +12309,6 @@
           "wordCount": 2460,
           "title": "Sculpture Weather",
           "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/tisbk8chkux5u67dqehki07s3jie"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/rumpelstiltskin-isnt-your-typical-fertility-startup",
-          "author": "Mary Spencer",
-          "description": "For some, having a baby can be prohibitively expensive, but the cost of living shouldn’t mean that starting a family is just a fairy tale. That’s where Rumpelstiltskin comes in.\n Rumpelstiltskin isn’t your typical fertility startup. Rumpelstiltskin is here for your child.\n Our founders took years of experience in casino design and timeshare sales and swaddled them together into a first-of-its-kind solution that asks: Do poor people deserve to have kids?\n The business is revolutionary, but the concept isn’t. It’s a simple exchange introduced by German academics that dates back to the early nineteenth century. We’ll cover the complete cost of IVF to help you build your family—yes, really—and then, on your child’s first birthday, we might take your baby.\n Rumpelstiltskin is the IVF solution t…",
-          "link": "https://www.mcsweeneys.net/articles/rumpelstiltskin-isnt-your-typical-fertility-startup",
-          "publishedOn": "2026-09-17T12:00:00.000Z",
-          "wordCount": 2809,
-          "title": "Rumpelstiltskin Isn’t Your Typical Fertility Startup",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/o9x7vkby1bmwq98ln8iysvbdikka"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/ryan-lewiss-silence-on-the-macklemore-situation-is-deafening",
-          "author": "Sam E. Sutin",
-          "description": "“The rapper Macklemore has been dropped as an opening act from Ed Sheeran’s stadium tour after he said ‘Free Palestine’ onstage before performing a protest song at a concert this month.” – New York Times\n - - -\nThis is, objectively, a bizarre situation.\n Not because Macklemore said “Free Palestine.” People say “Free Palestine” all the time. At this point, it’s one of the most recognizable political slogans on Earth. No, what is bizarre is that the straw that seems to have broken the camel’s back was a white rapper saying it between songs at an Ed Sheeran concert.\n Clutch thy pearls, for politics hath entered the sacred temple of Ed Sheeran.\n And now, as controversy spreads and the country collectively holds its breath to see if Mr. Thrift Shop has Mackled his last More, I find myself askin…",
-          "link": "https://www.mcsweeneys.net/articles/ryan-lewiss-silence-on-the-macklemore-situation-is-deafening",
-          "publishedOn": "2026-09-16T17:55:00.000Z",
-          "wordCount": 2771,
-          "title": "Ryan Lewis’s Silence on the Macklemore Situation Is Deafening",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/aoxkgdskkj2r2e3nh30ptoghugi3"
         }
       ]
     },
@@ -14186,102 +14176,6 @@
             "length": "718308"
           },
           "imageUrl": "https://www.eff.org/files/banner_library/youth-3.jpg"
-        },
-        {
-          "id": "112368 at https://www.eff.org",
-          "author": "Joe Mullin",
-          "description": "The U.S. Court of Appeals for the Ninth Circuit handed internet users and programmers a big win today, by rejecting an attempt to stretch a narrow provision of the Digital Millennium Copyright Act (DMCA) into a new source of copyright liability.  \nThe case involves Section 1202 of the DMCA, which prohibits intentionally removing copyright management information (CMI) like an author’s name or a copyright notice, from a copyrighted work. Open AI and Microsoft used code from Github as part of the training data for their LLMs, along with billions of other works. A group of anonymous Github contributors sued, alleging the new code coming out of these LLMs was similar to theirs—but with the CMI stripped out.  \nThe Ninth Circuit correctly agreed with what we said in our brief: removing copyright …",
-          "link": "https://www.eff.org/deeplinks/2026/09/victory-appeals-court-rejects-expansive-new-copyright-claim",
-          "publishedOn": "2026-09-16T22:47:35.000Z",
-          "wordCount": 1683,
-          "title": "Victory! Appeals Court Rejects Expansive New Copyright Claim",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/dmca-copyright-1.png",
-            "alt": "",
-            "type": "image/png",
-            "length": "9133"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/dmca-copyright-1.png"
-        },
-        {
-          "id": "112366 at https://www.eff.org",
-          "author": "Karen Gullo",
-          "description": "Courts have for two decades found that linking and embedding someone else’s web content, be it a photo, music, or an article, doesn’t violate copyright law–the entity that controls the server that hosts a copyrighted work, not the user or website that merely directs others to it, is directly liable if the content turns out to be infringing.\nNews publisher Emmerich Newspapers sought to convince the Fifth Circuit Court of Appeals to chart a new and dangerous course, arguing that an aggregator website that published links to its copyrighted articles was in effect “displaying” them and can be directly liable for infringement. EFF, along with several other public interest organizations and trade associations, filed a brief urging the court to follow multiple other circuits and reject that theor…",
-          "link": "https://www.eff.org/deeplinks/2026/09/victory-court-using-new-test-rules-embedding-links-legal",
-          "publishedOn": "2026-09-16T16:50:43.000Z",
-          "wordCount": 1761,
-          "title": "Victory: Court, Using a New Test, Rules Embedding Links is Legal",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/icon-2019-innovation.png",
-            "alt": "Innovation",
-            "type": "image/png",
-            "length": "16801"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/icon-2019-innovation.png"
-        },
-        {
-          "id": "112363 at https://www.eff.org",
-          "author": "Josh Richman",
-          "description": "The Electronic Frontier Foundation (EFF) is honored to announce today that Alexander “amac” Macgillivray — a former White House official who also served in top legal capacities at Twitter and Google — has joined EFF’s Board of Directors. \nMacgillivray served in the Biden Administration as Deputy Assistant to the President and Principal Deputy U.S. Chief Technology Officer in the Office of Science and Technology Policy, and earlier had held a similar position in the Obama Administration. Macgillivray was one of the co-authors of the Biden Administration’s Blueprint for an AI Bill of Rights and oversaw many of the Administration’s AI initiatives, such as organizing its AI CEO convening, leading its working group on federal AI policy, and overseeing the creation of the National AI Research an…",
-          "link": "https://www.eff.org/deeplinks/2026/09/eff-welcomes-alexander-macgillivray-its-board-directors",
-          "publishedOn": "2026-09-16T16:36:37.000Z",
-          "wordCount": 1119,
-          "title": "EFF Welcomes Alexander Macgillivray to its Board of Directors",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/alexander-macgillivray2_0.jpg",
-            "alt": "Alexander “amac” Macgillivray",
-            "type": "image/jpeg",
-            "length": "99824"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/alexander-macgillivray2_0.jpg"
-        },
-        {
-          "id": "112365 at https://www.eff.org",
-          "author": "Hudson Hongo",
-          "description": "Mass surveillance isn't a joke. But police are treating it like one when using automated license plate reader (ALPR) networks. In our latest EFFector newsletter, we're covering a new EFF report on how officers across the country are routinely logging completely nonsensical \"reasons\" for their Flock searches, including \"LOL,\" \"LMAO,\" and even (yuck) \"Sexy.\"\nJOIN OUR NEWSLETTER\nFor over 35 years, EFFector has been your guide to understanding the intersection of technology, civil liberties, and the law. This issue covers a settlement enshrining Meta's harmful surveillance into law, states pushing back against ALPR, and how police are turning our privacy into a punchline.\nPrefer to listen in? EFFector is now available on all major podcast platforms. This time we're asking EFF's Adam Schwartz what has united people against Flock cameras — and how we can make sure that today's backlash leads to lasting change. You can find the episode and subscribe on your podcast platform of choice:\n\n  \n%3Ciframe%20height%3D%22200px%22%20width%3D%22100%25%22%20frameborder%3D%22no%22%20scrolling%3D%22no%22%20seamless%3D%22%22%20src%3D%22https%3A%2F%2Fplayer.simplecast.com%2F93770148-4558-4033-b345-6ff2d136d3c0%3Fdark%3Dfalse%22%20allow%3D%22autoplay%22%3E%3C%2Fiframe%3E\nPrivacy info.\n    This embed will serve content from simplecast.com\n\n  \n   \nWant to protect your right to digital privacy? Sign up for EFF's EFFector newsletter for updates, ways to take action, and new merch drops. You can also fuel the fight for privacy and free speech online when you support EFF today!",
-          "link": "https://www.eff.org/deeplinks/2026/09/flock-searches-lols-effector-3816",
-          "publishedOn": "2026-09-16T16:23:19.000Z",
-          "wordCount": 773,
-          "title": "👮 Flock Searches for the LOLs | EFFector 38.16",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/effector-green-web.png",
-            "alt": "",
-            "type": "image/png",
-            "length": "78242"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/effector-green-web.png"
-        },
-        {
-          "id": "112348 at https://www.eff.org",
-          "author": "Paige Collings",
-          "description": "Since its integration into our digital world, social media has played a pivotal role in youth organizing and social mobilization. Yet, people’s access to these platforms is increasingly coming under threat from courts and legislatures under the guise of protecting young people online—presenting a significant hindrance to youth organizing.  \nIn a major recent example, Meta settled in a lawsuit with 52 states and territories regarding the use of Instagram and Facebook by young people. The settlement will require Meta, and pressure other non-Meta owned platforms like TikTok and YouTube, to embed age gating practices into every product while also requiring restrictions on the accounts of people under-18, such as a two-hour daily time limit and content restrictions.   \nYouth Power on Social Med…",
-          "link": "https://www.eff.org/deeplinks/2026/09/meta-settlement-yet-another-example-online-youth-organizing-under-threat",
-          "publishedOn": "2026-09-16T16:04:50.000Z",
-          "wordCount": 1452,
-          "title": "How the Meta Settlement Silences Youth Activism",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/ageverificationbanner-3.png",
-            "alt": "A hand holding a cellphone showing a verification screen and ACCESS DENIED in the background.",
-            "type": "image/png",
-            "length": "536728"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/ageverificationbanner-3.png"
-        },
-        {
-          "id": "112348 at https://www.eff.org",
-          "author": "Paige Collings",
-          "description": "Since its integration into our digital world, social media has played a pivotal role in youth organizing and social mobilization. Yet, people’s access to these platforms is increasingly coming under threat from courts and legislatures under the guise of protecting young people online—presenting a significant hindrance to youth organizing.  \nIn a major recent example, Meta settled in a lawsuit with 52 states and territories regarding the use of Instagram and Facebook by young people. The settlement will require Meta, and pressure other non-Meta owned platforms like TikTok and YouTube, to embed age gating practices into every product while also requiring restrictions on the accounts of people under-18, such as a two-hour daily time limit and content restrictions.   \nYouth Power on Social Med…",
-          "link": "https://www.eff.org/how-the-meta-settlement-silences-youth-activism",
-          "publishedOn": "2026-09-16T16:04:50.000Z",
-          "wordCount": 1457,
-          "title": "How the Meta Settlement Silences Youth Activism",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/ageverificationbanner-3.png",
-            "alt": "A hand holding a cellphone showing a verification screen and ACCESS DENIED in the background.",
-            "type": "image/png",
-            "length": "536728"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/ageverificationbanner-3.png"
         }
       ]
     },
@@ -14290,6 +14184,16 @@
       "feedUrl": "https://worksinprogress.co/rss.xml",
       "siteUrl": "https://worksinprogress.co/",
       "articles": [
+        {
+          "id": "https://worksinprogress.co/issue/cycles-of-taste/",
+          "author": null,
+          "description": "Cycles of taste cannot explain the unpopularity of postwar building.",
+          "link": "https://worksinprogress.co/issue/cycles-of-taste/",
+          "publishedOn": "2026-12-15T12:03:15.000Z",
+          "wordCount": 5203,
+          "title": "Cycles of taste",
+          "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/12/Love_Modern-Architecture_Sharecard.jpg"
+        },
         {
           "id": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
           "author": null,
@@ -14509,16 +14413,6 @@
           "wordCount": 4019,
           "title": "Weapons of mass decentralization",
           "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/09/Weapons_Feature_Image-scaled.jpg"
-        },
-        {
-          "id": "https://worksinprogress.co/issue/why-arab-armies-dont-win-wars/",
-          "author": null,
-          "description": "Alex Chalmers reviews Armies of Sand by Kenneth Pollack.",
-          "link": "https://worksinprogress.co/issue/why-arab-armies-dont-win-wars/",
-          "publishedOn": "2026-09-17T13:26:53.000Z",
-          "wordCount": 1317,
-          "title": "Why Arab armies don’t win wars",
-          "imageUrl": null
         }
       ]
     }
