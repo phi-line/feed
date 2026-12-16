@@ -2,10 +2,95 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://phi-line.github.io/feed/index.html</id>
     <title>phiid</title>
-    <updated>2026-12-16T16:41:27.208Z</updated>
+    <updated>2026-12-16T23:45:05.766Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://phi-line.github.io/feed/index.html"/>
     <link rel="self" href="https://phi-line.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[‘For the gays!’: The East Bay’s best new bar serves more than just drinks]]></title>
+        <id>https://www.berkeleyside.org/?p=567836</id>
+        <link href="https://www.berkeleyside.org/2026/12/16/there-there-best-new-bar-east-bay"/>
+        <updated>2026-12-16T23:18:14.000Z</updated>
+        <summary type="html"><![CDATA[There/There takes home top honors in the best new bar category in the 2026 Nosh Awards, winning readers over with playful cocktails, community events and unapologetically queer spirit.]]></summary>
+        <author>
+            <name>Skylla Mumana</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Berkeley relaxes hot tub permit process after neighbors’ spa spat]]></title>
+        <id>https://www.berkeleyside.org/?p=558853</id>
+        <link href="https://www.berkeleyside.org/2026/12/16/berkeley-hot-tub-permit-process"/>
+        <updated>2026-12-16T22:10:00.000Z</updated>
+        <summary type="html"><![CDATA[Officials signed off on a streamlined approval process for hot tubs, prompted by a seven-month dispute between neighbors over a home spa permit that escalated to the City Council.]]></summary>
+        <author>
+            <name>Nico Savidge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer]]></title>
+        <id>112635 at https://www.eff.org</id>
+        <link href="https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"/>
+        <updated>2026-12-16T20:20:49.000Z</updated>
+        <summary type="html"><![CDATA[Recently news broke about cryptographic weaknesses, discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet (including EFF and Let’s Encrypt) have been hastening to upgrade to newer, stronger algorithms.
+Meanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.”
+In computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true that when a widespread weakness is found, it is often helpful to give defenders time to upgrade before the details become public. OpenAI and Anthropic are likely trying to protect the public by slowing public discovery of cryptographic results, but the result will be to slow down the folks best equipped to keep us safe.
+We’re with the cryptographers: Restricting cryptographic research is a mistake. We call on OpenAI and Anthropic to change course on cryptographic research limitations.]]></summary>
+        <author>
+            <name>Jacob Hoffman-Andrews</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting]]></title>
+        <id>https://reason.com/?p=8415686</id>
+        <link href="https://reason.com/2026/12/16/murder-charges-against-the-agent-who-killed-alex-pretti-refute-the-governments-lies-about-the-shooting/"/>
+        <updated>2026-12-16T19:50:27.000Z</updated>
+        <summary type="html"><![CDATA[The details of the criminal complaint against Jesus Ochoa confirm that Pretti posed no threat that would justify the use of deadly force.]]></summary>
+        <author>
+            <name>Jacob Sullum</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Keep clothes in closets and out of landfills]]></title>
+        <id>https://www.berkeleyside.org/?p=567808</id>
+        <link href="https://www.berkeleyside.org/2026/12/16/keep-clothes-in-closets-and-out-of-landfills"/>
+        <updated>2026-12-16T19:31:10.000Z</updated>
+        <summary type="html"><![CDATA[StopsWaste can help you deal with old clothes, towels and bedding — with repair, resale and donation options.]]></summary>
+        <author>
+            <name>Local sponsor</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[City Council rejects effort to declare Elmwood a ‘historic district’]]></title>
+        <id>https://www.berkeleyside.org/?p=557984</id>
+        <link href="https://www.berkeleyside.org/2026/12/16/elmwood-historic-district-berkeley-corridors-zoning-update-c"/>
+        <updated>2026-12-16T19:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The council upheld a Landmarks Commission vote denying the application for a historic designation, brought amid a push for more housing in the neighborhood.]]></summary>
+        <author>
+            <name>Nico Savidge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Poetry Is Destroying Our Children]]></title>
+        <id>https://www.mcsweeneys.net/articles/poetry-is-destroying-our-children</id>
+        <link href="https://www.mcsweeneys.net/articles/poetry-is-destroying-our-children"/>
+        <updated>2026-12-16T17:36:00.000Z</updated>
+        <summary type="html"><![CDATA[If you’re a parent like me, you’re witnessing it firsthand: Our kids have become addicted to poetry. It’s truly frightening. They just sit around all day, staring at sonnets and odes. Like zombies. Like the world around them doesn’t exist.
+ It’s hard to know what to do, because it’s never been easier for unsupervised children to access poetry books. And after they read one poem, they’re immediately served another, and another, and another, and they can’t stop because the opening lines are designed to hook them. That’s the big secret poets don’t want you to know: They’ve purposely engineered their content to be habit-forming.
+ Today, if you ask the average grade-schooler what they want to be when they grow up, they’ll tell you: a poet. They don’t want to be doctors, or teachers, or social w…]]></summary>
+        <author>
+            <name>Jared Young</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Don’t Draft Me Into The War On Cancer]]></title>
+        <id>https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer</id>
+        <link href="https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer"/>
+        <updated>2026-12-16T17:25:11.000Z</updated>
+        <summary type="html"><![CDATA[The post Don’t Draft Me Into The War On Cancer appeared first on NOEMA.]]></summary>
+        <author>
+            <name>Carrie Arnold</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Take a picture, it lasts longer]]></title>
         <id>6b22b8845d8b6a0001fb010f</id>
@@ -82,6 +167,15 @@ The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Do
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Internet Friends]]></title>
+        <id>https://xkcd.com/3338/</id>
+        <link href="https://xkcd.com/3338/"/>
+        <updated>2026-12-16T05:00:00.000Z</updated>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Fresh Beer, No Jerks: Meet the East Bay’s best beer garden]]></title>
         <id>https://www.berkeleyside.org/?p=567785</id>
         <link href="https://www.berkeleyside.org/2026/12/15/best-beer-garden-east-bay-temescal-brewing"/>
@@ -89,6 +183,34 @@ The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Do
         <summary type="html"><![CDATA[From guava pale ales to Asian Cajun fusion pop-ups, Temescal Brewing takes home the award for best beer garden and taproom in the 2026 Nosh Awards.]]></summary>
         <author>
             <name>Skylla Mumana</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[EFF at CactusCon 15]]></title>
+        <id>112633 at https://www.eff.org</id>
+        <link href="https://www.eff.org/event/eff-cactuscon-15"/>
+        <updated>2026-12-16T00:20:51.000Z</updated>
+        <summary type="html"><![CDATA[February 5, 2027 - 8:00am PST to February 6, 2027 - 4:00pm PST
+
+
+February 5, 2027 - 8:00am MST to February 6, 2027 - 4:00pm MST
+
+
+Mesa Convention Center | Mesa, AZ
+
+
+
+As always, EFF is excited to be back in Mesa, Arizona for CactusCon!
+If you're attending CactusCon 15, be sure to stop by the EFF booth to chat with our team and learn about the latest developments in the fight for privacy and free expression online. When you take advantage of our membership specials, you can even pick up a special gift as a thank-you. We're ready to say hi to new and returning faces!
+Can't make it to CactusCon this year? No worries! You can still renew your membership, join EFF, or make a donation online. You can also browse some of the gear we'll have at the conference in our online shop.
+About CactusCon 15:
+CactusCon is the largest annual hacker and security conference in Arizona. Our last event attracted over 2000 attendees. For over a decade, our event has established itself as a top-tier security conference and has quickly become a must-attend learning and networking event.
+
+
+
+Calendar]]></summary>
+        <author>
+            <name>Christian Romero</name>
         </author>
     </entry>
     <entry>
@@ -8944,6 +9066,16 @@ These lists, along with everything McSweeney’s publishes on this site, are off
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Christianity as an Alignment Technology]]></title>
+        <id>https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology</id>
+        <link href="https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology"/>
+        <updated>2026-10-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Qwen contemplates Fra Angelico.]]></summary>
+        <author>
+            <name>Asterisk</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[So You Want to Fight the Loneliness Epidemic]]></title>
         <id>https://asteriskmag.com/issues/16/so-you-want-to-fight-the-loneliness-epidemic</id>
         <link href="https://asteriskmag.com/issues/16/so-you-want-to-fight-the-loneliness-epidemic"/>
@@ -12227,16 +12359,6 @@ The post Mathematicians Build Long-Awaited Graph Sandwich first appeared on Quan
  Oh dude, you remember that time I got four teas here? I just lined them up. The server was like, “What the fuck? No way you are drinking four teas!” And I’m just like, “Yeah, just watch.” Boom. Steeped that tea for four full minutes because, you know, got to bring that flavor the fuck out…]]></summary>
         <author>
             <name>Neil Tollfree</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Opinion: Vote Yes on Measure X for a more efficient Rent Board]]></title>
-        <id>https://www.berkeleyside.org/?p=562960</id>
-        <link href="https://www.berkeleyside.org/2026/09/18/opinion-vote-yes-on-measure-x-for-a-more-efficient-rent-board"/>
-        <updated>2026-09-18T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Modest changes amending regulations from 2024’s Measure BB will support affordable housing providers and address rare but significant loopholes.]]></summary>
-        <author>
-            <name>Cecilia Lunaparra, Soli Alpert and Alfred Twu</name>
         </author>
     </entry>
     <entry>

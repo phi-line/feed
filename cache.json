@@ -626,6 +626,16 @@
           "imageUrl": "https://asteriskmag.com/media/pages/issues/16/six-gutenberg-revolutions-in-a-row/f5a71cc21a-1792435854/gutenberg-revolutions-erkers-1600x900-crop-sharpen50.png"
         },
         {
+          "id": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
+          "author": null,
+          "description": "Qwen contemplates Fra Angelico.",
+          "link": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
+          "publishedOn": "2026-10-14T00:00:00.000Z",
+          "wordCount": 2649,
+          "title": "Christianity as an Alignment Technology",
+          "imageUrl": "https://asteriskmag.com/media/pages/issues/16/christianity-as-an-alignment-technology/c5d85d7add-1797186279/christian-alignment-tim-hwang-1600x900-crop-sharpen50.png"
+        },
+        {
           "id": "https://asteriskmag.com/issues/16/so-you-want-to-fight-the-loneliness-epidemic",
           "author": null,
           "description": "Berkeley lesbians and Christian homeschool moms have a few things in common.",
@@ -2940,6 +2950,17 @@
       "siteUrl": "https://reason.com/tag/ice/",
       "articles": [
         {
+          "id": "https://reason.com/?p=8415686",
+          "author": "Jacob Sullum",
+          "description": "The details of the criminal complaint against Jesus Ochoa confirm that Pretti posed no threat that would justify the use of deadly force.",
+          "link": "https://reason.com/2026/12/16/murder-charges-against-the-agent-who-killed-alex-pretti-refute-the-governments-lies-about-the-shooting/",
+          "publishedOn": "2026-12-16T19:50:27.000Z",
+          "wordCount": null,
+          "title": "Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://reason.com/?p=8415671",
           "author": "Josh Pauzé",
           "description": "Officers testified that a heart emoji in a Microsoft Teams chat was all they needed to make arrests. The warrants were signed afterward.",
@@ -3449,6 +3470,16 @@
       "siteUrl": "https://xkcd.com/",
       "articles": [
         {
+          "id": "https://xkcd.com/3338/",
+          "author": null,
+          "description": "",
+          "link": "https://xkcd.com/3338/",
+          "publishedOn": "2026-12-16T05:00:00.000Z",
+          "wordCount": 187,
+          "title": "Internet Friends",
+          "imageUrl": "https://imgs.xkcd.com/internet_friends_crop.png"
+        },
+        {
           "id": "https://xkcd.com/3337/",
           "author": null,
           "description": "",
@@ -3863,6 +3894,16 @@
       "siteUrl": "https://www.noemamag.com",
       "articles": [
         {
+          "id": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
+          "author": "Carrie Arnold",
+          "description": "The post Don’t Draft Me Into The War On Cancer appeared first on NOEMA.",
+          "link": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
+          "publishedOn": "2026-12-16T17:25:11.000Z",
+          "wordCount": 8880,
+          "title": "Don’t Draft Me Into The War On Cancer",
+          "imageUrl": "https://noemamag.imgix.net/2026/12/Colourway-2-Low-Res.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=9cd576b6fe4c76d5d6b69916fa2bc391"
+        },
+        {
           "id": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai",
           "author": "Nicolas Berggruen",
           "description": "The post 2027 Is Our Last Chance To Control AI appeared first on NOEMA.",
@@ -4199,6 +4240,46 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=567836",
+          "author": "Skylla Mumana",
+          "description": "There/There takes home top honors in the best new bar category in the 2026 Nosh Awards, winning readers over with playful cocktails, community events and unapologetically queer spirit.",
+          "link": "https://www.berkeleyside.org/2026/12/16/there-there-best-new-bar-east-bay",
+          "publishedOn": "2026-12-16T23:18:14.000Z",
+          "wordCount": 7940,
+          "title": "‘For the gays!’: The East Bay’s best new bar serves more than just drinks",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/There_There_EBNOSH-6.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=558853",
+          "author": "Nico Savidge",
+          "description": "Officials signed off on a streamlined approval process for hot tubs, prompted by a seven-month dispute between neighbors over a home spa permit that escalated to the City Council.",
+          "link": "https://www.berkeleyside.org/2026/12/16/berkeley-hot-tub-permit-process",
+          "publishedOn": "2026-12-16T22:10:00.000Z",
+          "wordCount": 8593,
+          "title": "Berkeley relaxes hot tub permit process after neighbors’ spa spat",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2023/09/Hot-tub.png"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567808",
+          "author": "Local sponsor",
+          "description": "StopsWaste can help you deal with old clothes, towels and bedding — with repair, resale and donation options.",
+          "link": "https://www.berkeleyside.org/2026/12/16/keep-clothes-in-closets-and-out-of-landfills",
+          "publishedOn": "2026-12-16T19:31:10.000Z",
+          "wordCount": 8360,
+          "title": "Keep clothes in closets and out of landfills",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/iStock-1220442715-clothes-sorting.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=557984",
+          "author": "Nico Savidge",
+          "description": "The council upheld a Landmarks Commission vote denying the application for a historic designation, brought amid a push for more housing in the neighborhood.",
+          "link": "https://www.berkeleyside.org/2026/12/16/elmwood-historic-district-berkeley-corridors-zoning-update-c",
+          "publishedOn": "2026-12-16T19:00:00.000Z",
+          "wordCount": 9151,
+          "title": "City Council rejects effort to declare Elmwood a ‘historic district’",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/06/Elmwood-104.jpg"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567785",
           "author": "Skylla Mumana",
@@ -7368,16 +7449,6 @@
           "wordCount": 7894,
           "title": "Remembering Noah Zimmerman, political activist and an expert technician",
           "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/zimmerman.png?fit=1200%2C900&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562960",
-          "author": "Cecilia Lunaparra, Soli Alpert and Alfred Twu",
-          "description": "Modest changes amending regulations from 2024’s Measure BB will support affordable housing providers and address rare but significant loopholes.",
-          "link": "https://www.berkeleyside.org/2026/09/18/opinion-vote-yes-on-measure-x-for-a-more-efficient-rent-board",
-          "publishedOn": "2026-09-18T11:00:00.000Z",
-          "wordCount": 8245,
-          "title": "Opinion: Vote Yes on Measure X for a more efficient Rent Board",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2018/08/berkeleyside-opinion-featured-image-blue.png?fit=720%2C480&ssl=1"
         }
       ]
     },
@@ -10538,6 +10609,16 @@
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
         {
+          "id": "https://www.mcsweeneys.net/articles/poetry-is-destroying-our-children",
+          "author": "Jared Young",
+          "description": "If you’re a parent like me, you’re witnessing it firsthand: Our kids have become addicted to poetry. It’s truly frightening. They just sit around all day, staring at sonnets and odes. Like zombies. Like the world around them doesn’t exist.\n It’s hard to know what to do, because it’s never been easier for unsupervised children to access poetry books. And after they read one poem, they’re immediately served another, and another, and another, and they can’t stop because the opening lines are designed to hook them. That’s the big secret poets don’t want you to know: They’ve purposely engineered their content to be habit-forming.\n Today, if you ask the average grade-schooler what they want to be when they grow up, they’ll tell you: a poet. They don’t want to be doctors, or teachers, or social w…",
+          "link": "https://www.mcsweeneys.net/articles/poetry-is-destroying-our-children",
+          "publishedOn": "2026-12-16T17:36:00.000Z",
+          "wordCount": 3252,
+          "title": "Poetry Is Destroying Our Children",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/184x0kpbl54tl1jkekpja2kb28ov"
+        },
+        {
           "id": "https://www.mcsweeneys.net/articles/celestial-seasonings-cranberry-vanilla-wonderland-holiday-tea",
           "author": "Miriam Jayaratna",
           "description": "I don’t celebrate Christmas, but I do worship at the altar of Celestial Seasonings’ holiday teas. I want to take a spin on Sugar Cookie Sleigh Ride. I want a front-row seat to a performance of Nutcracker Sweet. I want to purchase property on Candy Cane Lane, even though my religious home is closer to Hanukkah Gelt Drive.\n These specialteas pop up in stores when the weather starts to turn cold. And while my first-ever Google search has just informed me I can buy the variety pack directly from the Celestial Seasonings website for a whopping $79.99, it’s way more fun (and cost-effective) to prowl the aisles of every grocery store in the city and try to catch them all like Pokémon.\n So imagine my delight when, on a hot summer day in Queens, I happened upon an invitation to Cranberry Winter Won…",
@@ -12164,6 +12245,38 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112635 at https://www.eff.org",
+          "author": "Jacob Hoffman-Andrews",
+          "description": "Recently news broke about cryptographic weaknesses, discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet (including EFF and Let’s Encrypt) have been hastening to upgrade to newer, stronger algorithms.\nMeanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.”\nIn computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true that when a widespread weakness is found, it is often helpful to give defenders time to upgrade before the details become public. OpenAI and Anthropic are likely trying to protect the public by slowing public discovery of cryptographic results, but the result will be to slow down the folks best equipped to keep us safe.\nWe’re with the cryptographers: Restricting cryptographic research is a mistake. We call on OpenAI and Anthropic to change course on cryptographic research limitations.",
+          "link": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
+          "publishedOn": "2026-12-16T20:20:49.000Z",
+          "wordCount": 1419,
+          "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/encryption-OG.png",
+            "alt": "",
+            "type": "image/png",
+            "length": "210417"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/encryption-OG.png"
+        },
+        {
+          "id": "112633 at https://www.eff.org",
+          "author": "Christian Romero",
+          "description": "February 5, 2027 - 8:00am PST to February 6, 2027 - 4:00pm PST\n\n\nFebruary 5, 2027 - 8:00am MST to February 6, 2027 - 4:00pm MST\n\n\nMesa Convention Center | Mesa, AZ\n\n\n\nAs always, EFF is excited to be back in Mesa, Arizona for CactusCon!\nIf you're attending CactusCon 15, be sure to stop by the EFF booth to chat with our team and learn about the latest developments in the fight for privacy and free expression online. When you take advantage of our membership specials, you can even pick up a special gift as a thank-you. We're ready to say hi to new and returning faces!\nCan't make it to CactusCon this year? No worries! You can still renew your membership, join EFF, or make a donation online. You can also browse some of the gear we'll have at the conference in our online shop.\nAbout CactusCon 15:\nCactusCon is the largest annual hacker and security conference in Arizona. Our last event attracted over 2000 attendees. For over a decade, our event has established itself as a top-tier security conference and has quickly become a must-attend learning and networking event.\n\n\n\nCalendar",
+          "link": "https://www.eff.org/event/eff-cactuscon-15",
+          "publishedOn": "2026-12-16T00:20:51.000Z",
+          "wordCount": 764,
+          "title": "EFF at CactusCon 15",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/cactus.png",
+            "alt": "",
+            "type": "image/png",
+            "length": "190337"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/cactus.png"
+        },
         {
           "id": "112617 at https://www.eff.org",
           "author": "Rindala Alajaji",
