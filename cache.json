@@ -73,6 +73,16 @@
       "siteUrl": "https://www.quantamagazine.org",
       "articles": [
         {
+          "id": "https://www.quantamagazine.org/?p=170046",
+          "author": "Robin George Andrews",
+          "description": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids.            \nThe post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
+          "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+          "publishedOn": "2026-12-16T14:55:43.000Z",
+          "wordCount": 3018,
+          "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Social.jpg"
+        },
+        {
           "id": "https://www.quantamagazine.org/?p=169943",
           "author": "Claire L. Evans",
           "description": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.            \nThe post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
@@ -511,16 +521,6 @@
           "wordCount": 2831,
           "title": "Mathematicians Build Long-Awaited Graph Sandwich",
           "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/09/GraphSandwiches-crKristinaArmitage-Social.jpg"
-        },
-        {
-          "id": "https://www.quantamagazine.org/?p=167125",
-          "author": "Steven Strogatz and Janna Levin",
-          "description": "Jonathan Halliwell explains how quantum decoherence is key to understanding how we transition from a world with a wave-like nature of matter and energy to the classical macroscopic world that we’re used to.            \nThe post Where Does the Quantum World End and Ours Begin? first appeared on Quanta Magazine",
-          "link": "https://www.quantamagazine.org/where-does-the-quantum-world-end-and-ours-begin-20260917/",
-          "publishedOn": "2026-09-17T15:09:33.000Z",
-          "wordCount": 9964,
-          "title": "Where Does the Quantum World End and Ours Begin?",
-          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/09/JOW-S5-E8-cr-Chanelle-Nibbelink-Social-LOGO.jpg"
         }
       ]
     },
@@ -702,6 +702,26 @@
       "feedUrl": "https://www.404media.co/rss",
       "siteUrl": "https://www.404media.co/",
       "articles": [
+        {
+          "id": "6b22b8845d8b6a0001fb010f",
+          "author": "Samantha Cole",
+          "description": "A big announcement from Kodak, this week's pod, cool news out of Toronto and more.",
+          "link": "https://www.404media.co/take-a-picture-it-lasts-longer/",
+          "publishedOn": "2026-12-16T16:20:19.000Z",
+          "wordCount": 1279,
+          "title": "Take a picture, it lasts longer",
+          "imageUrl": "https://images.unsplash.com/photo-1752564023730-66e4eea2e1f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDY0fHxrb2RhayUyMG1pY3JvZmlsbXxlbnwwfHx8fDE3OTc0Mzc1NjN8MA&ixlib=rb-4.1.0&q=80&w=2000"
+        },
+        {
+          "id": "6b229f371963710001af8fb4",
+          "author": "Jason Koebler",
+          "description": "New scanning techniques and machines are making microfilm archives more accessible.",
+          "link": "https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/",
+          "publishedOn": "2026-12-16T14:45:02.000Z",
+          "wordCount": 1821,
+          "title": "‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/3840px-16mm_silver_microfilm_reel_of_Patent_Search_Reports_from_1991.jpg"
+        },
         {
           "id": "6b214d90c2d04f0001f2b938",
           "author": "Joseph Cox",
@@ -2911,46 +2931,6 @@
           "wordCount": 1136,
           "title": "Behind the Blog: Eating the Internet",
           "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/nl9.18-1.png"
-        },
-        {
-          "id": "6aac603827d36800017ad995",
-          "author": "Jason Koebler",
-          "description": "\"Millions of people around the world will soon consider large models ‘hoovering up’ all their work to be an astonishing theft of unprecedented proportions.\"",
-          "link": "https://www.404media.co/doom-loop-openai-and-microsoft-admits-llms-are-destroying-the-web-and-built-on-theft/",
-          "publishedOn": "2026-09-17T22:01:43.000Z",
-          "wordCount": 1754,
-          "title": "‘Doom Loop’: OpenAI and Microsoft Admits LLMs Are Destroying the Web and Built on Theft",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/CleanShot-2026-09-17-at-2.48.18-PM@2x-1.png"
-        },
-        {
-          "id": "6aac287327d36800017aca3d",
-          "author": "Jason Koebler",
-          "description": "Flock ran searches for “coexist bumper sticker,” “white truck with a trump sticker,” and “Star of David,” apparently to demonstrate what cops shouldn't search for.",
-          "link": "https://www.404media.co/flock-city-pd-the-fake-flock-owned-police-department-that-searched-real-cameras-for-real-people/",
-          "publishedOn": "2026-09-17T18:07:20.000Z",
-          "wordCount": 2116,
-          "title": "‘Flock City PD:’ The Fake Flock-Owned ‘Police Department’ That Searched Real Cameras for Real People",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/CleanShot-2026-09-17-at-10.54.32-AM@2x.png"
-        },
-        {
-          "id": "6aac058d27d36800017ab8e8",
-          "author": "Joseph Cox",
-          "description": "Samuel Tunick allegedly wiped his GrapheneOS phone before CBP officials could search it, in what has become a high profile civil liberties case. Now Georgia State University has rescinded a job offer to him.",
-          "link": "https://www.404media.co/university-rescinds-job-offer-to-activist-who-allegedly-wiped-phone-before-dhs-could-search-it/",
-          "publishedOn": "2026-09-17T15:30:38.000Z",
-          "wordCount": 1772,
-          "title": "University Rescinds Job Offer to Activist Who Allegedly Wiped Phone Before DHS Could Search It",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/tunick-letter.png"
-        },
-        {
-          "id": "6aabfd7c27d36800017aac4b",
-          "author": "Samantha Cole",
-          "description": "Guitar Center's 'Open for Legends' contest page was seemingly unmoderated for hours on Wednesday.",
-          "link": "https://www.404media.co/ed-sheeran-macklemore-open-for-legends-contest-guitar-center/",
-          "publishedOn": "2026-09-17T15:01:31.000Z",
-          "wordCount": 1443,
-          "title": "Contest to Open for Ed Sheeran Flooded With Free Palestine Videos and Fart Memes",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/Berlin_Songwriter_Press_Conference_18054816734687-1.jpg"
         }
       ]
     },
@@ -3240,28 +3220,6 @@
           "title": "Renée Good's Mom Wanted Trump to Protect Her Family. Her Daughter Was Killed by ICE.",
           "itunes": {},
           "imageUrl": null
-        },
-        {
-          "id": "https://reason.com/?p=8402147",
-          "author": "Beth Bailey",
-          "description": "Farzana’s fiancé was a U.S. partner in Afghanistan. She was loaded on a plane full of men and sent to another country with no papers or job prospects.",
-          "link": "https://reason.com/2026/09/17/they-kept-us-like-animals-afghan-woman-deported-to-africa-by-trump-speaks-out/",
-          "publishedOn": "2026-09-17T22:28:55.000Z",
-          "wordCount": null,
-          "title": "'They Kept Us Like Animals': Afghan Woman Deported to Africa By Trump Speaks Out",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "https://reason.com/?p=8402113",
-          "author": "Autumn Billings",
-          "description": "The Trump administration has reached record-breaking levels of immigration arrests amid accusations of medical neglect, including among pregnant women.",
-          "link": "https://reason.com/2026/09/17/ices-missing-miscarriage-data-leave-questions-about-pregnancy-care-in-detention/",
-          "publishedOn": "2026-09-17T19:16:39.000Z",
-          "wordCount": null,
-          "title": "ICE's Missing Miscarriage Data Leave Questions About Pregnancy Care in Detention",
-          "itunes": {},
-          "imageUrl": null
         }
       ]
     },
@@ -3441,22 +3399,6 @@
           "itunes": {},
           "enclosure": {
             "url": "https://api.substack.com/feed/podcast/216791430/4807425be268a6249fd4da4d821b869c.mp3",
-            "length": "0",
-            "type": "audio/mpeg"
-          },
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.asimov.press/p/spudcell-adamala",
-          "author": "Asimov Press",
-          "description": "Our first podcast!",
-          "link": "https://www.asimov.press/p/spudcell-adamala",
-          "publishedOn": "2026-09-17T20:28:52.000Z",
-          "wordCount": null,
-          "title": "\"SpudCell will replicate continuously by 2030\" | Kate Adamala",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://api.substack.com/feed/podcast/216205151/38cb31523c4180ce2c4d9e0c86ef2530.mp3",
             "length": "0",
             "type": "audio/mpeg"
           },
@@ -3885,16 +3827,6 @@
           "wordCount": 180,
           "title": "Stargazing 5",
           "imageUrl": "https://imgs.xkcd.com/comics/stargazing_5_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3300/",
-          "author": null,
-          "description": "",
-          "link": "https://xkcd.com/3300/",
-          "publishedOn": "2026-09-18T04:00:00.000Z",
-          "wordCount": 178,
-          "title": "Tyrannosaurus",
-          "imageUrl": "https://imgs.xkcd.com/comics/tyrannosaurus_2x.png"
         }
       ]
     },
@@ -4259,16 +4191,6 @@
           "wordCount": 2765,
           "title": "Why China Will Rule AI",
           "imageUrl": "https://noemamag.imgix.net/2026/09/Feature_Color_V2-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=70998f153b8e2a7b05a6dbe185615917"
-        },
-        {
-          "id": "https://www.noemamag.com/the-end-of-upward-mobility",
-          "author": "Branko Milanović",
-          "description": "The post The End Of Upward Mobility appeared first on NOEMA.",
-          "link": "https://www.noemamag.com/the-end-of-upward-mobility",
-          "publishedOn": "2026-09-17T16:25:44.000Z",
-          "wordCount": 7440,
-          "title": "The End Of Upward Mobility",
-          "imageUrl": "https://noemamag.imgix.net/2026/09/TheEndOfUpwardMobility-Illustration.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&rect=0%2C0%2C945%2C495&w=1200&wpsize=noema-social-facebook&s=47e0f7d4b84d384e472d9b32d4ec71d8"
         }
       ]
     },
@@ -7456,56 +7378,6 @@
           "wordCount": 8245,
           "title": "Opinion: Vote Yes on Measure X for a more efficient Rent Board",
           "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2018/08/berkeleyside-opinion-featured-image-blue.png?fit=720%2C480&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563143",
-          "author": "Berkeleyside Staff",
-          "description": "Also: A Berkeley Law professor is also a cycling world champion, and a profile of Tokyo Fish Market.",
-          "link": "https://www.berkeleyside.org/2026/09/17/the-wire-event-mocking-charlie-kirk-at-uc-berkeley-draws-scrutiny-from-top-state-department-official",
-          "publishedOn": "2026-09-18T00:28:00.000Z",
-          "wordCount": 7718,
-          "title": "The Wire: Event mocking Charlie Kirk at UC Berkeley draws scrutiny from top State Department official",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/AP25315120693092.jpg?fit=1024%2C683&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563145",
-          "author": "Didi Tang and Fu Ting",
-          "description": "Min Zin, a scholar of Myanmar politics, has been detained in China for over three months. His wife is urging the president to secure his release when he meets with Xi Jinping next week.",
-          "link": "https://www.berkeleyside.org/2026/09/17/wife-of-uc-berkeley-scholar-detained-in-china-asks-trump-for-help",
-          "publishedOn": "2026-09-17T22:43:31.000Z",
-          "wordCount": 8257,
-          "title": "Wife of UC Berkeley scholar detained in China asks Trump for help",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/AP26259768164576-scaled.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563114",
-          "author": "Calliope Arkilic",
-          "description": "A period of unprecedented price volatility is reshaping the economics of restaurants and farms. We traced the fallout through a single dish.",
-          "link": "https://www.berkeleyside.org/2026/09/17/cafe-colucci-vegan-combo-restaurant-economics-tariffs",
-          "publishedOn": "2026-09-17T19:00:00.000Z",
-          "wordCount": 10488,
-          "title": "How tariffs, war, and supply chains collide in Cafe Colucci’s vegan combo",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/large-CafeColucci_EBNosh-16.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=562799",
-          "author": "Berkeleyside Staff",
-          "description": "A running list of town halls and debates to learn about who’s running for Berkeley City Council, school board, rent board and more.",
-          "link": "https://www.berkeleyside.org/2026/09/17/berkeley-2026-election-candidate-forums",
-          "publishedOn": "2026-09-17T16:00:00.000Z",
-          "wordCount": 8364,
-          "title": "Where do I watch Berkeley’s 2026 election candidate forums?",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/image-19.png?fit=1200%2C800&ssl=1"
-        },
-        {
-          "id": "https://oaklandside.org/?p=480156",
-          "author": "Jose Fermoso",
-          "description": "An independent inquiry found that Joel Young inappropriately touched fellow board member Sarah Syed during a meeting last fall. Thanks to redistricting, Young is now running for Syed’s Oakland seat.",
-          "link": "https://www.berkeleyside.org/2026/09/17/joel-young-ac-transit-investigation-gender-based-harassment-sarah-syed",
-          "publishedOn": "2026-09-17T15:00:00.000Z",
-          "wordCount": 8552,
-          "title": "AC Transit director subjected to ‘unwanted physical contact,’ investigation finds",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/Young-and-Shaw-from-AC-Transit-1-scaled.png?fit=2560%2C1712&ssl=1"
         }
       ]
     },
@@ -7649,21 +7521,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "https://aethermug.com/assets/posts/please-don-t-shame-the-ai-writers/homer-violin-pupil.jpg"
-        },
-        {
-          "id": "https://aethermug.com/posts/backgrounding",
-          "author": null,
-          "description": "How to learn truth from fiction",
-          "link": "https://aethermug.com/posts/backgrounding?utm_source=rss&utm_campaign=rss",
-          "publishedOn": "2026-09-18T02:40:12.000Z",
-          "wordCount": 7407,
-          "title": "Backgrounding My Way to Japan",
-          "enclosure": {
-            "url": "https://aethermug.com/assets/posts/backgrounding/Konjakuzokuhyak2.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "https://aethermug.com/assets/posts/backgrounding/Konjakuzokuhyak2.jpg"
         }
       ]
     },
@@ -7672,6 +7529,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A",
       "siteUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=UTS64O3LIAM",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=UTS64O3LIAM",
+          "publishedOn": "2026-12-16T10:00:19.000Z",
+          "wordCount": null,
+          "title": "Larry June: Tiny Desk Concert",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/shorts/5_uSRVYHIyo",
           "author": null,
@@ -8111,16 +7978,6 @@
           "wordCount": 3137,
           "title": "Certain music hits you with a force of nature.",
           "imageUrl": "https://i.ytimg.com/vi/htBSUv9iWyM/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLDszhfr8LoLrc7nq3DSUA_fVrtpag"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=WCh4tfSqXFc",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=WCh4tfSqXFc",
-          "publishedOn": "2026-09-17T14:00:09.000Z",
-          "wordCount": null,
-          "title": "Los Mirlos: Tiny Desk Concert",
-          "imageUrl": null
         }
       ]
     },
@@ -10655,16 +10512,6 @@
           "wordCount": 8411,
           "title": "Cheesy Baked Ziti",
           "imageUrl": "https://jessicainthekitchen.com/wp-content/uploads/2026/08/Cheesy-Vegan-Baked-Ziti5590.jpg"
-        },
-        {
-          "id": "https://jessicainthekitchen.com/?p=81003",
-          "author": "Jessica Hylton",
-          "description": "These vegan sourdough chocolate chip cookies are so popular in my household that we always have a bag of these frozen cookie dough balls in the freezer. They are the most tender, chewy cookies with a subtle sourdough tang that'll have everyone asking, \"What's the secret ingredient?\" Dipped in a cool glass of plant-based milk, they are 100% about to change your cookie game forever.",
-          "link": "https://jessicainthekitchen.com/sourdough-discard-chocolate-chip-cookies/",
-          "publishedOn": "2026-09-17T14:00:00.000Z",
-          "wordCount": 13560,
-          "title": "Sourdough Discard Chocolate Chip Cookies",
-          "imageUrl": "https://jessicainthekitchen.com/wp-content/uploads/2026/08/Sourdough-Discard-Chocolate-Chip-Cookies9379.jpg"
         }
       ]
     },
@@ -10690,6 +10537,26 @@
       "feedUrl": "https://www.mcsweeneys.net/rss.xml",
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
+        {
+          "id": "https://www.mcsweeneys.net/articles/celestial-seasonings-cranberry-vanilla-wonderland-holiday-tea",
+          "author": "Miriam Jayaratna",
+          "description": "I don’t celebrate Christmas, but I do worship at the altar of Celestial Seasonings’ holiday teas. I want to take a spin on Sugar Cookie Sleigh Ride. I want a front-row seat to a performance of Nutcracker Sweet. I want to purchase property on Candy Cane Lane, even though my religious home is closer to Hanukkah Gelt Drive.\n These specialteas pop up in stores when the weather starts to turn cold. And while my first-ever Google search has just informed me I can buy the variety pack directly from the Celestial Seasonings website for a whopping $79.99, it’s way more fun (and cost-effective) to prowl the aisles of every grocery store in the city and try to catch them all like Pokémon.\n So imagine my delight when, on a hot summer day in Queens, I happened upon an invitation to Cranberry Winter Won…",
+          "link": "https://www.mcsweeneys.net/articles/celestial-seasonings-cranberry-vanilla-wonderland-holiday-tea",
+          "publishedOn": "2026-12-16T13:59:00.000Z",
+          "wordCount": 3074,
+          "title": "Reviews of New Food: Celestial Seasonings Cranberry Vanilla Wonderland Holiday Tea",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/us7bn8i1vp1nudg9qc359a9j8dg1"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/a-day-in-the-life-of-a-high-school-movie-character-who-gets-into-harvard",
+          "author": "Rachel Reyes",
+          "description": "6:30 a.m. I spring out of bed and caress the Harvard pennant on my wall. Today I’ll learn whether I got into my dream school. Hopefully the thirty seconds (of this 120-minute film) I’ve spent studying have paid off.\n 6:55 a.m. After I finish packing my bag with textbooks I will never be seen reading, I freshen up in the mirror—I look pretty good for a twenty-five-year-old playing someone who is seventeen.\n 7:15 a.m. I bound down the grand spiral staircase of my huge, light-filled suburban home. I glance at a framed photo of my mom, who is dead to generate sympathy. “I’m sorry,” I whisper. I’m not implying I killed her to create an interesting story for my Harvard admissions essay, but I’m not not saying that either.\n 7:18 a.m. I enter the kitchen, where my dad, a stay-at-home neurosurgeon,…",
+          "link": "https://www.mcsweeneys.net/articles/a-day-in-the-life-of-a-high-school-movie-character-who-gets-into-harvard",
+          "publishedOn": "2026-12-16T13:00:00.000Z",
+          "wordCount": 3291,
+          "title": "A Day in the Life of a High School Movie Character Who Gets into Harvard",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/9j8bh7rc0hmi3pjo0osc433oqxfu"
+        },
         {
           "id": "https://www.mcsweeneys.net/articles/elizabeth-holmess-a-christmas-carol",
           "author": "Nathan Cowley",
@@ -12289,26 +12156,6 @@
           "wordCount": 2970,
           "title": "It’s Friday Night, Bro:  Let’s Get Sober as Fuck",
           "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/pyt37x1riaicslslwejj3dmqgs6g"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/backrooms-but-for-introverts",
-          "author": "Julie Klausner",
-          "description": "Thanks, everyone, for joining me on this Zoom pitch. I know we’re all in the same city, but it’s really hard for me to leave the house.\n Studio liaisons, assistants, third wives of executives who now work as development consultants, and everyone else on the line: You know Backrooms? It was such a smash hit that kids actually put their phones away and swarmed movie theaters to sit rapt in the dark, marveling at scene after scene of Chiwetel Ejiofor wandering around a labyrinth of carpeted interiors with no windows or natural light, dodging piles of laundry for an hour and forty-five minutes. And they walked away thinking, “That was the scariest shit I’ve ever seen in my life.”\n Well, not me. I thought those rooms looked cozy. See, I grew up in spaces like the ones in that movie: allergists’…",
-          "link": "https://www.mcsweeneys.net/articles/backrooms-but-for-introverts",
-          "publishedOn": "2026-09-17T17:20:00.000Z",
-          "wordCount": 3647,
-          "title": "Backrooms, but for Introverts",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/i138htn7o4qb5mb7wcp6491sddjc"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/sculpture-weather",
-          "author": "Ali Fitzgerald",
-          "description": "Underground Artists is an ongoing comic by Ali Fitzgerald (Hungover Bear & Friends) that follows woodland creatures as they create art and search out whimsy in a bleak forest.\n - - -",
-          "link": "https://www.mcsweeneys.net/articles/sculpture-weather",
-          "publishedOn": "2026-09-17T16:00:00.000Z",
-          "wordCount": 2460,
-          "title": "Sculpture Weather",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/tisbk8chkux5u67dqehki07s3jie"
         }
       ]
     },
@@ -14144,38 +13991,6 @@
             "length": "20659"
           },
           "imageUrl": "https://www.eff.org/files/banner_library/keys-crossed-pink-starburst.png"
-        },
-        {
-          "id": "112374 at https://www.eff.org",
-          "author": "Jacob Hoffman-Andrews",
-          "description": "With doomsday AI scenarios dominating the news, lawmakers are rightly concerned about reports concerning security breaches at major US AI labs, such as the OpenAI–Hugging Face incident and the many others reported in its aftermath. As they consider potentially regulating frontier AI, they should focus any new legislation on the immediate, demonstrated risks from those incidents. \nPost-incident reports show that the Hugging Face incident could have been mitigated or prevented by following longstanding cybersecurity best practices, like stronger sandboxing and monitoring. Any new legislation should focus on closing gaps in existing law to prevent AI companies from taking unreasonable risks with the public's security.\nWhen an AI developer or deployer runs a test or a task that has a high like…",
-          "link": "https://www.eff.org/deeplinks/2026/09/eff-lawmakers-ground-ai-cybersecurity-rules-best-practices",
-          "publishedOn": "2026-09-18T01:16:10.000Z",
-          "wordCount": 1522,
-          "title": "EFF to Lawmakers: Ground AI Cybersecurity Rules in Best Practices",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/ai-brain-surgery-banner.jpg",
-            "alt": "robot doing brain surgery on itself",
-            "type": "image/jpeg",
-            "length": "673377"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/ai-brain-surgery-banner.jpg"
-        },
-        {
-          "id": "112371 at https://www.eff.org",
-          "author": "Aaron Mackey",
-          "description": "A California law that prohibits teens from receiving recommended social media content from other social media users violates their First Amendment rights, EFF argued this week.\nThe case, Meta v. Bonta, challenges SB 976, which requires that teen social media users get their parents’ permission before seeing other users’ recommended speech on their social media feeds. The legal challenge to SB 976 has largely centered on how the law violates social media services’ First Amendment rights to curate user-generated content and present it as they see fit.\nBut the friend-of-of the-court brief EFF filed along with the Center for Democracy & Technology and the Wikimedia Foundation shows that the law violates teen users’ First Amendment rights, too.\n“SB 976 frustrates young people’s ability to use t…",
-          "link": "https://www.eff.org/deeplinks/2026/09/californias-addictive-feeds-law-violates-teens-first-amendment-rights",
-          "publishedOn": "2026-09-17T19:43:17.000Z",
-          "wordCount": 1569,
-          "title": "California’s “Addictive Feeds” Law Violates Teens’ First Amendment Rights",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/youth-3.jpg",
-            "alt": "young EFF&#039;ers show phones with security icons",
-            "type": "image/jpeg",
-            "length": "718308"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/youth-3.jpg"
         }
       ]
     },
@@ -14184,6 +13999,16 @@
       "feedUrl": "https://worksinprogress.co/rss.xml",
       "siteUrl": "https://worksinprogress.co/",
       "articles": [
+        {
+          "id": "https://worksinprogress.co/issue/why-wont-california-burn/",
+          "author": null,
+          "description": "The only way to have fewer catastrophic fires is to start many more small ones, but the state won’t do it.",
+          "link": "https://worksinprogress.co/issue/why-wont-california-burn/",
+          "publishedOn": "2026-12-16T10:34:29.000Z",
+          "wordCount": 1805,
+          "title": "Why won’t California burn?",
+          "imageUrl": null
+        },
         {
           "id": "https://worksinprogress.co/issue/cycles-of-taste/",
           "author": null,
