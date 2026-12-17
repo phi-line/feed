@@ -2,10 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://phi-line.github.io/feed/index.html</id>
     <title>phiid</title>
-    <updated>2026-12-17T04:40:05.829Z</updated>
+    <updated>2026-12-17T12:21:47.239Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://phi-line.github.io/feed/index.html"/>
     <link rel="self" href="https://phi-line.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[On the Meanness of Text]]></title>
+        <id>https://aethermug.com/posts/on-the-meanness-of-text</id>
+        <link href="https://aethermug.com/posts/on-the-meanness-of-text?utm_source=rss&amp;utm_campaign=rss"/>
+        <updated>2026-12-17T02:30:43.000Z</updated>
+        <author>
+            <name>Aether Mug</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[It’s official: Golden Gate Fields will become a public waterfront park]]></title>
         <id>https://www.berkeleyside.org/?p=567844</id>
@@ -12227,84 +12236,6 @@ The proposal is built around the following elements: social media age “delay�
         <summary type="html"><![CDATA[Some 600 million years ago, the supercontinent Gondwana produced a colossal mountain range that helped set the stage for all modern complex life, according to a new examination of tiny ancient rocks.]]></summary>
         <author>
             <name>Becky Ferreira</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[EFF Statement on California Governor's Executive Order on AI]]></title>
-        <id>112378 at https://www.eff.org</id>
-        <link href="https://www.eff.org/deeplinks/2026/09/eff-statement-california-governors-executive-order-ai"/>
-        <updated>2026-09-18T23:25:44.000Z</updated>
-        <summary type="html"><![CDATA[California Gov. Gavin Newsom's executive order is an opportunity for a needed, thoughtful conversation about artificial intelligence and its potential harms. Everyday Californians are feeling real anxiety about the risks of artificial intelligence, and as an organization that works to ensure technology empowers people, EFF welcomes this order as a way for the state of California to lead a much-needed dialogue that addresses these concerns. 
-Nonetheless, the most immediate and current concerns with this technology are not about sci-fi scenarios concerning rogue super-intelligence. They are happening right now through biased algorithmic decision-making for employment or government benefits, AI-powered surveillance systems such as Flock cameras, and artificially inflated personalized pricing.…]]></summary>
-        <author>
-            <name>Rindala Alajaji</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Limit What Apple’s New Siri AI Can Access in iOS 27]]></title>
-        <id>112375 at https://www.eff.org</id>
-        <link href="https://www.eff.org/deeplinks/2026/09/how-limit-what-apples-new-siri-ai-can-access-ios-27"/>
-        <updated>2026-09-18T21:55:16.000Z</updated>
-        <summary type="html"><![CDATA[Apple’s new operating system is here, and along with it comes a new version of Siri, dubbed with two very familiar letters: AI. As the name suggests, this Siri power-up resembles an AI chatbot more than the often derided voice assistant you might be used to. It has even evolved from a blob you invoke with a verbal command or a button press to a whole app. This update comes with a slew of privacy complications, but you can take some control over what this new Siri can access and use. 
-There’s no denying that the new version of Siri is far more powerful than it used to be, and arguably more useful at surfacing details on your phone. But that comes at the cost of deeper access. Once enabled, Siri and Spotlight are combined, unifying the interface. Where you may have once just pulled down on t…]]></summary>
-        <author>
-            <name>Thorin Klosowski</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Secure Messaging and AI Remain In Conflict Despite the Promise of TEEs]]></title>
-        <id>112377 at https://www.eff.org</id>
-        <link href="https://www.eff.org/deeplinks/2026/09/secure-messaging-and-ai-remain-conflict-despite-promise-tees"/>
-        <updated>2026-09-18T21:53:55.000Z</updated>
-        <summary type="html"><![CDATA[Secure messaging platforms, like Signal, WhatsApp, and recently, encrypted RCS, operate on a straightforward assumption: the content at each end of a conversation is private to the participants in the conversation. End-to-end encryption helps provide the mathematical guarantees that the companies who operate these messaging platforms cannot access the contents of messages. But there’s no way to guarantee what happens once the message arrives on a phone. As more devices and services introduce more artificial intelligence (AI) features into messaging apps, that line begins to blur. 
-When AI features are computed entirely on device, it’s less concerning. Yet sometimes the computing requirements are heavy enough that the computation has to be done on a company server. Tech companies tell us th…]]></summary>
-        <author>
-            <name>Erica Portnoy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Daruma Sushi changing hands, and Puerto Rican Street Cuisine shut down by fire]]></title>
-        <id>https://www.berkeleyside.org/?p=563177</id>
-        <link href="https://www.berkeleyside.org/2026/09/18/puerto-rican-street-cuisine-daruma-sushi-oeste-closed"/>
-        <updated>2026-09-18T21:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A running list of restaurants that have recently closed in Berkeley, Oakland, Richmond and beyond.]]></summary>
-        <author>
-            <name>Momo Chang</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Certain music hits you with a force of nature.]]></title>
-        <id>https://www.youtube.com/shorts/htBSUv9iWyM</id>
-        <link href="https://www.youtube.com/shorts/htBSUv9iWyM"/>
-        <updated>2026-09-18T19:30:27.000Z</updated>
-        <summary type="html"><![CDATA[Certain music hits you with a force of nature. NPR Music's Tom Huizenga explains how Colin Stetson and Brìghde Chaimbeul's 'All the light in the world' vibra...]]></summary>
-        <author>
-            <name>NPR Music</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[40-year-old Berkeley brewpub and craft beer pioneer is pouring its final pints]]></title>
-        <id>https://www.berkeleyside.org/?p=563162</id>
-        <link href="https://www.berkeleyside.org/2026/09/18/triple-rock-brewery-closing-craft-beer-movement"/>
-        <updated>2026-09-18T18:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Triple Rock Brewery, opened in 1986 by brothers John and Reid Martin, has announced it will shut down before the end of the year.]]></summary>
-        <author>
-            <name>Momo Chang</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An Important Vaccine Update from the Lord Thy God]]></title>
-        <id>https://www.mcsweeneys.net/articles/an-important-vaccine-update-from-the-lord-thy-god</id>
-        <link href="https://www.mcsweeneys.net/articles/an-important-vaccine-update-from-the-lord-thy-god"/>
-        <updated>2026-09-18T17:00:00.000Z</updated>
-        <summary type="html"><![CDATA[And lo, I was looking between the cushions of My heavenly couch the other day, seeking the divine TV remote, when I found something I had not seen in several millennia.
- An eleventh commandment.
- Apparently it had slipped down there sometime after Sinai. And I said, “Well, shit.” For behold, humankind has spent thousands of years observing the Ten Commandments when there was, in fact, one more:
- XI. THOU SHALT GET THE JAB.
- Vaccines were supposed to be on the tablets the whole time. Wild, right? But, in My defense, I had just created heaven and earth, and parted the Red Sea, and plagued Egypt, and dictated quite a lot of dense material to Moses. Things fall between the cushions. Even unto the Lord.
- But having rediscovered this sacred instruction, I looked down upon the earth and saw that …]]></summary>
-        <author>
-            <name>Jack Loftus</name>
         </author>
     </entry>
     <entry>
