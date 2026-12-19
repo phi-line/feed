@@ -713,6 +713,16 @@
       "siteUrl": "https://www.404media.co/",
       "articles": [
         {
+          "id": "6b25ae928eb4ee00010b5734",
+          "author": "Becky Ferreira",
+          "description": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
+          "link": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
+          "publishedOn": "2026-12-19T12:00:00.000Z",
+          "wordCount": 2091,
+          "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg"
+        },
+        {
           "id": "6b258eb68eb4ee00010b4de8",
           "author": "Joseph Cox",
           "description": "The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.",
@@ -3929,16 +3939,6 @@
           "wordCount": 180,
           "title": "Voyager Instruments",
           "imageUrl": "https://imgs.xkcd.com/comics/voyager_instruments_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3301/",
-          "author": null,
-          "description": "",
-          "link": "https://xkcd.com/3301/",
-          "publishedOn": "2026-09-21T04:00:00.000Z",
-          "wordCount": 180,
-          "title": "Stargazing 5",
-          "imageUrl": "https://imgs.xkcd.com/comics/stargazing_5_2x.png"
         }
       ]
     },
@@ -7786,6 +7786,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A",
       "siteUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A",
       "articles": [
+        {
+          "id": "https://www.youtube.com/shorts/5H1aISaiv3E",
+          "author": null,
+          "description": "This year, artists found exciting new ways to revisit the classics. NPR Music’s Tom Huizenga and WRTI’s Nate Chinen discuss Beth Taylor’s ‘The Deeps Have Mus...",
+          "link": "https://www.youtube.com/shorts/5H1aISaiv3E",
+          "publishedOn": "2026-12-19T16:00:47.000Z",
+          "wordCount": 3186,
+          "title": "This year, artists found exciting new ways to revisit the classics.",
+          "imageUrl": "https://i.ytimg.com/vi/5H1aISaiv3E/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBbLQ4kBJ1dl5XplDPGOPYm7QEi6w"
+        },
         {
           "id": "https://www.youtube.com/shorts/DO58uAPK4T8",
           "author": null,
