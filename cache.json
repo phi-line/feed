@@ -3541,6 +3541,16 @@
       "siteUrl": "https://xkcd.com/",
       "articles": [
         {
+          "id": "https://xkcd.com/3339/",
+          "author": null,
+          "description": "",
+          "link": "https://xkcd.com/3339/",
+          "publishedOn": "2026-12-18T05:00:00.000Z",
+          "wordCount": 185,
+          "title": "Monthly",
+          "imageUrl": "https://imgs.xkcd.com/comics/monthly_2x.png"
+        },
+        {
           "id": "https://xkcd.com/3338/",
           "author": null,
           "description": "",
@@ -4321,6 +4331,36 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=567962",
+          "author": "Felicia Mello",
+          "description": "The ruling is the latest victory for University of California scientists who have sued to block the Trump administration’s efforts to withhold federal research funding.",
+          "link": "https://www.berkeleyside.org/2026/12/18/trump-research-funding-grant-ruling-arches-energy",
+          "publishedOn": "2026-12-19T00:45:16.000Z",
+          "wordCount": 8984,
+          "title": "Judge orders feds to return $1.3B in clean energy grants for UC, California researchers",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/webimage-Climate-Bill-qi3dhU.jpg.jpeg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567945",
+          "author": "Skylla Mumana",
+          "description": "Tallboy is yet again voted best bar overall in the 2026 Nosh Awards. In conversation with Nosh, owner Den Stephens dishes on the bar’s winning formula, his anything-goes martini philosophy and what’s next in 2027.",
+          "link": "https://www.berkeleyside.org/2026/12/18/tallboy-best-bar-overall-oakland",
+          "publishedOn": "2026-12-18T23:44:37.000Z",
+          "wordCount": 9423,
+          "title": "The bar is high, but Tallboy is higher",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2024/07/2L8A7619-scaled-1.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567931",
+          "author": "Nico Savidge",
+          "description": "The lawsuit challenges the environmental impact report for the ferry terminal planned at the Berkeley Pier, and says residents should have gotten a vote on the project.",
+          "link": "https://www.berkeleyside.org/2026/12/18/berkeley-ferry-pier-lawsuit-ceqa",
+          "publishedOn": "2026-12-18T22:00:49.000Z",
+          "wordCount": 8599,
+          "title": "Berkeley ferry opponents sue to block project",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/11/PortofRichmond_Drone-5.jpg"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567533",
           "author": "Local sponsor",
@@ -12451,6 +12491,22 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112645 at https://www.eff.org",
+          "author": "Joe Mullin",
+          "description": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long. The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12.  \nGetting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful…",
+          "link": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+          "publishedOn": "2026-12-18T20:11:08.000Z",
+          "wordCount": 1832,
+          "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/copyright-orange_0.png",
+            "alt": "Copyright Symbol",
+            "type": "image/png",
+            "length": "31474"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/copyright-orange_0.png"
+        },
         {
           "id": "112644 at https://www.eff.org",
           "author": "Paige Collings",
