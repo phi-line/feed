@@ -2941,26 +2941,6 @@
           "wordCount": 1831,
           "title": "Americans Fear AI Will Make the World Worse, Love It Anyway",
           "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/photo-1754229164665-9ea0d5579063.jpeg"
-        },
-        {
-          "id": "6ab2b02d168819000195b891",
-          "author": "Joseph Cox",
-          "description": "A sample of 5,000 alleged agents seen by 404 Media includes names, addresses, phone numbers, and details on FBI employees' spouses.",
-          "link": "https://www.404media.co/we-hacked-the-fbi-hackers-say-they-have-data-on-all-fbi-employees/",
-          "publishedOn": "2026-09-22T16:48:53.000Z",
-          "wordCount": 1499,
-          "title": "‘We Hacked the FBI:’ Hackers Say They Have Data on All FBI Employees",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/09/8136629475_f6f0b408b3_z.jpg"
-        },
-        {
-          "id": "6ab2ad13168819000195b7a0",
-          "author": "Jason Koebler",
-          "description": "\"This has potential for so much negative PR. It could portray us as ‘their AI is not good enough so they still need humans’ kind of coverage for this launch.\"",
-          "link": "https://www.404media.co/meta-tests-muse-ai-agent-calls-that-are-actually-made-by-humans-in-a-call-center/",
-          "publishedOn": "2026-09-22T16:33:15.000Z",
-          "wordCount": 1903,
-          "title": "Meta Tests Muse AI Agent Calls That Are Actually Made By Humans in a Call Center",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/CleanShot-2026-09-22-at-9.30.58-AM@2x.png"
         }
       ]
     },
@@ -3484,6 +3464,16 @@
       "feedUrl": "https://xkcd.com/rss.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3340/",
+          "author": null,
+          "description": "",
+          "link": "https://xkcd.com/3340/",
+          "publishedOn": "2026-12-21T05:00:00.000Z",
+          "wordCount": 187,
+          "title": "Landing Rockets",
+          "imageUrl": "https://imgs.xkcd.com/comics/landing_rockets_2x.png"
+        },
         {
           "id": "https://xkcd.com/3339/",
           "author": null,
@@ -7434,26 +7424,6 @@
           "wordCount": 8783,
           "title": "Private ranch next to Tilden park eyed for purchase by land trust",
           "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/240423_Johnson_15179-scaled.jpg?fit=2560%2C1707&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563325",
-          "author": "Karina Ioffee",
-          "description": "California’s Education Department ruled BUSD needs to remedy the harm done to Jewish kids by student-led assemblies and posters hung in a classroom describing the war in Gaza as a genocide.",
-          "link": "https://www.berkeleyside.org/2026/09/22/busd-antisemitism-training",
-          "publishedOn": "2026-09-22T17:58:11.000Z",
-          "wordCount": 9370,
-          "title": "State requires antisemitism training in Berkeley schools after complaints about pro-Palestinian posters, assemblies",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/image-38.png"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563304",
-          "author": "Momo Chang",
-          "description": "A running list of restaurants that have recently opened in Berkeley, Oakland, Richmond, and beyond.",
-          "link": "https://www.berkeleyside.org/2026/09/22/top-dog-chez-maeju-kash-hoagies-penca-azul-open",
-          "publishedOn": "2026-09-22T16:00:00.000Z",
-          "wordCount": 8276,
-          "title": "Downtown Top Dog debuts, plus Berkeley welcomes a new hoagie spot and a cafe founded by a Cal grad",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/TopDog-Downtown-2.jpg"
         }
       ]
     },
@@ -10629,6 +10599,16 @@
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
         {
+          "id": "https://www.mcsweeneys.net/articles/tis-the-season-to-be-grateful-for-everything-i-have-accomplished-with-your-lifes-work",
+          "author": "Jack Loftus",
+          "description": "Daniela Amodei, the co-founder and president of the artificial intelligence company Anthropic, is now the richest self-made woman in America. She is now worth roughly $32 billion, thanks in part to a recent surge in the share price. Amodei, who is also the sister of Anthropic CEO Dario Amodei, has seen her wealth increase by a third since the company’s IPO last month. – CNBC\n - - -\nAs my family gathers by the warmth of one of our larger fireplaces this Christmas, I’m overcome with gratitude for everything I’ve managed to accomplish this year. Through an almost pathological work ethic, personal ingenuity, and acquiring the entire English literary canon at virtually no expense to myself, I’ve become one of the wealthiest self-made billionaires in human history. What a privilege it is to be t…",
+          "link": "https://www.mcsweeneys.net/articles/tis-the-season-to-be-grateful-for-everything-i-have-accomplished-with-your-lifes-work",
+          "publishedOn": "2026-12-21T13:00:00.000Z",
+          "wordCount": 3275,
+          "title": "’Tis the Season to Be Grateful for Everything I Have Accomplished with Your Life’s Work",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/ac21u66lcl6vm7w7fu9pa0j2v0rc"
+        },
+        {
           "id": "https://www.mcsweeneys.net/articles/twas-the-ai-before-christmas",
           "author": "Joe Aultman-Moore",
           "description": "’Twas the night before Christmas and on every phone,\n Every app was updating itself, even Chrome.\n The stock market waited, by bull or by bear,\n In case another CEO had an affair.\n The children in bed, doomscrolling their phones,\n While visions of TikTok danced in their domes.\n Mom with her iPad and me with my ’Pod,\n Had finally dropped the cheery façade.\n When up on the roof there was a clash and a clong,\n I thought surely we were at war with Irang\n I opened the Nest app and looked out in time\n To see a scene right out of Amazon Prime:\n A CyberSleigh, and reindeer—sparkling and strong\n The driver, familiar, but looked somehow wrong?\n The red hat was correct, the big belly and beard,\n But he had eight fingers on each hand, which was weird.\n The smile too toothy, the animation too slick.\n I…",
@@ -12247,16 +12227,6 @@
           "wordCount": 2637,
           "title": "GIRL CODE: What He Texts vs. What He Really Means",
           "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/cmjxa3o03zkssnu8ri17xndyqqpx"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/todays-programming-lineup-on-trump-tv",
-          "author": "Carlos Greaves",
-          "description": "“The White House has launched its own round-the-clock video channel, dubbed ‘Trump TV: The Essentials Station,’ just days after President Donald Trump barred CNN, MS NOW, and Politico from the White House.” — Newsweek\n - - -\nThe White House is thrilled to announce the arrival of Trump TV. No nation can truly call itself a democracy until its leader has dismissed the entire press corps and replaced them with state-run media. Now, instead of Americans depending on the lying mainstream news, they’ll be able to get their information straight from the ultimate beacon of truth: the president himself.\n Here’s all of the great programming you can expect from Trump TV over the next twenty-four hours:\n 6:00 a.m. – 6:05 a.m.\n Ted Nugent sings “The Star-Spangled Banner” while gargling a cup of piping …",
-          "link": "https://www.mcsweeneys.net/articles/todays-programming-lineup-on-trump-tv",
-          "publishedOn": "2026-09-23T00:15:00.000Z",
-          "wordCount": 3054,
-          "title": "Today’s Programming Lineup on Trump TV",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/hbvj5baz0vt5jjezvhsp6siyhm5a"
         }
       ]
     },
@@ -14127,6 +14097,26 @@
       "siteUrl": "https://worksinprogress.co/",
       "articles": [
         {
+          "id": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+          "author": null,
+          "description": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
+          "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+          "publishedOn": "2026-12-21T12:29:50.000Z",
+          "wordCount": 1756,
+          "title": "Why does England have green belts?",
+          "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/12/Green_Belts_Sharecard.jpg"
+        },
+        {
+          "id": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/",
+          "author": null,
+          "description": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
+          "link": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/",
+          "publishedOn": "2026-12-21T11:13:50.000Z",
+          "wordCount": 4749,
+          "title": "The fall and rise of the American boarding house",
+          "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/12/American_Boarding-House_Sharecard_03-1.jpg"
+        },
+        {
           "id": "https://worksinprogress.co/issue/why-wont-california-burn/",
           "author": null,
           "description": "The only way to have fewer catastrophic fires is to start many more small ones, but the state won’t do it.",
@@ -14134,6 +14124,16 @@
           "publishedOn": "2026-12-16T10:34:29.000Z",
           "wordCount": 1805,
           "title": "Why won’t California burn?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://worksinprogress.co/issue/editor-role/",
+          "author": null,
+          "description": "Works in Progress is hiring.",
+          "link": "https://worksinprogress.co/issue/editor-role/",
+          "publishedOn": "2026-12-15T14:57:21.000Z",
+          "wordCount": 937,
+          "title": "We’re looking for editors",
           "imageUrl": null
         },
         {
