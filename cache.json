@@ -73,6 +73,16 @@
       "siteUrl": "https://www.quantamagazine.org",
       "articles": [
         {
+          "id": "https://www.quantamagazine.org/?p=170161",
+          "author": "Erica Klarreich",
+          "description": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.            \nThe post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
+          "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+          "publishedOn": "2026-12-21T16:25:56.000Z",
+          "wordCount": 4068,
+          "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp"
+        },
+        {
           "id": "https://www.quantamagazine.org/?p=170125",
           "author": "Natalie Wolchover",
           "description": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature.             \nThe post Why Does Nature Rhyme? first appeared on Quanta Magazine",
@@ -692,6 +702,16 @@
       "feedUrl": "https://www.404media.co/rss",
       "siteUrl": "https://www.404media.co/",
       "articles": [
+        {
+          "id": "6b293d214f45330001489062",
+          "author": "Samantha Cole",
+          "description": "Important information about your dog's evolution inside.",
+          "link": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
+          "publishedOn": "2026-12-21T15:22:45.000Z",
+          "wordCount": 1419,
+          "title": "Years of Flock data is slated for deletion",
+          "imageUrl": "https://images.unsplash.com/photo-1746570059127-26b2ad42ddbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGFscHJ8ZW58MHx8fHwxNzk3ODY1MTQxfDA&ixlib=rb-4.1.0&q=80&w=2000"
+        },
         {
           "id": "6b25ae928eb4ee00010b5734",
           "author": "Becky Ferreira",
@@ -2931,16 +2951,6 @@
           "wordCount": 2159,
           "title": "Woman Arrested, Dragged Away After Quietly Speaking About Flock at City Council Meeting",
           "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/CleanShot-2026-09-23-at-7.17.59-AM@2x-1-1.png"
-        },
-        {
-          "id": "6ab2e858168819000195cf05",
-          "author": "Matthew Gault",
-          "description": "Wealthy countries with many daily AI users tended to fear more for the future in what Gallup called the 'Paradox of the Worried West.'",
-          "link": "https://www.404media.co/americans-love-to-use-ai-but-fear-it-will-make-the-world-worse-according-to-new-study/",
-          "publishedOn": "2026-09-23T11:13:53.000Z",
-          "wordCount": 1831,
-          "title": "Americans Fear AI Will Make the World Worse, Love It Anyway",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/photo-1754229164665-9ea0d5579063.jpeg"
         }
       ]
     },
@@ -3853,16 +3863,6 @@
           "wordCount": 180,
           "title": "Slab Graveyard",
           "imageUrl": "https://imgs.xkcd.com/comics/slab_graveyard_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3302/",
-          "author": null,
-          "description": "",
-          "link": "https://xkcd.com/3302/",
-          "publishedOn": "2026-09-23T04:00:00.000Z",
-          "wordCount": 180,
-          "title": "Voyager Instruments",
-          "imageUrl": "https://imgs.xkcd.com/comics/voyager_instruments_2x.png"
         }
       ]
     },
@@ -4245,6 +4245,36 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=568000",
+          "author": "Tracey Taylor",
+          "description": "Cityside is looking for a head of product who will combine strategy and hands-on work to determine what to build to best serve our 700,000-strong audience in the East Bay.",
+          "link": "https://www.berkeleyside.org/2026/12/21/job-alert-cityside-is-hiring-a-director-of-product",
+          "publishedOn": "2026-12-21T21:00:00.000Z",
+          "wordCount": 9675,
+          "title": "Job alert: Cityside is hiring a director of product",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/medium-PortOfOakland_Drone-4.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567990",
+          "author": "Morgan McFall-Johnsen",
+          "description": "From flooded roadways to toxic pollution pouring into the San Francisco Bay, experts weigh in on what El Niño may bring as the planet warms.",
+          "link": "https://www.berkeleyside.org/2026/12/21/how-and-where-el-nino-is-expected-to-disrupt-the-east-bay-this-winter",
+          "publishedOn": "2026-12-21T20:05:47.000Z",
+          "wordCount": 10266,
+          "title": "How and where El Niño is expected to disrupt the East Bay this winter",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/image-49.png"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567961",
+          "author": "Berkeleyside Staff",
+          "description": "The 25-year veteran helped author the city’s 'Zone Zero' rules and presided over a reshuffle of station houses and headquarters. He said he plans to retire early next year.",
+          "link": "https://www.berkeleyside.org/2026/12/21/bfd-chief-sprague-retirement",
+          "publishedOn": "2026-12-21T15:00:00.000Z",
+          "wordCount": 8193,
+          "title": "Berkeley Fire Chief David Sprague announces retirement",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2023/01/large-Mudslide-04.jpg?fit=1600%2C1067&ssl=1"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567962",
           "author": "Felicia Mello",
@@ -7591,6 +7621,16 @@
       "siteUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A",
       "articles": [
         {
+          "id": "https://www.youtube.com/shorts/e65SiUeGsFw",
+          "author": null,
+          "description": "In 2026 artists tackled a myriad of political topics head-on. NPR Music’s Isabella Gomez Sarmiento explains how political expression in music was a way to sp...",
+          "link": "https://www.youtube.com/shorts/e65SiUeGsFw",
+          "publishedOn": "2026-12-21T21:00:43.000Z",
+          "wordCount": 3405,
+          "title": "In 2026 artists tackled a myriad of political topics head-on.",
+          "imageUrl": "https://i.ytimg.com/vi/e65SiUeGsFw/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBBThqc9_fpvl6_MZwCZl4gxfUnFg"
+        },
+        {
           "id": "https://www.youtube.com/shorts/5H1aISaiv3E",
           "author": null,
           "description": "This year, artists found exciting new ways to revisit the classics. NPR Music’s Tom Huizenga and WRTI’s Nate Chinen discuss Beth Taylor’s ‘The Deeps Have Mus...",
@@ -10275,6 +10315,16 @@
       "siteUrl": "https://jessicainthekitchen.com/",
       "articles": [
         {
+          "id": "https://jessicainthekitchen.com/?p=16732",
+          "author": "Jessica Hylton",
+          "description": "This veggie-loaded vegan butternut squash pasta bake has everything you could want in a cozy winter dinner. A creamy roasted butternut squash sauce tossed with al dente pasta is the star of the show, but the buttery breadcrumb topping is what keeps you coming back for more.",
+          "link": "https://jessicainthekitchen.com/butternut-squash-pasta-bake/",
+          "publishedOn": "2026-12-21T15:00:00.000Z",
+          "wordCount": 9629,
+          "title": "Butternut Squash Pasta Bake",
+          "imageUrl": "https://jessicainthekitchen.com/wp-content/uploads/2026/11/Butternut-Squash-Pasta-Bake5749.jpg"
+        },
+        {
           "id": "https://jessicainthekitchen.com/?p=84025",
           "author": "Jessica Hylton",
           "description": "If you're a sweet, bakery-style breakfast person, you need these sticky buns in your life. Filled with a buttery cinnamon filling and swimming in a warm, gooey maple topping with crunchy pecans, these soft, pillowy rolls have got it all. Enjoy one straight out of the oven with your favourite cozy beverage for the perfect autumn morning.",
@@ -10598,6 +10648,16 @@
       "feedUrl": "https://www.mcsweeneys.net/rss.xml",
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
+        {
+          "id": "https://www.mcsweeneys.net/articles/all-the-art-at-any-museum",
+          "author": "Tyler Gooch",
+          "description": "A painting of a young woman looking down with a melancholy expression.\n A full-body portrait of a man with a beard, leggings, and a cape for some reason.\n A fraying tapestry displayed in a really long glass case that proves (a) they needed to fill a lot of space in this room. And (b) it’s really hard to stitch normal-looking faces with wool thread.\n A painting of a beleaguered fellow in a dark suit with dark hair against a dark background.\n A Jesus one.\n A nude of a woman, but whoever painted this did not put nearly enough detail into the nipples to really get things going downstairs.\n A painting by a guy whose name you recognize, but it says he painted it in 1982, and you could’ve sworn he was alive in either the Renaissance or pirate times, whenever that was.\n A painting that makes you f…",
+          "link": "https://www.mcsweeneys.net/articles/all-the-art-at-any-museum",
+          "publishedOn": "2026-12-21T18:00:00.000Z",
+          "wordCount": 2904,
+          "title": "All the Art at Any Museum",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/71gzygu6o7otkyq6u1x7rv81kizr"
+        },
         {
           "id": "https://www.mcsweeneys.net/articles/tis-the-season-to-be-grateful-for-everything-i-have-accomplished-with-your-lifes-work",
           "author": "Jack Loftus",
@@ -12217,16 +12277,6 @@
           "wordCount": 3232,
           "title": "First, Add No Shame",
           "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/4uqn9on4m21jizeh3vntixb287jc"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/girl-code-what-he-texts-vs-what-he-really-means",
-          "author": "Layne Dixon",
-          "description": "Sup\n Hey\n Down 2 hang tomorrow?\n Are you free this Friday?\n Not looking for anything serious\n I’m only asking because I’m looking for someone\n But we could still have fun\n To drive me out into the woods\n R u on Snapchat?\n And dig a hole\n Add me on Snapchat\n And bury me in it\n I had fun last night\n No weird stuff, just digging a deep, wet hole deep into the woods and watching as I lay down in it\n We should do it again\n You also will be covering me in the dirt\n Not sure when I’m free tho\n The cold, wet dirt\n U up?\n But don’t worry, I’ll be quiet\n ;)\n So so quiet\n Sorry wrong person\n A quiet little Parisian boy\n DTF?\n In this scenario, I’m from Paris\n ;)\n Couvre-moi de terre s’il te plaît maman\n What r u wearing?\n And this isn’t one of those classic situations where I’ll do the sort of weird,…",
-          "link": "https://www.mcsweeneys.net/articles/girl-code-what-he-texts-vs-what-he-really-means",
-          "publishedOn": "2026-09-23T12:01:00.000Z",
-          "wordCount": 2637,
-          "title": "GIRL CODE: What He Texts vs. What He Really Means",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/cmjxa3o03zkssnu8ri17xndyqqpx"
         }
       ]
     },
@@ -12235,6 +12285,22 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112647 at https://www.eff.org",
+          "author": "Katharine Trendacosta",
+          "description": "New York’s Stealth Crawler Protection Act, a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. \nAs EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy advocates like EFF all depend on anonymous crawlers for work that serves the public. So do many, many others. This bill would have put all of that important work at risk. Bills like New York’s sweep far beyond AI, and do not meaningfully address the technological or potential harms of AI-related web scraping. These policies would chill beneficial crawling by allowing publishers to veto lawful public access, giving them the power to block not just bad actors, but also security professionals, researchers, dissidents, or anyone who has not paid for a license to view public text. This needlessly undermines the free and open internet. \nWe thank Governor Hochul for recognizing these harms and acting to protect a free and functional internet. EFF will continue to fight for solutions that narrowly target the harms caused by AI-related crawling—without undermining free expression and the open web.",
+          "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+          "publishedOn": "2026-12-21T18:54:10.000Z",
+          "wordCount": 1495,
+          "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/icon-2019-freespeech.png",
+            "alt": "A multi-colored bullhorn icon surrounded by grey-blue hexagons",
+            "type": "image/png",
+            "length": "14323"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/icon-2019-freespeech.png"
+        },
         {
           "id": "112645 at https://www.eff.org",
           "author": "Joe Mullin",
@@ -14355,16 +14421,6 @@
           "wordCount": 2829,
           "title": "Mosquitoes are a choice",
           "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/09/Mosquito_Sharecard.jpg"
-        },
-        {
-          "id": "https://worksinprogress.co/issue/weapons-of-mass-decentralization/",
-          "author": null,
-          "description": "Iron weaponry brought down the empires of the Bronze Age. Could technologies like drones do the same today?",
-          "link": "https://worksinprogress.co/issue/weapons-of-mass-decentralization/",
-          "publishedOn": "2026-09-23T11:34:36.000Z",
-          "wordCount": 4019,
-          "title": "Weapons of mass decentralization",
-          "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/09/Weapons_Feature_Image-scaled.jpg"
         }
       ]
     }
