@@ -73,6 +73,16 @@
       "siteUrl": "https://www.quantamagazine.org",
       "articles": [
         {
+          "id": "https://www.quantamagazine.org/?p=170255",
+          "author": "Emily Buder",
+          "description": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.             \nThe post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+          "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+          "publishedOn": "2026-12-23T15:18:59.000Z",
+          "wordCount": 2469,
+          "title": "The Year Mathematics Changed Forever",
+          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Social-1.jpg"
+        },
+        {
           "id": "https://www.quantamagazine.org/?p=170161",
           "author": "Erica Klarreich",
           "description": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.            \nThe post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
@@ -692,6 +702,26 @@
       "feedUrl": "https://www.404media.co/rss",
       "siteUrl": "https://www.404media.co/",
       "articles": [
+        {
+          "id": "6b2beb8c4f453300014eb0bf",
+          "author": "Samantha Cole",
+          "description": "Stunning photos of the ecosystem conservationists say is threatened by the newest SpaceX data center, and more.",
+          "link": "https://www.404media.co/beautiful-bird-photos-inside/",
+          "publishedOn": "2026-12-23T15:53:59.000Z",
+          "wordCount": 1246,
+          "title": "Beautiful bird photos inside",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/Ponders-404Media-SpaceX-Wilcox-3032-1.jpg"
+        },
+        {
+          "id": "6b2a9e914f453300014e77b8",
+          "author": "ash ponders",
+          "description": "In photos and video: Arizona's Willcox Playa and migrating Sandhill cranes are at the center of a controversy surrounding the newest proposed SpaceX data center project.",
+          "link": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
+          "publishedOn": "2026-12-23T14:41:02.000Z",
+          "wordCount": 1071,
+          "title": "This Is Where Elon Musk Wants To Put the Next SpaceX Data Center",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/Ponders-404Media-SpaceX-Wilcox-2074.jpg"
+        },
         {
           "id": "6b2a8f874f453300014b8c70",
           "author": "Joseph Cox",
@@ -3382,6 +3412,16 @@
       "siteUrl": "https://magazine.atavist.com/",
       "articles": [
         {
+          "id": "https://magazine.atavist.com/?p=57415",
+          "author": "Cassidy Randall",
+          "description": "There is no excerpt because this is a protected post.\nThe post Protected: Uncharted Territory appeared first on The Atavist Magazine.",
+          "link": "https://magazine.atavist.com/2026/uncharted-territory-mina-hubbard-labrador",
+          "publishedOn": "2026-12-23T16:56:39.000Z",
+          "wordCount": 2073,
+          "title": "Protected: Uncharted Territory",
+          "imageUrl": null
+        },
+        {
           "id": "https://magazine.atavist.com/?p=56623",
           "author": "Alexandra Marvar",
           "description": "There is no excerpt because this is a protected post.\nThe post Protected: Finders Keepers appeared first on The Atavist Magazine.",
@@ -3408,6 +3448,16 @@
       "feedUrl": "https://xkcd.com/rss.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3341/",
+          "author": null,
+          "description": "",
+          "link": "https://xkcd.com/3341/",
+          "publishedOn": "2026-12-23T05:00:00.000Z",
+          "wordCount": 185,
+          "title": "Observatory",
+          "imageUrl": "https://imgs.xkcd.com/comics/observatory_2x.png"
+        },
         {
           "id": "https://xkcd.com/3340/",
           "author": null,
@@ -3787,16 +3837,6 @@
           "wordCount": 184,
           "title": "Jupiter Icy Moons Explorer",
           "imageUrl": "https://imgs.xkcd.com/comics/jupiter_icy_moons_explorer_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3303/",
-          "author": null,
-          "description": "",
-          "link": "https://xkcd.com/3303/",
-          "publishedOn": "2026-09-25T04:00:00.000Z",
-          "wordCount": 180,
-          "title": "Slab Graveyard",
-          "imageUrl": "https://imgs.xkcd.com/comics/slab_graveyard_2x.png"
         }
       ]
     },
@@ -4159,6 +4199,46 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=568170",
+          "author": "Nico Savidge",
+          "description": "Crews could be seen demolishing the grandstand Wednesday at the former horse racing track that officials plan to convert to a public park.",
+          "link": "https://www.berkeleyside.org/2026/12/23/golden-gate-fields-demolition",
+          "publishedOn": "2026-12-23T22:28:39.000Z",
+          "wordCount": 7880,
+          "title": "Golden Gate Fields is being torn down now",
+          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/large-BerkSide_GoldenGateFields-4.jpg"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=568078",
+          "author": "Alon Yoeli",
+          "description": "The family-run Dumplingo draws on its roots in Harbin for handmade dumplings and regional specialties, including seriously good honey walnut shrimp, Cantonese dim sum and Shanghai-style soup dumplings.",
+          "link": "https://www.berkeleyside.org/2026/12/23/dumplingo-chinese-harbin-cantonese-shanghai",
+          "publishedOn": "2026-12-23T20:00:00.000Z",
+          "wordCount": 9756,
+          "title": "Dumplings are just the beginning at Berkeley’s newest Chinese restaurant",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/large-Nosh_Dumplingo-17.jpg?fit=1600%2C1067&ssl=1"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=568068",
+          "author": "María Fernanda Bernal",
+          "description": "The Acupuncture and Integrative Medicine College on Shattuck Avenue will close at the end of the month, creating uncertainty for students and patients.",
+          "link": "https://www.berkeleyside.org/2026/12/23/berkeley-acupuncture-school-closing-along-with-its-public-clinic",
+          "publishedOn": "2026-12-23T19:00:00.000Z",
+          "wordCount": 8591,
+          "title": "Berkeley acupuncture school closing, along with its public clinic",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/IMG_5286-2-scaled.jpeg?fit=2560%2C1920&ssl=1"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=568077",
+          "author": "Alex Lubin",
+          "description": "He integrated P.E. and art classes after his mother, Barbara, sued the Berkeley school district. Later, the fight to save the Elmwood soda fountain where he found refuge led to the nation's first commercial rent control laws.",
+          "link": "https://www.berkeleyside.org/2026/12/23/remembering-charlie-lubin-berkeley-icon-who-broke-many-barriers-living-a-full-life-with-down-syndrome",
+          "publishedOn": "2026-12-23T14:00:00.000Z",
+          "wordCount": 8496,
+          "title": "Remembering Charlie Lubin, Berkeley icon who broke many barriers living a full life with Down syndrome",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/851059926_29230655593187414_5119533572958121553_n.avif.jpg?fit=720%2C540&ssl=1"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=568111",
           "author": "Alex N. Gecan",
@@ -10503,6 +10583,16 @@
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
         {
+          "id": "https://www.mcsweeneys.net/articles/i-am-joseph-of-nazareth-and-how-come-no-one-ever-calls-me-a-virgin",
+          "author": "Dan Caprera",
+          "description": "You can’t throw a stone in Nazareth without hitting someone who knows that my wife, the Virgin Mary, didn’t have sex with me and gave birth to the Son of God, Jesus.\n And don’t get me wrong, I love that my wife was a virgin and gave birth to the Messiah. Our son, Jesus Christ, redeemed humankind from its sins and made his old man (me) very proud of him.\n But, come on, folks. Who was also there, right by her side the whole time, also not having sex with anyone, even though he really, really wanted to?\n Me. The Virgin Joseph.\n And, honestly, that’s pretty cool too.\n Don’t misunderstand me. I love my wife, the Virgin Mary. And I love that she gave birth to Jesus. But it just seems like every time you hear about Mary, people always talk about how pure, innocent, unblemished, and free from sin …",
+          "link": "https://www.mcsweeneys.net/articles/i-am-joseph-of-nazareth-and-how-come-no-one-ever-calls-me-a-virgin",
+          "publishedOn": "2026-12-23T18:00:00.000Z",
+          "wordCount": 3092,
+          "title": "I Am Joseph of Nazareth, and How Come No One Ever Calls Me a Virgin?",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/f2leghkart434wicsdvg099fb1yj"
+        },
+        {
           "id": "https://www.mcsweeneys.net/articles/private-equity-white-paper-santas-workshop",
           "author": "Colin Heasley",
           "description": "Scenario\n Elderly couple seeks cash investment in a privately owned business with massive global reach but miserable financials. Property assets are located on a sea ice mass in international waters off the coast of Greenland (or “North Pole”).\n  \n~500 employees, including livestock in the form of 9 “Reindeer.”\n EBITDA: -$40B, annually for ~200 years.\n YoY Growth: 0C\n Customer/Child Acquisition Cost: either $40 or $2,000, depending on age and level of interest in owning a smartphone.\n  \nExecutive Summary\n Santa’s Workshop is a charming, perennially beloved brand identity focused on “holiday cheer” and production of consumer goods in the toys and gaming sector, with a snowshoe-sized footprint in logistics and transportation. Strong but underutilized fundamentals make Santa’s Workshop a RECO…",
@@ -12149,6 +12239,38 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112649 at https://www.eff.org",
+          "author": "Thorin Klosowski",
+          "description": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages, the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware delivered through behavioral ads. These issues are only going to get more prevalent in the coming year, but EFF is here to explain what is going on, build tools to help you protect yourself, and cut through the hyperbole to deliver sensible advice.  \nComputer security is the linchpin of so much of how we interact with the internet. It protects our personal privacy, allows us to shop online without fear of identity theft, safeguards our ability to speak a…",
+          "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+          "publishedOn": "2026-12-23T17:50:27.000Z",
+          "wordCount": 2145,
+          "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg",
+            "alt": "2027 Meeting the Moment text with crossed keys in the &quot;0&quot; and a striped border",
+            "type": "image/jpeg",
+            "length": "95019"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg"
+        },
+        {
+          "id": "112648 at https://www.eff.org",
+          "author": "Christian Romero",
+          "description": "Do you ever feel like you're no longer in control of your search bar? These days, when you submit a web search using Google or Bing, you're first shown an AI summary, whether you want one or not. It would be great if these services included a setting to opt out of these overviews. Because they haven't, we built a tool to do it ourselves: Just the Links. Learn all about it, and the latest happenings in the realm of privacy and free speech in our latest EFFector newsletter.\nJOIN OUR NEWSLETTER\nFor over 35 years, EFFector has been your guide to understanding the intersection of technology, civil liberties, and the law. This issue covers Flock searches cops ran just \"just because,\" the false promise of hidden camera \"detection\" apps, and a new tool to take more control of online searches.\n\nPrefer to listen in? EFFector is available on all major podcast platforms. This time, EFF's Lena Cohen gives us all the info on Just the Links, our latest free and open-source tool. We're also chatting with EFF's Dave Maass, Director of Investigations, about what we found when we looked at how cops search the Flock ALPR database. You can find the episode and subscribe on your podcast platform of choice:\n\n  \n%3Ciframe%20height%3D%22200px%22%20width%3D%22100%25%22%20frameborder%3D%22no%22%20scrolling%3D%22no%22%20seamless%3D%22%22%20src%3D%22https%3A%2F%2Fplayer.simplecast.com%2F78e9805a-3b26-4118-9c1f-098e76bb6cd7%3Fdark%3Dfalse%22%20allow%3D%22autoplay%22%3E%3C%2Fiframe%3E\nPrivacy info.\n    This embed will serve content from simplecast.com\n\n  \n\n   \nWant to support our free and open-source tools? Support EFF today to fuel the fight for privacy and free speech online. And for updates, ways to take action, and new merch drops, sign up for the EFFector newsletter.",
+          "link": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+          "publishedOn": "2026-12-23T16:12:15.000Z",
+          "wordCount": 819,
+          "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/effector-green-web.png",
+            "alt": "",
+            "type": "image/png",
+            "length": "78242"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/effector-green-web.png"
+        },
         {
           "id": "112660 at https://www.eff.org",
           "author": "Devanshi Nishar",
