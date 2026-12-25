@@ -2,10 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://phi-line.github.io/feed/index.html</id>
     <title>phiid</title>
-    <updated>2026-12-25T04:39:23.054Z</updated>
+    <updated>2026-12-25T13:02:36.584Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://phi-line.github.io/feed/index.html"/>
     <link rel="self" href="https://phi-line.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Triple Slit Experiment]]></title>
+        <id>https://xkcd.com/3342/</id>
+        <link href="https://xkcd.com/3342/"/>
+        <updated>2026-12-25T05:00:00.000Z</updated>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Berkeley’s Homemade Cafe will close on New Year’s Eve after nearly 50 years]]></title>
         <id>https://www.berkeleyside.org/?p=568216</id>
@@ -12449,16 +12458,6 @@ The post Mathematicians Harness Randomness To Crack a 55-Year-Old Conjecture fir
         <updated>2026-09-28T04:00:00.000Z</updated>
         <author>
             <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Alien Life Can Survive on This Tiny Moon—We Just Need to Go Find It]]></title>
-        <id>6ab83f13faabeb0001cdb959</id>
-        <link href="https://www.404media.co/alien-life-can-survive-on-this-tiny-moon-we-just-need-to-go-find-it/"/>
-        <updated>2026-09-26T21:59:39.000Z</updated>
-        <summary type="html"><![CDATA[Scientists have discovered that Earth-like microbes could potentially survive conditions inside Enceladus’s subsurface ocean, and that detecting signs of life on the moon may be easier than expected, according to a pair of studies.]]></summary>
-        <author>
-            <name>Becky Ferreira</name>
         </author>
     </entry>
     <entry>
