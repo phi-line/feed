@@ -693,6 +693,16 @@
       "siteUrl": "https://www.404media.co/",
       "articles": [
         {
+          "id": "6b2ea19f4f4533000158581d",
+          "author": "Jason Koebler",
+          "description": "Let us know about your holiday conversations about AI!",
+          "link": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
+          "publishedOn": "2026-12-25T17:24:22.000Z",
+          "wordCount": 832,
+          "title": "Christmas Open Thread: What Is Your Family Using AI For?",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/lia-bekyan-_f5wnODUooU-unsplash.jpg"
+        },
+        {
           "id": "6b2c3abf4f4533000151add7",
           "author": "Jason Koebler",
           "description": "New dead internet just dropped.",
@@ -4168,6 +4178,36 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=567737",
+          "author": "Kate Darby Rauch",
+          "description": "Michael O’Reilley and Linda Feldman, both former Alameda County public defenders, said “I do” in a sunlit ceremony inside The Ivy on Dwight Way.",
+          "link": "https://www.berkeleyside.org/2026/12/25/he-proposed-forgetting-they-were-already-married-so-they-wed-again-at-his-berkeley-memory-care-home",
+          "publishedOn": "2026-12-25T17:00:00.000Z",
+          "wordCount": 9762,
+          "title": "He proposed, forgetting they were already married. So they wed again at his Berkeley memory care home",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/01/large-The-Ivy-wedding-04.jpg?fit=1600%2C1200&ssl=1"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567735",
+          "author": "Sara Hayden",
+          "description": "Her landmark book “Babies” broke barriers in 1963.",
+          "link": "https://www.berkeleyside.org/2026/12/25/berkeley-born-gyo-fujikawa-was-among-first-picture-book-authors-to-draw-kids-of-multiple-races",
+          "publishedOn": "2026-12-25T16:00:00.000Z",
+          "wordCount": 10199,
+          "title": "Berkeley-born Gyo Fujikawa was among first picture book authors to draw kids of multiple races",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/05/Gyo-Fujikawa.png?fit=1200%2C900&ssl=1"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567732",
+          "author": "Hope Muñoz",
+          "description": "We rounded up a dozen of the most creatively curated, whimsical  little libraries in the city.",
+          "link": "https://www.berkeleyside.org/2026/12/25/puzzles-cds-and-art-our-12-favorite-sidewalk-libraries-in-berkeley-go-way-beyond-books",
+          "publishedOn": "2026-12-25T15:00:00.000Z",
+          "wordCount": 9556,
+          "title": "Puzzles, CDs and art: Our 12 favorite sidewalk libraries in Berkeley go way beyond books",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/06/Little-lego-library-2-scaled.jpg?fit=2560%2C1707&ssl=1"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=568216",
           "author": "Tovin Lapan",
@@ -12238,6 +12278,22 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112652 at https://www.eff.org",
+          "author": "Paige Collings",
+          "description": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blogger in Riyadh, or a queer artist in Accra, whoever controls what you can say, see, and share shapes how freely you can live online.  \nFew issues have dominated this year’s digital rights agenda quite like age verification. In Australia, we supported legal action challenging last year’s social media ban for users under 16. In the UK, we’ve continued to fight proposals seeking to regulate access to online services, from social media bans to digital ID requirements for access. In Brazil, we pushed the Data Protection Agency in charge of age assurance regulation to reject a blank…",
+          "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+          "publishedOn": "2026-12-25T17:01:59.000Z",
+          "wordCount": 2370,
+          "title": "Meeting the Moment: A Global Fight for a Free Internet",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_international.jpg",
+            "alt": "2027 Meeting the Moment text with a globe in the &quot;0&quot; and a striped border",
+            "type": "image/jpeg",
+            "length": "89892"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_international.jpg"
+        },
         {
           "id": "112651 at https://www.eff.org",
           "author": "Katharine Trendacosta",
