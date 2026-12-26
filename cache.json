@@ -693,6 +693,16 @@
       "siteUrl": "https://www.404media.co/",
       "articles": [
         {
+          "id": "6b2bfd5e4f45330001519c3c",
+          "author": "Becky Ferreira",
+          "description": "Scientists have spotted a “Giant Ring” of matter in space that stretches across hundreds of millions of light years, a discovery with “profound implications for cosmology,” according to a new study.",
+          "link": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/",
+          "publishedOn": "2026-12-26T13:00:00.000Z",
+          "wordCount": 2277,
+          "title": "Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-28cf8b50-3ab9-4afd-bcb9-96c87b3b5b8b-1-1.jpeg"
+        },
+        {
           "id": "6b2ea19f4f4533000158581d",
           "author": "Jason Koebler",
           "description": "Let us know about your holiday conversations about AI!",
@@ -3806,16 +3816,6 @@
           "wordCount": 180,
           "title": "Ground Effect",
           "imageUrl": "https://imgs.xkcd.com/comics/ground_effect_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3304/",
-          "author": null,
-          "description": "",
-          "link": "https://xkcd.com/3304/",
-          "publishedOn": "2026-09-28T04:00:00.000Z",
-          "wordCount": 184,
-          "title": "Jupiter Icy Moons Explorer",
-          "imageUrl": "https://imgs.xkcd.com/comics/jupiter_icy_moons_explorer_2x.png"
         }
       ]
     },
@@ -4178,6 +4178,16 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=568167",
+          "author": "Berkeleyside Staff",
+          "description": "The holiday is over, and it's time to start thinking about disposing of your tree. There are a couple of ways to do that in Berkeley.",
+          "link": "https://www.berkeleyside.org/2026/12/26/how-to-dispose-of-your-christmas-tree",
+          "publishedOn": "2026-12-26T14:00:00.000Z",
+          "wordCount": 7927,
+          "title": "How to dispose of your Christmas tree",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2023/01/treecrossedout.jpeg?fit=680%2C510&ssl=1"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567737",
           "author": "Kate Darby Rauch",
@@ -12278,6 +12288,22 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112653 at https://www.eff.org",
+          "author": "Hayley Tsukayama",
+          "description": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s why EFF provides tools and guides to make the job easier right now. It’s why we fight in court to uphold everyone’s rights and protect people who’ve suffered privacy harms. It’s also why we advocate for changes to laws everywhere to create a world in which you have more control over your personal information. \nLooking forward, the battles over privacy across the globe will only intensify in 2027. If you care about work that gives you more power over how companies use your personal information, consider supporting us by becoming an EFF member this year.  \nEveryone needs privac…",
+          "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
+          "publishedOn": "2026-12-26T13:46:05.000Z",
+          "wordCount": 2085,
+          "title": "Meeting the Moment: Reclaiming Control of Your Data",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_privacy.jpg",
+            "alt": "2027 Meeting the Moment text with a padlock in the &quot;0&quot; and a striped border",
+            "type": "image/jpeg",
+            "length": "94779"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_privacy.jpg"
+        },
         {
           "id": "112652 at https://www.eff.org",
           "author": "Paige Collings",
