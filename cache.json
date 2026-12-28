@@ -673,6 +673,16 @@
       "siteUrl": "https://www.404media.co/",
       "articles": [
         {
+          "id": "6b3130634f453300015e6743",
+          "author": "Jason Koebler",
+          "description": "A short, behind-the-scenes documentary of the riso printing process.",
+          "link": "https://www.404media.co/how-we-made-a-riso-printed-zine/",
+          "publishedOn": "2026-12-28T14:00:00.000Z",
+          "wordCount": 1453,
+          "title": "How We Made a Riso-Printed Zine",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/CleanShot-2026-12-27-at-7.58.20-AM.png"
+        },
+        {
           "id": "6b2bfd5e4f45330001519c3c",
           "author": "Becky Ferreira",
           "description": "Scientists have spotted a “Giant Ring” of matter in space that stretches across hundreds of millions of light years, a discovery with “profound implications for cosmology,” according to a new study.",
@@ -2841,16 +2851,6 @@
           "wordCount": 2637,
           "title": "How Cities Are Forced to Funnel License Plate Data to a Massive Federal Surveillance Program",
           "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/09/FLOCK-03.jpg"
-        },
-        {
-          "id": "6abbef16898a4d00015c8ff7",
-          "author": "Becky Ferreira",
-          "description": "The bare-throated bellbird and the red-legged seriema join the white bellbird in the winner’s circle of the loudest birds on Earth, with calls exceeding 120 decibels—louder than a chainsaw or jackhammer.",
-          "link": "https://www.404media.co/loudest-birds-in-the-world/",
-          "publishedOn": "2026-09-29T17:04:37.000Z",
-          "wordCount": 1779,
-          "title": "Two New Birds Louder Than Jackhammers Just Dropped",
-          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/09/Procnias_nudicollis.jpg"
         }
       ]
     },
@@ -4062,6 +4062,26 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=567741",
+          "author": "Felicia Mello",
+          "description": "A first-of-its-kind collaboration between Ohlone youth and UC Berkeley’s Lawrence Hall of Science almost fell apart when a federal grant was axed. Then researchers took the Trump administration to court — and won.",
+          "link": "https://www.berkeleyside.org/2026/12/28/the-indigenous-exhibit-that-trump-failed-to-stop",
+          "publishedOn": "2026-12-28T15:00:00.000Z",
+          "wordCount": 10661,
+          "title": "The Indigenous exhibit that Trump failed to stop",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/05/large-Yuutka-Experience-at-Lawrence-Hall-of-Science-12.jpg?fit=1600%2C1067&ssl=1"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567739",
+          "author": "Nathan Dalton",
+          "description": "He’s emceed Woodstock, lived with Bob Dylan, clowned for the Grateful Dead, co-founded a summer camp and saved the eyesight of millions. A resident of Berkeley since the ’70s, he was feted earlier this year in San Francisco.",
+          "link": "https://www.berkeleyside.org/2026/12/28/wavy-gravy-most-famous-counterculture-icon-alive-in-berkeley-turns-90",
+          "publishedOn": "2026-12-28T14:00:00.000Z",
+          "wordCount": 10307,
+          "title": "Wavy Gravy, most famous counterculture icon alive in Berkeley, turns 90",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/05/online-0360_041321_dg_0083.png?fit=1280%2C853&ssl=1"
+        },
         {
           "id": "https://richmondside.org/?p=474264",
           "author": "Kari Hulac",
@@ -7261,26 +7281,6 @@
           "wordCount": 10858,
           "title": "An unconventional history of the University of California",
           "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/A2.2-Berkeley-1873.jpg?fit=1765%2C1098&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563665",
-          "author": "Momo Chang",
-          "description": "A running list of restaurants that have recently opened in Berkeley, Oakland, Richmond, and beyond.",
-          "link": "https://www.berkeleyside.org/2026/09/29/holders-house-gold-palm-pin-rice-buenos-aires-souk-savanh-open",
-          "publishedOn": "2026-09-29T21:21:44.000Z",
-          "wordCount": 7632,
-          "title": "New Lao and Thai restaurant arrives in Albany, and a Chinese comfort food spot debuts in Berkeley",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/SoukSavanh2-Albany.jpg"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563649",
-          "author": "Zac Farber",
-          "description": "Beverly Cleary, Ron Dellums, Raymond Burr, Ruth Riechl and many other famous Berkeley people have been added at our readers’ suggestion.",
-          "link": "https://www.berkeleyside.org/2026/09/29/famous-berkeley-people-update",
-          "publishedOn": "2026-09-29T18:01:43.000Z",
-          "wordCount": 7497,
-          "title": "You asked, we added: Our list of famous Berkeley people now has more names",
-          "imageUrl": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/AP18211698717083.jpg"
         }
       ]
     },
@@ -7447,6 +7447,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A",
       "siteUrl": "https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=EZdiVGwQECI",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=EZdiVGwQECI",
+          "publishedOn": "2026-12-28T10:00:37.000Z",
+          "wordCount": null,
+          "title": "Tiny Desk Brasil: Criolo",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/shorts/73VFCEcNE0g",
           "author": null,
@@ -7865,16 +7875,6 @@
           "publishedOn": "2026-10-01T14:00:35.000Z",
           "wordCount": null,
           "title": "Panteón Rococó: Tiny Desk Concert",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=3EWLwZh4HjU",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=3EWLwZh4HjU",
-          "publishedOn": "2026-09-29T12:00:23.000Z",
-          "wordCount": null,
-          "title": "Melissa Aldana with Gonzalo Rubalcaba: Tiny Desk Concert",
           "imageUrl": null
         }
       ]
@@ -10112,6 +10112,16 @@
       "siteUrl": "https://jessicainthekitchen.com/",
       "articles": [
         {
+          "id": "https://jessicainthekitchen.com/?p=84656",
+          "author": "Jessica Hylton",
+          "description": "If tomatoes aren't your thing but you don't want to miss out on the wide world of tomato-saucy recipes, keep a batch of this nomato sauce in your fridge. Made with earthy-sweet veggies and some apple cider vinegar, it does a surprisingly good job of matching the sweet, tangy flavor of classic tomato sauce. Homemade lasagna, here you come!",
+          "link": "https://jessicainthekitchen.com/nomato-sauce/",
+          "publishedOn": "2026-12-28T15:00:00.000Z",
+          "wordCount": 7612,
+          "title": "Nomato Sauce",
+          "imageUrl": "https://jessicainthekitchen.com/wp-content/uploads/2026/11/Nomato-Sauce4700.jpg"
+        },
+        {
           "id": "https://jessicainthekitchen.com/?p=83976",
           "author": "Jessica Hylton",
           "description": "Sick of babysitting your stovetop oatmeal? Pop it in the oven instead! This baked apple oatmeal is full of softened apples, maple syrup, and warming spices. The oats soften just enough but still keep some chew, and leftovers slice up beautifully for a quick, busy-morning breakfast.",
@@ -10435,6 +10445,16 @@
       "feedUrl": "https://www.mcsweeneys.net/rss.xml",
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
+        {
+          "id": "https://www.mcsweeneys.net/articles/they-would-never-use-the-death-star-on-us-alderaan-residents-reflect-on-their-support-for-the-empire-as-a-large-imperial-installation-enters-the-system",
+          "author": "Jack Loftus",
+          "description": "- - -\nOriginally published May 4, 2026.\n - - -\n“We spoke with voters who cast their ballots for Mr. Trump and said they were disappointed with his second term. A few said they even regretted their votes.” \n — New York Times\n - - -\nMODERATOR: In one or two words, finish this sentence: “I’m feeling ‘blank’ about the Empire these days, now that the galactic superweapon I willingly supported hovers overhead.”\n TALLIS, 44: Concerned.\n MIRA, 29: Confused yet hopeful.\n BRENN: Annoyed.\n KELAN, 38: Surprised.\n OOLA, 61: Worried.\n DARO, 24: Betrayed.\n LYSA, 47: Frustrated.\n JOREN, 63: Apathetic.\n CEN, 35: Discouraged.\n PAVA, 19: Anxious.\n RINN, 56: Disappointed.\n HASK, 41: Steady.\n MODERATOR: Mira, you said, “confused yet hopeful.” Tell me more.\n MIRA: I think a lot has happened very quickly. There …",
+          "link": "https://www.mcsweeneys.net/articles/they-would-never-use-the-death-star-on-us-alderaan-residents-reflect-on-their-support-for-the-empire-as-a-large-imperial-installation-enters-the-system",
+          "publishedOn": "2026-12-28T12:00:00.000Z",
+          "wordCount": 3395,
+          "title": "“They Would Never Use the Death Star on Us”: Alderaan Residents Reflect on Their Support for the Empire as a Large Imperial Installation Enters the System",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/6i2dl79m3tc5ovl8vmqk6i4cof0q"
+        },
         {
           "id": "https://www.mcsweeneys.net/articles/this-woman-in-labor-is-gonna-love-my-drumming",
           "author": "Tom Smyth",
@@ -12034,16 +12054,6 @@
           "wordCount": 3059,
           "title": "A Text to My Husband Upon My Conscription into a Rave",
           "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/fos5c47s2k4keuo0mj6kho7vsu06"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/announcing-cornell-universitys-newest-writing-course-rape-essays-101",
-          "author": "Alexea Malaletkin",
-          "description": "“A New York prosecutor said Monday that he would reopen an investigation into accusations of a 2024 sexual assault at Cornell University… The lawsuit alleged that the seven accused fraternity members were given the opportunity to ‘mitigate their conduct by submitting essays to Cornell.’” — New York Times\n - - -\nHere at Cornell, we aim to prepare our students for a wide breadth of challenges with our academic offerings. Recent criticism of our assigned Rape Essays has made us reflect on our approach. We understand that it is our responsibility to teach Cornell collegiates what a good Rape Essay looks like. Rape Essays 101 is the best manifestation of this commitment that our most tenured minds could come up with.\n Can a rapist’s prose effectively elicit remorse for sexual assault? What word…",
-          "link": "https://www.mcsweeneys.net/articles/announcing-cornell-universitys-newest-writing-course-rape-essays-101",
-          "publishedOn": "2026-09-29T17:52:00.000Z",
-          "wordCount": 2962,
-          "title": "Announcing Cornell University’s Newest Writing Course: Rape Essays 101",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/h4g2t0l56qcjbb6jvm9otj4sdpes"
         }
       ]
     },
@@ -13991,22 +14001,6 @@
             "length": "78242"
           },
           "imageUrl": "https://www.eff.org/files/banner_library/effector-green-web.png"
-        },
-        {
-          "id": "112405 at https://www.eff.org",
-          "author": "Rindala Alajaji",
-          "description": "San Francisco's decision to retain its use of Automated License Plate Reader (ALPR) surveillance cameras belies what we know about this spying technology tool: it endangers residents and threatens the privacy and civil liberties of our community. Based on what's in the city's press release and announcement, this policy will do nothing to stop actual harms.\nWe know innocent drivers will be stopped and menaced by officers because of erroneous matches. We know officers use Flock to stalk potential and past romantic partners. Data will be accessed by Immigration and Customs Enforcement (ICE) and used to deport immigrants. Promising greater penalties for such abuse will not end this. These are not isolated mistakes that another policy can fix. They are consequences of building a system that rec…",
-          "link": "https://www.eff.org/deeplinks/2026/09/while-country-rejects-alpr-mass-surveillance-sf-settles-weak-safeguards",
-          "publishedOn": "2026-09-29T21:30:22.000Z",
-          "wordCount": 1692,
-          "title": "While the Country Rejects ALPR Mass Surveillance, SF Settles for Weak Safeguards",
-          "enclosure": {
-            "url": "https://www.eff.org/files/banner_library/flock-vector-2b.png",
-            "alt": "A flock camera with spying eyes, silhouetted against a dark purple ground.",
-            "type": "image/png",
-            "length": "10240"
-          },
-          "imageUrl": "https://www.eff.org/files/banner_library/flock-vector-2b.png"
         }
       ]
     },
