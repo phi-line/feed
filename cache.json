@@ -54,16 +54,6 @@
           "wordCount": 1048,
           "title": "The Real Kevin Bacon",
           "imageUrl": "https://pudding.cool/2026/10/kevin-bacon/assets/social.jpg"
-        },
-        {
-          "id": "https://pudding.cool/2026/10/lifeafter",
-          "author": null,
-          "description": "A room of thousands of humans wrestling with what comes after it all.",
-          "link": "https://pudding.cool/2026/10/lifeafter",
-          "publishedOn": "2026-10-01T04:00:00.000Z",
-          "wordCount": 505,
-          "title": "Who believes in an afterlife?",
-          "imageUrl": "https://pudding.cool/2026/10/lifeafter/assets/social-facebook.jpg"
         }
       ]
     },
@@ -662,6 +652,16 @@
       "feedUrl": "https://www.404media.co/rss",
       "siteUrl": "https://www.404media.co/",
       "articles": [
+        {
+          "id": "6b33cc24b7fe39000113119a",
+          "author": "Joseph Cox",
+          "description": "A bunch of fresh Polymarket accounts made bets on the U.S. striking Cuba. What amazing timing.",
+          "link": "https://www.404media.co/sure-looks-like-insider-trading/",
+          "publishedOn": "2026-12-29T15:22:03.000Z",
+          "wordCount": 1087,
+          "title": "Sure looks like insider trading",
+          "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/HanBNB_XwAAEzQs.jpeg"
+        },
         {
           "id": "6b3130634f453300015e6743",
           "author": "Jason Koebler",
@@ -3992,6 +3992,26 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=568076",
+          "author": "Berkeleyside Staff",
+          "description": "Major news stories this year have revolved around ICE arrests, Flock cameras, encampment sweeps, the proposed transformation of Golden Gate Fields into a public park and more.",
+          "link": "https://www.berkeleyside.org/2026/12/29/the-top-10-berkeley-stories-of-2026",
+          "publishedOn": "2026-12-29T17:00:00.000Z",
+          "wordCount": 8869,
+          "title": "20 stories that defined Berkeley in 2026",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/03/Natera_20240420_GGF_-36.jpg?fit=1600%2C1200&ssl=1"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567753",
+          "author": "Daniel Ekonde",
+          "description": "Once toxic land in Southwest Berkeley will by next summer be community gardens and a dog park. Meet the activists who long lobbied to transform this former Santa Fe railroad line into green space.",
+          "link": "https://www.berkeleyside.org/2026/12/29/as-new-berkeley-park-emerges-those-who-fought-for-it-for-decades-are-ecstatic",
+          "publishedOn": "2026-12-29T15:00:00.000Z",
+          "wordCount": 9241,
+          "title": "As new Berkeley park emerges, those who fought for it for decades are ‘ecstatic’",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/08/large-Santa-Fe-right-of-way-development-.jpg?fit=1600%2C1184&ssl=1"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567750",
           "author": "Joanne Furio",
@@ -10301,6 +10321,16 @@
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
         {
+          "id": "https://www.mcsweeneys.net/articles/tinder-hasnt-worked-so-im-putting-myself-on-zillow",
+          "author": "Hannah Roberts",
+          "description": "Our sixth most-read article of 2026.\n - - -\nOriginally published January 29, 2026.\n - - -\nAfter a decade on dating apps, I’ve decided to enter a different market. This is why I’m listing myself on Zillow until I find a good match—which, to my understanding, will be about forty-eight hours.\n I realize that my late-’80s construction might not land me in the “trending” section right away, but I asked my friend Shelly—who hosts occasional RE/MAX open houses now that she’s accepted that her remaining doTerra stock will never sell—to vouch for me as “having a lot of character.” And let’s be real, even if I did have the personality of a McMansion, in this economy, lots of people would still put on brave smiles and call me “aspirational.”\n Shelly was concerned for me at first: “Aren’t you worried …",
+          "link": "https://www.mcsweeneys.net/articles/tinder-hasnt-worked-so-im-putting-myself-on-zillow",
+          "publishedOn": "2026-12-29T18:30:00.000Z",
+          "wordCount": 2960,
+          "title": "Tinder Hasn’t Worked, So I’m Putting Myself on Zillow",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/4emvm74twxlxvgtprivdg8qrif3r"
+        },
+        {
           "id": "https://www.mcsweeneys.net/articles/imagined-conversations-between-my-parents-while-on-a-family-vacation",
           "author": "Anthony DeThomas",
           "description": "Our eighth most-read article of 2026.\n - - -\nOriginally published August 7, 2026.\n - - -\nMOM: I’m going to the front desk. I want to embarrass our adult children.\n DAD: I was just there to do exactly that by getting a ridiculous number of washcloths that we won’t use.\n MOM: Perfect. I’ll ask for a problematic number of towels and a pillow with impossible attributes.\n DAD: Don’t forget to take your walking sticks and that terrible hat you purchased for this trip.\n MOM (already wearing the terrible hat): Way ahead of you, dear.\n - - -\nDAD: This hiking trail is so breathtaking and peaceful. Let’s ask everyone we see where they’re from.\n MOM: Great. Then we’ll never make it to the viewpoint.\n DAD: Are we going to physically struggle even though we asked to do this specific hike?\n MOM: Yes. I’l…",
@@ -11927,6 +11957,38 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112656 at https://www.eff.org",
+          "author": "Rindala Alajaji",
+          "description": "This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free. EFF fought back.  \nThe internet is where we learn, organize, and build community. Yet, across the world, lawmakers and corporations have pushed to wall off the open web in the name of protecting young people online or copyright enforcement. Laws like age-gating mandates and site-blocking bills, which we saw plenty of this year, hand governments and tech giants the power to decide what we can see, say, and share—while forcing everyone, including the young people in our lives, to give up more personal information to companies.  \nWe all deserve a better internet, not a smaller one. Here is how EFF met the moment in 2026 to keep the web free and open, what that means for you, …",
+          "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+          "publishedOn": "2026-12-29T17:27:16.000Z",
+          "wordCount": 1886,
+          "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_free_speech.jpg",
+            "alt": "2027 Meeting the Moment text with a megaphone in the &quot;0&quot; and a striped border",
+            "type": "image/jpeg",
+            "length": "85442"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_free_speech.jpg"
+        },
+        {
+          "id": "112610 at https://www.eff.org",
+          "author": "Aaron Mackey",
+          "description": "This year, we saw unprecedented attacks on our rights to speak out. EFF fought back to protect all internet users’ free speech, including cases where people were targeted for criticizing the government, documenting immigration enforcement in the U.S., and speaking truth to power anonymously.   \nThis battle isn’t new. People rely on the internet to give them a wide audience when they speak out and demand change, and must be able to express themselves without government or corporations getting in the way. It’s essential to a world where everyone can develop their own beliefs and values, and where our access to knowledge isn’t throttled, censored, or walled off.\nEFF is pushing back against sweeping efforts by the United States government to surveil and censor people by defending their First A…",
+          "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
+          "publishedOn": "2026-12-29T17:26:53.000Z",
+          "wordCount": 2266,
+          "title": "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_transparency.jpg",
+            "alt": "2027 Meeting the Moment text with a file folder and spying eye in the &quot;0&quot; and a striped border",
+            "type": "image/jpeg",
+            "length": "89143"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_transparency.jpg"
+        },
         {
           "id": "112655 at https://www.eff.org",
           "author": "Corynne McSherry",
@@ -13917,6 +13979,16 @@
           "wordCount": 5203,
           "title": "Cycles of taste",
           "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/12/Love_Modern-Architecture_Sharecard.jpg"
+        },
+        {
+          "id": "https://worksinprogress.co/issue/power-users/",
+          "author": null,
+          "description": "How much energy does AI really need?",
+          "link": "https://worksinprogress.co/issue/power-users/",
+          "publishedOn": "2026-12-14T12:06:59.000Z",
+          "wordCount": 1710,
+          "title": "An environmentalist codes with Claude",
+          "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/12/Power_Users_Sharecard_v2.jpg"
         },
         {
           "id": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",

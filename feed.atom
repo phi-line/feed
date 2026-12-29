@@ -2,10 +2,80 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://phi-line.github.io/feed/index.html</id>
     <title>phiid</title>
-    <updated>2026-12-29T14:32:53.298Z</updated>
+    <updated>2026-12-29T23:04:41.204Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://phi-line.github.io/feed/index.html"/>
     <link rel="self" href="https://phi-line.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Tinder Hasn’t Worked, So I’m Putting Myself on Zillow]]></title>
+        <id>https://www.mcsweeneys.net/articles/tinder-hasnt-worked-so-im-putting-myself-on-zillow</id>
+        <link href="https://www.mcsweeneys.net/articles/tinder-hasnt-worked-so-im-putting-myself-on-zillow"/>
+        <updated>2026-12-29T18:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Our sixth most-read article of 2026.
+ - - -
+Originally published January 29, 2026.
+ - - -
+After a decade on dating apps, I’ve decided to enter a different market. This is why I’m listing myself on Zillow until I find a good match—which, to my understanding, will be about forty-eight hours.
+ I realize that my late-’80s construction might not land me in the “trending” section right away, but I asked my friend Shelly—who hosts occasional RE/MAX open houses now that she’s accepted that her remaining doTerra stock will never sell—to vouch for me as “having a lot of character.” And let’s be real, even if I did have the personality of a McMansion, in this economy, lots of people would still put on brave smiles and call me “aspirational.”
+ Shelly was concerned for me at first: “Aren’t you worried …]]></summary>
+        <author>
+            <name>Hannah Roberts</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meeting the Moment: A Better Internet, Not a Smaller One]]></title>
+        <id>112656 at https://www.eff.org</id>
+        <link href="https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one"/>
+        <updated>2026-12-29T17:27:16.000Z</updated>
+        <summary type="html"><![CDATA[This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free. EFF fought back.  
+The internet is where we learn, organize, and build community. Yet, across the world, lawmakers and corporations have pushed to wall off the open web in the name of protecting young people online or copyright enforcement. Laws like age-gating mandates and site-blocking bills, which we saw plenty of this year, hand governments and tech giants the power to decide what we can see, say, and share—while forcing everyone, including the young people in our lives, to give up more personal information to companies.  
+We all deserve a better internet, not a smaller one. Here is how EFF met the moment in 2026 to keep the web free and open, what that means for you, …]]></summary>
+        <author>
+            <name>Rindala Alajaji</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meeting the Moment: How EFF Defended The Right To Speak Out Online]]></title>
+        <id>112610 at https://www.eff.org</id>
+        <link href="https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online"/>
+        <updated>2026-12-29T17:26:53.000Z</updated>
+        <summary type="html"><![CDATA[This year, we saw unprecedented attacks on our rights to speak out. EFF fought back to protect all internet users’ free speech, including cases where people were targeted for criticizing the government, documenting immigration enforcement in the U.S., and speaking truth to power anonymously.   
+This battle isn’t new. People rely on the internet to give them a wide audience when they speak out and demand change, and must be able to express themselves without government or corporations getting in the way. It’s essential to a world where everyone can develop their own beliefs and values, and where our access to knowledge isn’t throttled, censored, or walled off.
+EFF is pushing back against sweeping efforts by the United States government to surveil and censor people by defending their First A…]]></summary>
+        <author>
+            <name>Aaron Mackey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[20 stories that defined Berkeley in 2026]]></title>
+        <id>https://www.berkeleyside.org/?p=568076</id>
+        <link href="https://www.berkeleyside.org/2026/12/29/the-top-10-berkeley-stories-of-2026"/>
+        <updated>2026-12-29T17:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Major news stories this year have revolved around ICE arrests, Flock cameras, encampment sweeps, the proposed transformation of Golden Gate Fields into a public park and more.]]></summary>
+        <author>
+            <name>Berkeleyside Staff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sure looks like insider trading]]></title>
+        <id>6b33cc24b7fe39000113119a</id>
+        <link href="https://www.404media.co/sure-looks-like-insider-trading/"/>
+        <updated>2026-12-29T15:22:03.000Z</updated>
+        <summary type="html"><![CDATA[A bunch of fresh Polymarket accounts made bets on the U.S. striking Cuba. What amazing timing.]]></summary>
+        <author>
+            <name>Joseph Cox</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[As new Berkeley park emerges, those who fought for it for decades are ‘ecstatic’]]></title>
+        <id>https://www.berkeleyside.org/?p=567753</id>
+        <link href="https://www.berkeleyside.org/2026/12/29/as-new-berkeley-park-emerges-those-who-fought-for-it-for-decades-are-ecstatic"/>
+        <updated>2026-12-29T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Once toxic land in Southwest Berkeley will by next summer be community gardens and a dog park. Meet the activists who long lobbied to transform this former Santa Fe railroad line into green space.]]></summary>
+        <author>
+            <name>Daniel Ekonde</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Berkeley is a hotbed for estate sales. Here’s how to find the treasures they hide]]></title>
         <id>https://www.berkeleyside.org/?p=567750</id>
@@ -1995,6 +2065,16 @@ The post A Protein-Folding Expert Would Like a Word With Mathematicians first ap
  I know that you’re just getting to know me and you s…]]></summary>
         <author>
             <name>Aaron Hertzog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An environmentalist codes with Claude]]></title>
+        <id>https://worksinprogress.co/issue/power-users/</id>
+        <link href="https://worksinprogress.co/issue/power-users/"/>
+        <updated>2026-12-14T12:06:59.000Z</updated>
+        <summary type="html"><![CDATA[How much energy does AI really need?]]></summary>
+        <author>
+            <name>Works in Progress RSS Feed</name>
         </author>
     </entry>
     <entry>
@@ -12133,16 +12213,6 @@ The post What Does the Fourth Dimension Actually Look Like? first appeared on Qu
  When my other advisors started dropping like flies due to sudden illnesses and freak accidents, Conniving Worm rose to the occasion and picked up all the slack. Now, what used to be an elite group of fourteen scholars and strategists is just one Conniving Worm.…]]></summary>
         <author>
             <name>Madeline Goetz and Johnathan Appel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Who believes in an afterlife?]]></title>
-        <id>https://pudding.cool/2026/10/lifeafter</id>
-        <link href="https://pudding.cool/2026/10/lifeafter"/>
-        <updated>2026-10-01T04:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A room of thousands of humans wrestling with what comes after it all.]]></summary>
-        <author>
-            <name>The Pudding</name>
         </author>
     </entry>
     <entry>
