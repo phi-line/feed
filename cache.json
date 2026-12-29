@@ -3710,16 +3710,6 @@
           "wordCount": 180,
           "title": "Accelerator Energies",
           "imageUrl": "https://imgs.xkcd.com/comics/accelerator_energies_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3305/",
-          "author": null,
-          "description": "",
-          "link": "https://xkcd.com/3305/",
-          "publishedOn": "2026-09-30T04:00:00.000Z",
-          "wordCount": 180,
-          "title": "Ground Effect",
-          "imageUrl": "https://imgs.xkcd.com/comics/ground_effect_2x.png"
         }
       ]
     },
@@ -4062,6 +4052,26 @@
       "feedUrl": "https://www.berkeleyside.org/feed",
       "siteUrl": "https://www.berkeleyside.org/",
       "articles": [
+        {
+          "id": "https://www.berkeleyside.org/?p=568107",
+          "author": "Tovin Lapan",
+          "description": "A baker's dozen of the top Nosh stories of the year covers everything from the buzziest openings to the changing economics of the restaurant industry.",
+          "link": "https://www.berkeleyside.org/2026/12/28/top-food-stories-trends-east-bay-2026",
+          "publishedOn": "2026-12-28T20:00:00.000Z",
+          "wordCount": 9101,
+          "title": "The top 13 East Bay food stories of 2026",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/JoyceTang-AsianBakeries-7-Thay-Chang-Nguyen.jpg?fit=2000%2C1333&ssl=1"
+        },
+        {
+          "id": "https://www.berkeleyside.org/?p=567747",
+          "author": "Joanne Furio",
+          "description": "Some will brave any weather for the chance to catch a halibut or striped bass. But most of them value the community and the break from the daily grind above all.",
+          "link": "https://www.berkeleyside.org/2026/12/28/rain-or-shine-i-go-meet-the-people-who-fish-at-the-berkeley-marina",
+          "publishedOn": "2026-12-28T16:00:00.000Z",
+          "wordCount": 11271,
+          "title": "‘Rain or shine, I go’: Meet the people who fish at the Berkeley Marina",
+          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/08/Recreational-Pier-Fishing-3.jpg?fit=1600%2C1067&ssl=1"
+        },
         {
           "id": "https://www.berkeleyside.org/?p=567741",
           "author": "Felicia Mello",
@@ -7271,16 +7281,6 @@
           "wordCount": 9008,
           "title": "Gardening goods — from the practical to the whimsical — at these two Berkeley shops",
           "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/online-The-Gardener-for-OED-12-1-scaled.png?fit=2560%2C1707&ssl=1"
-        },
-        {
-          "id": "https://www.berkeleyside.org/?p=563685",
-          "author": "Joanne Furio",
-          "description": "Pulitzer winner Miriam Pawel’s new book traces the university’s history through the stories of five alumni whose lives it transformed, its tangled relationship with the state’s prosperity and its commitment to upward mobility.",
-          "link": "https://www.berkeleyside.org/2026/09/30/miriam-pawel-california-dreams-the-making-and-remaking-of-the-university-of-california-interview",
-          "publishedOn": "2026-09-30T13:00:00.000Z",
-          "wordCount": 10858,
-          "title": "An unconventional history of the University of California",
-          "imageUrl": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/09/A2.2-Berkeley-1873.jpg?fit=1765%2C1098&ssl=1"
         }
       ]
     },
@@ -10446,6 +10446,26 @@
       "siteUrl": "https://www.mcsweeneys.net/",
       "articles": [
         {
+          "id": "https://www.mcsweeneys.net/articles/is-it-a-red-flag-wuthering-heights-edition",
+          "author": "Amy Greenlee",
+          "description": "- - -\nOriginally published February 20, 2026.\n - - -\nHe lives with your family, and he’s sort of your brother. \n Not a red flag. Because he’s not your actual brother, and everyone has already met the parents.\n He is repeatedly bullied by your actual brother.\n Not a red flag. Kids are resilient, and there is no evidence that individuals who were persistently dehumanized by a jealous/racist quasi-sibling are more likely to become Byronic antiheroes than those who were not.\n He keeps track of the number of days you spend with him and the number you spend with the boy next door.\n Not a red flag. Keeping track of the household calendar is unpaid labor, and if this is new information for you, what else have you been taking for granted?\n He hurls a tureen of boiling applesauce at the boy next doo…",
+          "link": "https://www.mcsweeneys.net/articles/is-it-a-red-flag-wuthering-heights-edition",
+          "publishedOn": "2026-12-28T22:30:00.000Z",
+          "wordCount": 2908,
+          "title": "Is It a Red Flag?  Wuthering Heights Edition",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/5yfgu7xn4bz1imal9skah8z58aip"
+        },
+        {
+          "id": "https://www.mcsweeneys.net/articles/im-still-your-america",
+          "author": "Amanda Lehr",
+          "description": "Our ninth most-read article of 2026.\n - - -\n Originally published January 30, 2026.\n - - -\nHey, patriot.\n It’s been a week.\n As ICE spreads terror through the streets and Teacup Eichmann presided over the murder of yet another innocent civilian in Minneapolis (bringing this year’s known death toll up to eight), I know a lot of you are struggling to recognize me lately.\n And while I don’t know what’s going to happen next either, I want to at least assuage your fears that I’m turning into Nazi Germany or Franco’s Spain or some other scary, distant place torn from your history books. Because that’s not what’s happening.\n Baby, look into my star-spangled eyes. It’s me.\n I’m your America.\n Maybe you didn’t recognize me without my hood up.\n I’ve been brutalizing civilians in my streets ever sinc…",
+          "link": "https://www.mcsweeneys.net/articles/im-still-your-america",
+          "publishedOn": "2026-12-28T18:01:00.000Z",
+          "wordCount": 2898,
+          "title": "I’m Still Your America",
+          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/gqs4fahz7i48v29at4a49ziu7b21"
+        },
+        {
           "id": "https://www.mcsweeneys.net/articles/they-would-never-use-the-death-star-on-us-alderaan-residents-reflect-on-their-support-for-the-empire-as-a-large-imperial-installation-enters-the-system",
           "author": "Jack Loftus",
           "description": "- - -\nOriginally published May 4, 2026.\n - - -\n“We spoke with voters who cast their ballots for Mr. Trump and said they were disappointed with his second term. A few said they even regretted their votes.” \n — New York Times\n - - -\nMODERATOR: In one or two words, finish this sentence: “I’m feeling ‘blank’ about the Empire these days, now that the galactic superweapon I willingly supported hovers overhead.”\n TALLIS, 44: Concerned.\n MIRA, 29: Confused yet hopeful.\n BRENN: Annoyed.\n KELAN, 38: Surprised.\n OOLA, 61: Worried.\n DARO, 24: Betrayed.\n LYSA, 47: Frustrated.\n JOREN, 63: Apathetic.\n CEN, 35: Discouraged.\n PAVA, 19: Anxious.\n RINN, 56: Disappointed.\n HASK, 41: Steady.\n MODERATOR: Mira, you said, “confused yet hopeful.” Tell me more.\n MIRA: I think a lot has happened very quickly. There …",
@@ -12044,16 +12064,6 @@
           "wordCount": 3072,
           "title": "An Open Letter to Senator Eric Schmitt About It Being Totally Okay Not to Know Anything About Sports",
           "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/hr8jvdc2rybb9b11do34a723y619"
-        },
-        {
-          "id": "https://www.mcsweeneys.net/articles/a-text-to-my-husband-upon-my-conscription-into-a-rave",
-          "author": "Bernadette Kelly",
-          "description": "“I am willing, perfectly willing to lay down all my joys in this life.” \n — Union Major Sullivan Ballou\n - - -\n10:00 p.m.\n My Very Dear Husband,\n Indications are strong that we shall soon Uber to the superclub. Lest I have poor service or big drops to cheer, I feel it prudent to compose this text that will float to you in a blue bubble of tranquility while I am still sober and wide-eyed.\n Our experience may be two hours in duration and tolerable, or it may be eight hours of severe boredom if FISHER doesn’t take the stage until 1 a.m. I must confess I trembled when Mike informed me that the audience will be double that of a Gregory Alan Isakov concert.\n If it is necessary that I should endure this rave for my childhood friends and Mike’s date, I must ready myself. Annie and Mike possess fre…",
-          "link": "https://www.mcsweeneys.net/articles/a-text-to-my-husband-upon-my-conscription-into-a-rave",
-          "publishedOn": "2026-09-30T12:00:00.000Z",
-          "wordCount": 3059,
-          "title": "A Text to My Husband Upon My Conscription into a Rave",
-          "imageUrl": "http://tendency-prod.nyc3.cdn.digitaloceanspaces.com/fos5c47s2k4keuo0mj6kho7vsu06"
         }
       ]
     },
@@ -12062,6 +12072,22 @@
       "feedUrl": "http://eff.org/rss.xml",
       "siteUrl": "https://www.eff.org",
       "articles": [
+        {
+          "id": "112655 at https://www.eff.org",
+          "author": "Corynne McSherry",
+          "description": "We’re at an inflection point for AI, and its future is still being decided. The real question isn’t whether AI is good or bad; it’s who gets to decide whether and how it shapes our lives, with what consequences. All of us, not just a handful of companies and officials, need to have a say in the answer.  \nAI can be invaluable for scientists looking at everything from the inner workings of our biology to cosmic bodies in outer space. AI tools can improve accessibility for people with disabilities, facilitate police accountability initiatives, help artists express themselves, and much more. To protect those benefits, EFF intervened in several AI cases to make sure the courts hear the public interest perspective. The precedents set there must protect fair use and shield small creators so that …",
+          "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+          "publishedOn": "2026-12-28T17:31:10.000Z",
+          "wordCount": 2183,
+          "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+          "enclosure": {
+            "url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_ai.jpg",
+            "alt": "2027 Meeting the Moment text with a robot with a gear for a brain in the &quot;0&quot; and a striped border",
+            "type": "image/jpeg",
+            "length": "85810"
+          },
+          "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_ai.jpg"
+        },
         {
           "id": "112654 at https://www.eff.org",
           "author": "Matthew Guariglia",
@@ -14009,6 +14035,16 @@
       "feedUrl": "https://worksinprogress.co/rss.xml",
       "siteUrl": "https://worksinprogress.co/",
       "articles": [
+        {
+          "id": "https://worksinprogress.co/issue/come-to-armenia/",
+          "author": null,
+          "description": "Restaurants that look good are often very good.",
+          "link": "https://worksinprogress.co/issue/come-to-armenia/",
+          "publishedOn": "2026-12-28T20:07:35.000Z",
+          "wordCount": 1663,
+          "title": "Come to Armenia",
+          "imageUrl": "https://worksinprogress.co/wip-image/uploads/2026/12/Come_To_Armenia_Sharecard.jpg"
+        },
         {
           "id": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
           "author": null,

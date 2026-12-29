@@ -2,10 +2,91 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://phi-line.github.io/feed/index.html</id>
     <title>phiid</title>
-    <updated>2026-12-28T15:35:06.201Z</updated>
+    <updated>2026-12-29T01:28:49.782Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://phi-line.github.io/feed/index.html"/>
     <link rel="self" href="https://phi-line.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Is It a Red Flag?  Wuthering Heights Edition]]></title>
+        <id>https://www.mcsweeneys.net/articles/is-it-a-red-flag-wuthering-heights-edition</id>
+        <link href="https://www.mcsweeneys.net/articles/is-it-a-red-flag-wuthering-heights-edition"/>
+        <updated>2026-12-28T22:30:00.000Z</updated>
+        <summary type="html"><![CDATA[- - -
+Originally published February 20, 2026.
+ - - -
+He lives with your family, and he’s sort of your brother. 
+ Not a red flag. Because he’s not your actual brother, and everyone has already met the parents.
+ He is repeatedly bullied by your actual brother.
+ Not a red flag. Kids are resilient, and there is no evidence that individuals who were persistently dehumanized by a jealous/racist quasi-sibling are more likely to become Byronic antiheroes than those who were not.
+ He keeps track of the number of days you spend with him and the number you spend with the boy next door.
+ Not a red flag. Keeping track of the household calendar is unpaid labor, and if this is new information for you, what else have you been taking for granted?
+ He hurls a tureen of boiling applesauce at the boy next doo…]]></summary>
+        <author>
+            <name>Amy Greenlee</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Come to Armenia]]></title>
+        <id>https://worksinprogress.co/issue/come-to-armenia/</id>
+        <link href="https://worksinprogress.co/issue/come-to-armenia/"/>
+        <updated>2026-12-28T20:07:35.000Z</updated>
+        <summary type="html"><![CDATA[Restaurants that look good are often very good.]]></summary>
+        <author>
+            <name>Works in Progress RSS Feed</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The top 13 East Bay food stories of 2026]]></title>
+        <id>https://www.berkeleyside.org/?p=568107</id>
+        <link href="https://www.berkeleyside.org/2026/12/28/top-food-stories-trends-east-bay-2026"/>
+        <updated>2026-12-28T20:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A baker's dozen of the top Nosh stories of the year covers everything from the buzziest openings to the changing economics of the restaurant industry.]]></summary>
+        <author>
+            <name>Tovin Lapan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I’m Still Your America]]></title>
+        <id>https://www.mcsweeneys.net/articles/im-still-your-america</id>
+        <link href="https://www.mcsweeneys.net/articles/im-still-your-america"/>
+        <updated>2026-12-28T18:01:00.000Z</updated>
+        <summary type="html"><![CDATA[Our ninth most-read article of 2026.
+ - - -
+ Originally published January 30, 2026.
+ - - -
+Hey, patriot.
+ It’s been a week.
+ As ICE spreads terror through the streets and Teacup Eichmann presided over the murder of yet another innocent civilian in Minneapolis (bringing this year’s known death toll up to eight), I know a lot of you are struggling to recognize me lately.
+ And while I don’t know what’s going to happen next either, I want to at least assuage your fears that I’m turning into Nazi Germany or Franco’s Spain or some other scary, distant place torn from your history books. Because that’s not what’s happening.
+ Baby, look into my star-spangled eyes. It’s me.
+ I’m your America.
+ Maybe you didn’t recognize me without my hood up.
+ I’ve been brutalizing civilians in my streets ever sinc…]]></summary>
+        <author>
+            <name>Amanda Lehr</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us]]></title>
+        <id>112655 at https://www.eff.org</id>
+        <link href="https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us"/>
+        <updated>2026-12-28T17:31:10.000Z</updated>
+        <summary type="html"><![CDATA[We’re at an inflection point for AI, and its future is still being decided. The real question isn’t whether AI is good or bad; it’s who gets to decide whether and how it shapes our lives, with what consequences. All of us, not just a handful of companies and officials, need to have a say in the answer.  
+AI can be invaluable for scientists looking at everything from the inner workings of our biology to cosmic bodies in outer space. AI tools can improve accessibility for people with disabilities, facilitate police accountability initiatives, help artists express themselves, and much more. To protect those benefits, EFF intervened in several AI cases to make sure the courts hear the public interest perspective. The precedents set there must protect fair use and shield small creators so that …]]></summary>
+        <author>
+            <name>Corynne McSherry</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[‘Rain or shine, I go’: Meet the people who fish at the Berkeley Marina]]></title>
+        <id>https://www.berkeleyside.org/?p=567747</id>
+        <link href="https://www.berkeleyside.org/2026/12/28/rain-or-shine-i-go-meet-the-people-who-fish-at-the-berkeley-marina"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Some will brave any weather for the chance to catch a halibut or striped bass. But most of them value the community and the break from the daily grind above all.]]></summary>
+        <author>
+            <name>Joanne Furio</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The Indigenous exhibit that Trump failed to stop]]></title>
         <id>https://www.berkeleyside.org/?p=567741</id>
@@ -12237,42 +12318,6 @@ The post Surprisingly Complex Waves Reveal the Brain’s Inner Workings first ap
         <summary type="html"><![CDATA[How the federal government built a massive database of license plate reader data through an anti-drug trafficking program.]]></summary>
         <author>
             <name>Jason Koebler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An unconventional history of the University of California]]></title>
-        <id>https://www.berkeleyside.org/?p=563685</id>
-        <link href="https://www.berkeleyside.org/2026/09/30/miriam-pawel-california-dreams-the-making-and-remaking-of-the-university-of-california-interview"/>
-        <updated>2026-09-30T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Pulitzer winner Miriam Pawel’s new book traces the university’s history through the stories of five alumni whose lives it transformed, its tangled relationship with the state’s prosperity and its commitment to upward mobility.]]></summary>
-        <author>
-            <name>Joanne Furio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Text to My Husband Upon My Conscription into a Rave]]></title>
-        <id>https://www.mcsweeneys.net/articles/a-text-to-my-husband-upon-my-conscription-into-a-rave</id>
-        <link href="https://www.mcsweeneys.net/articles/a-text-to-my-husband-upon-my-conscription-into-a-rave"/>
-        <updated>2026-09-30T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[“I am willing, perfectly willing to lay down all my joys in this life.” 
- — Union Major Sullivan Ballou
- - - -
-10:00 p.m.
- My Very Dear Husband,
- Indications are strong that we shall soon Uber to the superclub. Lest I have poor service or big drops to cheer, I feel it prudent to compose this text that will float to you in a blue bubble of tranquility while I am still sober and wide-eyed.
- Our experience may be two hours in duration and tolerable, or it may be eight hours of severe boredom if FISHER doesn’t take the stage until 1 a.m. I must confess I trembled when Mike informed me that the audience will be double that of a Gregory Alan Isakov concert.
- If it is necessary that I should endure this rave for my childhood friends and Mike’s date, I must ready myself. Annie and Mike possess fre…]]></summary>
-        <author>
-            <name>Bernadette Kelly</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ground Effect]]></title>
-        <id>https://xkcd.com/3305/</id>
-        <link href="https://xkcd.com/3305/"/>
-        <updated>2026-09-30T04:00:00.000Z</updated>
-        <author>
-            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
