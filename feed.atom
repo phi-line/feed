@@ -2,10 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://phi-line.github.io/feed/index.html</id>
     <title>phiid</title>
-    <updated>2026-12-30T23:41:54.579Z</updated>
+    <updated>2026-12-31T04:59:38.196Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://phi-line.github.io/feed/index.html"/>
     <link rel="self" href="https://phi-line.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[AI Economics for Dummies]]></title>
+        <id>https://www.mcsweeneys.net/articles/ai-economics-for-dummies</id>
+        <link href="https://www.mcsweeneys.net/articles/ai-economics-for-dummies"/>
+        <updated>2026-12-31T00:40:00.000Z</updated>
+        <summary type="html"><![CDATA[Our second most-read piece of 2026.
+ - - -
+Originally published June 11, 2026.
+ - - -
+As AI companies get ready to go public and we get a deeper look at their inner workings, it’s only natural to have questions about their finances, like “Do they make money?” and “How?” Here are a few examples to help the average layperson understand the business side of AI.
+ 1. Acquiring one grape costs Alex $2 billion. Alex offers to sell Mike one grape a month for the next 12 months for $1 billion per grape. Alex asks for the full $12 billion up front and provides Mike with one grape for the first month. Alex makes a $10 billion profit this month; his ARR is $120 billion, and his profits are trending up at an infinite rate. The Wall Street Journal’s business editor moves into Alex’s house, having accept…]]></summary>
+        <author>
+            <name>Andrew Singleton</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Release Notes:  Woman™ Version 51.0]]></title>
         <id>https://www.mcsweeneys.net/articles/release-notes-woman-version-510</id>
@@ -105,6 +120,15 @@ TO: All contract protest staff
         <summary type="html"><![CDATA[The top prize goes to former Homeland Security Secretary Kristi Noem, who piled lie upon lie in her eagerness to escape responsibility.]]></summary>
         <author>
             <name>Jacob Sullum</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Full Control]]></title>
+        <id>https://xkcd.com/3344/</id>
+        <link href="https://xkcd.com/3344/"/>
+        <updated>2026-12-30T05:00:00.000Z</updated>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -12000,95 +12024,6 @@ The basic idea is all too familiar, and it’s still dangerous. A copyright owne
  Anyway, I figured it was about time for me, a white cisgender heterosexual man over seventy with cabbage scraps in his mustache, to weigh in on this matter. I don’t understand a lot about it, but what I do glean is that there are people who are upset about not being able to attend bar events on mask-optional Saturday nights on account of their being immun…]]></summary>
         <author>
             <name>Julie Klausner</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Behind the Blog: Freaking Out]]></title>
-        <id>6abf9f4ac78fa4000104e20e</id>
-        <link href="https://www.404media.co/behind-the-blog-freaking-out/"/>
-        <updated>2026-10-02T16:02:30.000Z</updated>
-        <summary type="html"><![CDATA[This week, we discuss inbox slop, Claude cults, and more.]]></summary>
-        <author>
-            <name>Samantha Cole</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Victory! Court Rejects Government Effort to Dismiss Social Media Surveillance Lawsuit]]></title>
-        <id>112421 at https://www.eff.org</id>
-        <link href="https://www.eff.org/press/releases/victory-court-rejects-government-effort-dismiss-social-media-surveillance-lawsuit"/>
-        <updated>2026-10-02T15:54:42.000Z</updated>
-        <summary type="html"><![CDATA[Judge Allows Social Media Surveillance Lawsuit Against Trump Administration to Move Forward
-
-
-
-NEW YORK — A lawsuit filed by three labor unions against the Departments of State and Homeland Security for their viewpoint-based surveillance and suppression of protected expression online can move forward, a federal judge ruled yesterday.
-On October 1, 2026, Judge Alvin K. Hellerstein of the U.S. District Court for the Southern District of New York rejected the government’s motion to dismiss the lawsuit. The case was filed in October 2025 on behalf of the United Automobile Workers (UAW), Communications Workers of America (CWA), and American Federation of Teachers (AFT). The Electronic Frontier Foundation (EFF), Muslim Advocates (MA), and the Media Freedom & Information Access Clinic (MFIA) repr…]]></summary>
-        <author>
-            <name>Hudson Hongo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Return Of The Repressed In Germany]]></title>
-        <id>https://www.noemamag.com/return-of-the-repressed-in-germany</id>
-        <link href="https://www.noemamag.com/return-of-the-repressed-in-germany"/>
-        <updated>2026-10-02T14:50:25.000Z</updated>
-        <summary type="html"><![CDATA[The post Return Of The Repressed In Germany appeared first on NOEMA.]]></summary>
-        <author>
-            <name>Nathan Gardels</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sea Monkeys Show Scientists How To Rewrite a Rule of Turbulence]]></title>
-        <id>https://www.quantamagazine.org/?p=167558</id>
-        <link href="https://www.quantamagazine.org/sea-monkeys-show-scientists-how-to-rewrite-a-rule-of-turbulence-20261002/"/>
-        <updated>2026-10-02T14:45:02.000Z</updated>
-        <summary type="html"><![CDATA[Scientists assumed that energy flows in only one direction in a turbulent system. What they didn’t know, until they looked closely at brine shrimp, was that a simple factor can reverse the flow.            
-The post Sea Monkeys Show Scientists How To Rewrite a Rule of Turbulence first appeared on Quanta Magazine]]></summary>
-        <author>
-            <name>Stephen Ornes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Berkeley after-school program expands by hundreds of kids, but staffing, transport remain a problem]]></title>
-        <id>https://www.berkeleyside.org/?p=563789</id>
-        <link href="https://www.berkeleyside.org/2026/10/02/berkeley-unified-school-district-after-school-program-fall-2026"/>
-        <updated>2026-10-02T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The district says it will take at least three more years to eliminate the program’s waitlist.]]></summary>
-        <author>
-            <name>Karina Ioffee</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ola Bini Ordered to Leave Ecuador Under Obscure Accusations]]></title>
-        <id>112420 at https://www.eff.org</id>
-        <link href="https://www.eff.org/deeplinks/2026/10/ola-bini-ordered-leave-ecuador-under-obscure-accusations"/>
-        <updated>2026-10-02T13:34:01.000Z</updated>
-        <summary type="html"><![CDATA[In a new blow to Ola Bini’s legal guarantees, Ecuadorean authorities retained the free software developer and security expert yesterday in Quito and ordered his immediate deportation from the country. He is barred from returning to Ecuador for 10 years. 
-According to information released by his lawyer, Bini was intercepted by a car with four people who identified themselves as immigration agents. He was then taken to an immigration office without further information or a formal order from a competent authority. There, officials told Bini that his visa had been revoked but didn’t show any supporting document.  
-Bini's defense filed a habeas corpus to safeguard his freedom and prevent his deportation. Yet, Ecuadorian authorities affirmed that the developer represents a threat or risk to publ…]]></summary>
-        <author>
-            <name>Veridiana Alimonti</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Remembering Jack Sawyer, who founded co-ops that gave over 100 Berkeley families affordable homes to own]]></title>
-        <id>https://www.berkeleyside.org/?p=563827</id>
-        <link href="https://www.berkeleyside.org/2026/10/02/remembering-jack-sawyer-who-founded-co-ops-that-gave-over-100-berkeley-families-affordable-homes-to-own"/>
-        <updated>2026-10-02T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[He spent five decades financing, organizing, building, buying and advising the Parker Street Limited Equity Co-op, the Oregon Park Apartments Co-op, Fort Awesome/Cooperative Roots, the Golden Gate Co-housing Community, the Berkeley Vegan House and more.]]></summary>
-        <author>
-            <name>Kenneth Mahaffey and Freya Hermanson</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Forty-Two-Year-Old Man Checks the Score of a High School Football Game]]></title>
-        <id>https://www.mcsweeneys.net/articles/a-forty-two-year-old-man-checks-the-score-of-a-high-school-football-game</id>
-        <link href="https://www.mcsweeneys.net/articles/a-forty-two-year-old-man-checks-the-score-of-a-high-school-football-game"/>
-        <updated>2026-10-02T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[You don’t have to do this. In fact, it would be a whole lot better for you if you didn’t do this. You have absolutely no connection to that place or the people who live there anymore. None of your family members have children who are on the high school football team. You don’t even have any high school friends with kids on the high school football team. You know this because you’ve already gone to the team website and looked at the roster. There’s not a single last name on it that you even recognize. Your hometown isn’t the same place you grew up in. You’re nostalgic for a memory of a ghost of a place that doesn’t even exist. Did it ever exist? Did you?
- I shouldn’t have to remind you that you didn’t even play football when you were in high school. Your mom wouldn’t allow you to play, beca…]]></summary>
-        <author>
-            <name>Aaron Hertzog</name>
         </author>
     </entry>
     <entry>
