@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://phi-line.github.io/feed/index.html</id>
     <title>phiid</title>
-    <updated>2027-01-01T14:29:53.303Z</updated>
+    <updated>2027-01-01T23:14:58.560Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://phi-line.github.io/feed/index.html"/>
     <link rel="self" href="https://phi-line.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Our big list of famous Berkeley people]]></title>
+        <id>https://www.berkeleyside.org/?p=567775</id>
+        <link href="https://www.berkeleyside.org/2027/01/01/our-big-list-of-famous-berkeley-people"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <summary type="html"><![CDATA[From J. Robert Oppenheimer to Chiura Obata. Alice Waters to Alice Walker. Rita Moreno to the Unabomber. Athletes, activists, architects, artists. Here’s our roundup of over 175 major figures from the city’s past and present.]]></summary>
+        <author>
+            <name>Zac Farber</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Does your Berkeley student have a disability? Here’s what to know about BUSD’s special education services.]]></title>
+        <id>https://www.berkeleyside.org/?p=567778</id>
+        <link href="https://www.berkeleyside.org/2027/01/01/does-your-berkeley-student-have-a-disability-heres-what-to-know-about-busds-special-education-services"/>
+        <updated>2027-01-01T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Berkeley Unified serves more than 1,100 students with special needs, but navigating services can be complicated. We created this guide to help families understand the system and get support.]]></summary>
+        <author>
+            <name>Vanessa Arredondo</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Our favorite moments of 2026]]></title>
         <id>6b2b14074f453300014e9c46</id>
