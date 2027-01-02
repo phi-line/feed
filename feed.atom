@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://phi-line.github.io/feed/index.html</id>
     <title>phiid</title>
-    <updated>2027-01-01T23:14:58.560Z</updated>
+    <updated>2027-01-02T04:51:27.446Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://phi-line.github.io/feed/index.html"/>
     <link rel="self" href="https://phi-line.github.io/feed/feed.atom"/>
@@ -34,6 +34,15 @@
         <summary type="html"><![CDATA[You showed up for your communities, for independent journalism, and for a good time.]]></summary>
         <author>
             <name>Samantha Cole</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cover]]></title>
+        <id>https://xkcd.com/3345/</id>
+        <link href="https://xkcd.com/3345/"/>
+        <updated>2027-01-01T05:00:00.000Z</updated>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>

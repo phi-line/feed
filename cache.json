@@ -3191,6 +3191,16 @@
       "siteUrl": "https://xkcd.com/",
       "articles": [
         {
+          "id": "https://xkcd.com/3345/",
+          "author": null,
+          "description": "",
+          "link": "https://xkcd.com/3345/",
+          "publishedOn": "2027-01-01T05:00:00.000Z",
+          "wordCount": 185,
+          "title": "Cover",
+          "imageUrl": "https://imgs.xkcd.com/comics/cover_2x.png"
+        },
+        {
           "id": "https://xkcd.com/3344/",
           "author": null,
           "description": "",
